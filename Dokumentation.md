@@ -5,16 +5,16 @@ Seit Version 2.4.5 besteht die Optionsseite aus drei Hauptsäulen mit Wahlmögli
 
 Die Reihenfolge der gelisteten Filter entspricht exakt der Prüfungshierarchie im Plugin-Core. Die Rangordnung wurde nicht etwa zufällig festgelegt, der Fokus liegt auf der Entlastung der eigenen Datenbank.
 
-– Genehmigten Kommentatoren vertrauen
+**– Genehmigten Kommentatoren vertrauen**
 Autoren mit bereits freigegebenen Kommentaren wird nach der Scharfschaltung der Option immer vertraut. Kommentare dieser Nutzer werden zu keiner Zeit geprüft bzw. in Frage gestellt. E-Mail-Adresse dient als Identifikator.
 Implementierung: Antispam Bee 1.4
 
-**– Kommentatoren mit Gravatar vertrauen**
+****– Kommentatoren mit Gravatar vertrauen****
 Antispam Bee prüft auf Existenz eines gültigen Gravatars. Kommentatoren mit Gravatar wird vertraut, weitere Antispam-Prüfungen des Kommentars entfallen.
 Datenschutz: Das Gravatar-Bild lässt sich anhand der MD5-verschlüsselten E-Mail-Adresse des Kommentators ermitteln (in EU ist die Verarbeitung personenbezogener Daten nicht erlaubt). Anderweitige Daten des Kommentators wie z.B. die IP-Adresse sind kein Bestandteil der Übertragung. Die Einstellung ist optional und im Auslieferungszustand nicht aktiv.
 Implementierung: Antispam Bee 2.6.5
 
-**– Kommentarzeit berücksichtigen**
+****– Kommentarzeit berücksichtigen****
 Berücksichtigung der Kommentarzeit. Details auf Google+.
 Implementierung: Antispam Bee 2.6.4
 
