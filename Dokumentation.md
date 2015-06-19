@@ -108,16 +108,18 @@ Implementierung: Antispam Bee 1.3
 #### Verdachtsgründe der Spamerkennung
 Antispam Bee unterscheidet zwischen diversen Verdachtsgründen. Kurz: Aus welchem Grund wurde der aktuelle Kommentar oder Trackback als Spam klassifiziert? Diese Gründe kommuniziert die Antispam-Lösung an Blogger, indem der aktuelle Verdachtsgrund in der Benachrichtigungsmail und im Hinweis [Als Spam markiert von Antispam Bee] in der Kommentarübersicht des Blogs bekannt gegeben werden.
 Diese Verdachtsgründe sind implementiert und haben folgende Bedeutung:
+
 **Kennung	Bedeutung bzw. Funktion**
-Leere Daten	Kommentar mit leeren oder unvollständigen Werten
-CSS Hack	Bot gerät ins ausgeblendete Kommentarfeld
-BBCode	BBCode als Spam einstufen
-Regulärer Ausdruck	Reguläre Ausdrücke anwenden
-Gefälschte IP	IP-Adresse des Kommentators validieren
-Lokale Datenbank	Lokale Spamdatenbank einbeziehen
-DNSBL Spam	Öffentliche Spamdatenbank berücksichtigen
-Ländercode	Bestimmte Länder blockieren bzw. erlauben
-Sprache	Kommentare nur in einer Sprache zulassen
+* Leere Daten	Kommentar mit leeren oder unvollständigen Werten
+* CSS Hack	Bot gerät ins ausgeblendete Kommentarfeld
+
+* BBCode	BBCode als Spam einstufen
+* Regulärer Ausdruck	Reguläre Ausdrücke anwenden
+* Gefälschte IP	IP-Adresse des Kommentators validieren
+* Lokale Datenbank	Lokale Spamdatenbank einbeziehen
+* DNSBL Spam	Öffentliche Spamdatenbank berücksichtigen
+* Ländercode	Bestimmte Länder blockieren bzw. erlauben
+* Sprache	Kommentare nur in einer Sprache zulassen
 
 ####Logdatei für Fail2Ban
 Das Antispam-Plugin ist in der Lage, erkannten Spam in einer Logdatei zu protokollieren. Das kann sehr nützlich sein, um Spam-Anfragen mithilfe von Fail2Ban bereits auf der Server-Ebene zu erkennen und abzuwehren. Für diesen Zweck wurde eine Filterdatei für die Fail2Ban-Konfiguration entwickelt.
@@ -129,3 +131,7 @@ Implementierung: Antispam Bee 2.5.7
 #### Tipps&Tricks
 Nachfolgende Links beinhalten Ratschläge für die Anwendung und Optimierung des Antispam-Plugins für WordPress:
 [Spam-Datenbestand reduzieren](https://plus.google.com/+SergejM%C3%BCller/posts/dZmhFZTMTjh)
+
+***
+
+***
