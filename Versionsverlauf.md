@@ -1,9 +1,9 @@
 ### Version 2.6.7 vom 16.05.2015
 Entfernung der Funktionen Kommentare nur in einer Sprache zulassen und Bestimmte Länder blockieren bzw. erlauben aus finanziellen Gründen
-Weiterführende Informationen zum Update auf Google+
+Weiterführende Informationen zum Update auf [Google+](https://plus.google.com/u/0/+SergejM%C3%BCller/posts/ZyquhoYjUyF)
 ### Version 2.6.6 vom 11.04.2015
 Umstellung auf die offizielle/kostenpflichtige Google Translation API
-Weiterführende Informationen zum Update auf Google+
+Weiterführende Informationen zum Update auf [Goolge+](https://plus.google.com/u/0/+SergejM%C3%BCller/posts/ZyquhoYjUyF)
 Release-Zeitaufwand (Entwicklung & QS): 2,5 Stunden
 ### Version 2.6.5 vom 10.03.2015
 Fix: Parameter-Rückgabe beim dashboard_glance_items Callback
@@ -11,7 +11,7 @@ Neue Funktion: Kommentatoren mit Gravatar vertrauen
 Zusätzliche Plausibilitätsprüfungen und Filter
 Release-Zeitaufwand (Entwicklung & QS): 12 Stunden
 ### Version 2.6.4 vom 17.11.2014
-Einführung der Option “Kommentarzeit berücksichtigen“
+Einführung der Option “[Kommentarzeit berücksichtigen](https://plus.google.com/wm/4/+SergejM%C3%BCller/posts/73EbP6F1BgC)“
 Release-Zeitaufwand (Entwicklung & QS): 6,25 Stunden
 ### Version 2.6.3 vom 05.11.2014
 Spam-Kommentare: Sortierung innerhalb der Antispam Bee Spalte
@@ -29,9 +29,9 @@ Vollständige Anpassung an WordPress 3.8
 Optionale Spalte mit dem Spamgrund in der Spam-Übersicht
 Workaround für Nicht-UTF-8-Zeichen in Kommentarfeldern
 ### Version 2.5.9 vom 22.08.2013
-Anpassungen am Dashboard-Widget für die Zusammenarbeit mit Statify
+Anpassungen am Dashboard-Widget für die Zusammenarbeit mit [Statify](http://statify.de/)
 ### Version 2.5.8 vom 13.08.2013
-Wechsel von Tornevall zu Stop Forum Spam
+Wechsel von Tornevall zu [Stop Forum Spam](http://www.stopforumspam.com/)
 Neue JavaScript-Bibliothek für den Spam-Verlauf auf dem Dashboard
 ### Version 2.5.7 vom 03.06.2013
 Benutzerdefinierte Betreffzeile in E-Mail-Benachrichtigungen
@@ -39,15 +39,15 @@ Optionale Protokollführung über Spam-Neuzugänge in einer Logdatei
 ### Version 2.5.6 vom 18.05.2013
 Neue Erkennungsfilter für Spam-Kommentare
 ### Version 2.5.5 vom 04.05.2013
-Erkennung der Ausnutzung aktueller Sicherheitslücke in Caching-Plugins W3 Total Cache und WP Super Cache. Weiteres auf Google+
+Erkennung der Ausnutzung aktueller Sicherheitslücke in Caching-Plugins W3 Total Cache und WP Super Cache. [Weiteres auf Google+](https://plus.google.com/+SergejM%C3%BCller/posts/afWWQbUh4at)
 ### Version 2.5.4 vom 19.01.2013
 Jubiläumsausgabe
 Neues Antispam Bee Maskottchen
-Antispam-Prüfung ankommender Kommentarbeiträge auf URL, IP- und E-Mail-Adresse in lokaler Blog-Spamdatenbank
+[Antispam-Prüfung ](http://playground.ebiene.de/antispam-bee-wordpress-plugin/#spam_ip) ankommender Kommentarbeiträge auf URL, IP- und E-Mail-Adresse in lokaler Blog-Spamdatenbank
 Version 2.5.3 vom 10.12.2012
 Erweiterung des Regulären Ausdrucks
 ### Version 2.5.2 vom 10.12.2012
-Neue Funktion: Reguläre Ausdrücke anwenden
+Neue Funktion: [Reguläre Ausdrücke anwenden](http://playground.ebiene.de/antispam-bee-wordpress-plugin/#regexp_check)
 Weitere Verknüpfungen der Sprachdatei im Plugin
 Veränderte Reihenfolge der Erkennungsfilter
 ### Version 2.5.1 vom 29.11.2012
@@ -56,7 +56,7 @@ BBCode als Spamgrund integriert
 PHP 5.2.4 als Systemanforderung (da die Mindestvoraussetzung bei WP 3.4)
 Anonymisierte IP beim Ländercheck
 ### Version 2.5.0 vom 24.11.2012
-Jahresausgabe: Edition 2012
+Jahresausgabe: [Edition 2012](https://plus.google.com/+SergejM%C3%BCller/posts/6JUC6PHXd6A)
 ### Version 2.4.6 vom 22.11.2012
 Sprachdatei für Russisch
 Veränderung des Secret-Strings
@@ -94,16 +94,16 @@ Neu entwickelte Oberfläche der Optionsseite
 Spam-Sofortlöschung je nach Verdachtsgrund
 Mindestanforderungen: WordPress 3.3 und PHP 5.1.2
 ### Version 2.3 vom 23.12.2011
-Xmas Edition
+[Xmas Edition](https://plus.google.com/+SergejM%C3%BCller/posts/ctV6cjbUV87)
 ### Version 2.2 vom 04.08.2011
-Interaktive Dashboard Spam-Statistik (analog zu Statify)
+Interaktive Dashboard Spam-Statistik (analog zu [Statify](http://playground.ebiene.de/statify-wordpress-statistik/))
 Farbliche Anpassung der Optionsseite an WordPress 3.2
 ### Version 2.1 vom 31.05.2011
 Verzicht auf die von Google eingestellte Translate API
-(Die Core-Funktion bleibt aber erhalten)
+(Die [Core-Funktion](http://playground.ebiene.de/antispam-bee-wordpress-plugin/#translate_api) bleibt aber erhalten)
 ### Version 2.0 vom 18.03.2011
-Berücksichtigung des bereits erkannten Spam
-Kommentare nur in bestimmter Sprache zulassen
+[Berücksichtigung des bereits erkannten Spam](http://playground.ebiene.de/antispam-bee-wordpress-plugin/#spam_ip)
+[Kommentare nur in bestimmter Sprache zulassen](http://playground.ebiene.de/antispam-bee-wordpress-plugin/#translate_api)
 Verzicht auf Canvas im Statistik Widget
 Gruppierung der Bereiche innerhalb der GUI
 Umstellung der Mindestvoraussetzung auf WordPress 2.8
@@ -112,14 +112,14 @@ Entfernung des Migrationsskriptes
 Spam-Grund nun auch in der Spam-Übersicht
 Interne Strukturveränderungen
 ### Version 1.9 vom 17.01.2011
-Spamaufkommen als zuschaltbare Verlauf-Statistik auf dem Dashboard
+Spamaufkommen als zuschaltbare [Verlauf-Statistik auf dem Dashboard](http://playground.ebiene.de/antispam-bee-wordpress-plugin/#dashboard_chart)
 ### Version 1.8 vom 16.11.2010
 Unterstützung der neuen IPInfoDB API (inkl. API Key)
 ### Version 1.7 vom 01.06.2010
 Visuelle Überarbeitung der Benachrichtigungsemail
-Angabe des Verdachtsgrunds in der Benachrichtigungsemail
-Länderspezifische Blockierung von Kommentaren (Optional)
-Abgleich mit der Spammer-Datenbank von Project Honey Pot (Optional)
+Angabe des Verdachtsgrunds in der [Benachrichtigungsemail](http://playground.ebiene.de/antispam-bee-wordpress-plugin/#email_notify)
+[Länderspezifische Blockierung von Kommentaren](http://playground.ebiene.de/antispam-bee-wordpress-plugin/#country_code) (Optional)
+[Abgleich mit der Spammer-Datenbank von Project Honey Pot](http://playground.ebiene.de/antispam-bee-wordpress-plugin/#honey_pot) (Optional)
 Modernisierung der GUI + Ausklappbare Optionen
 ### Version 1.6 vom 10.05.2010
 Unterstützung von WordPress 3.0
