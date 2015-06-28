@@ -24,7 +24,7 @@ Antispam Bee …
 * … ist an dieser Stelle vollständig dokumentiert.
 * … versteht IPv4 und IPv6.
 * … kooperiert mit Fail2Ban.
-* … ist auch für kommerzielle Projekte kostenlos. Akismet nicht.
+* … ist auch für kommerzielle Projekte kostenlos. [Akismet nicht](https://akismet.com/plans/).
 
 ### Mehr Transparenz für Antispam Bee
 Im Auslieferungszustand markiert Antispam Bee jeden Schädling als Spam. Spam-Einträge können im WordPress-Administrationsbereich unter Kommentare > Spam angesehen und verwaltet werden. Die ebenfalls in der Spam-Übersicht platzierte Schalfläche Spam leeren entfernt vorhandene Einträge mit nur einem Klick. Die periodische Bereinigung der Liste kann das Plugin ebenfalls übernehmen (dazu unten mehr).
