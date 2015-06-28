@@ -94,8 +94,9 @@ Antispam Bee Dashboard Statistik
 Ist das Antispam-Plugin so konfiguriert, dass betrügerische Kommentare markiert (also nicht gelöscht werden), so ist die Gesamtzahl solcher Einträge auf dem Dashboard innerhalb der Kachel Auf einen Blick als Spam in Rot abgebildet.
 Wird der Spam von Antispam Bee jedoch unverzüglich eliminiert (ohne zu speichern), blendet diese Option eine zusätzliche Spalte mit der Summe der insgesamt erkannten Spam-Kommentare auf dem Dashboard ein. Die Zahl lässt sich im aktuellen Theme ausgeben. Dazu gehört der nachfolgende Code im WordPress-Template an der gewünschten Stelle eingebunden.
 Implementierung: Antispam Bee 1.2
-<a href="http://antispambee.de">Antispam Bee</a> hat den Blog vor
-<?php do_action('antispam_bee_count') ?> Spam-Kommentaren bewahrt
+`<a href="http://antispambee.de">Antispam Bee</a> hat den Blog vor
+<?php do_action('antispam_bee_count') ?> Spam-Kommentaren bewahrt`
+
 
 **– Eingehende Ping- und Trackbacks ignorieren**
 Per Default werden alle eingehende Ping- und Trackbacks vom Antispam-Plugin analysiert und bei Verdacht zur Spambehandlung markiert. Die Aktivierung dieser Option schaltet die automatische Prüfung der ankommenden Blog-Benachrichtigungen vollständig ab.
