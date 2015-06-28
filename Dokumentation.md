@@ -13,7 +13,7 @@ _Implementierung: Antispam Bee 1.4_
 
 ****– Kommentatoren mit Gravatar vertrauen****
 Antispam Bee prüft auf Existenz eines gültigen [Gravatar Prüfung](https://de.gravatar.com/). Kommentatoren mit Gravatar wird vertraut, weitere Antispam-Prüfungen des Kommentars entfallen.
-**Datenschutz:** Das Gravatar-Bild lässt sich anhand der [https://de.wikipedia.org/wiki/Message-Digest_Algorithm_5](https://de.wikipedia.org/wiki/Message-Digest_Algorithm_5)-verschlüsselten E-Mail-Adresse des Kommentators ermitteln ([https://www.ldi.nrw.de/mainmenu_Datenschutz/Inhalt/FAQ/PersonenbezogeneDaten.php](https://www.ldi.nrw.de/mainmenu_Datenschutz/Inhalt/FAQ/PersonenbezogeneDaten.php)). Anderweitige Daten des Kommentators wie z.B. die IP-Adresse sind kein Bestandteil der Übertragung. Die Einstellung ist optional und im Auslieferungszustand nicht aktiv.
+**Datenschutz:** Das Gravatar-Bild lässt sich anhand der [MD-5](https://de.wikipedia.org/wiki/Message-Digest_Algorithm_5)-verschlüsselten E-Mail-Adresse des Kommentators ermitteln ([personenbezogener Daten nicht erlaubt](https://www.ldi.nrw.de/mainmenu_Datenschutz/Inhalt/FAQ/PersonenbezogeneDaten.php)). Anderweitige Daten des Kommentators wie z.B. die IP-Adresse sind kein Bestandteil der Übertragung. Die Einstellung ist optional und im Auslieferungszustand nicht aktiv.
 _Implementierung: Antispam Bee 2.6.5_
 
 ****– Kommentarzeit berücksichtigen****
