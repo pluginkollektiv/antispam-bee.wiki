@@ -3,6 +3,8 @@ Seit Version 2.4.5 besteht die Optionsseite aus drei Hauptsäulen mit Wahlmögli
 
 #### ANTISPAM-REGELN
 
+![Filter in Antispam Bee Einstellungen](https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-filter.png)
+
 Die Reihenfolge der gelisteten Filter entspricht exakt der Prüfungshierarchie im Plugin-Core. Die Rangordnung wurde nicht etwa zufällig festgelegt, der Fokus liegt auf der Entlastung der eigenen Datenbank.
 
 **– Genehmigten Kommentatoren vertrauen**
@@ -10,27 +12,27 @@ Autoren mit bereits freigegebenen Kommentaren wird nach der Scharfschaltung der 
 _Implementierung: Antispam Bee 1.4_
 
 ****– Kommentatoren mit Gravatar vertrauen****
-Antispam Bee prüft auf Existenz eines gültigen Gravatars. Kommentatoren mit Gravatar wird vertraut, weitere Antispam-Prüfungen des Kommentars entfallen.
-Datenschutz: Das Gravatar-Bild lässt sich anhand der MD5-verschlüsselten E-Mail-Adresse des Kommentators ermitteln (in EU ist die Verarbeitung personenbezogener Daten nicht erlaubt). Anderweitige Daten des Kommentators wie z.B. die IP-Adresse sind kein Bestandteil der Übertragung. Die Einstellung ist optional und im Auslieferungszustand nicht aktiv.
+Antispam Bee prüft auf Existenz eines gültigen [Gravatar Prüfung](https://de.gravatar.com/). Kommentatoren mit Gravatar wird vertraut, weitere Antispam-Prüfungen des Kommentars entfallen.
+**Datenschutz:** Das Gravatar-Bild lässt sich anhand der [https://de.wikipedia.org/wiki/Message-Digest_Algorithm_5](https://de.wikipedia.org/wiki/Message-Digest_Algorithm_5)-verschlüsselten E-Mail-Adresse des Kommentators ermitteln ([https://www.ldi.nrw.de/mainmenu_Datenschutz/Inhalt/FAQ/PersonenbezogeneDaten.php](https://www.ldi.nrw.de/mainmenu_Datenschutz/Inhalt/FAQ/PersonenbezogeneDaten.php)). Anderweitige Daten des Kommentators wie z.B. die IP-Adresse sind kein Bestandteil der Übertragung. Die Einstellung ist optional und im Auslieferungszustand nicht aktiv.
 _Implementierung: Antispam Bee 2.6.5_
 
 ****– Kommentarzeit berücksichtigen****
-Berücksichtigung der Kommentarzeit. Details auf Google+.
+Berücksichtigung der Kommentarzeit. [https://plus.google.com/wm/4/+SergejM%C3%BCller/posts/73EbP6F1BgC](https://plus.google.com/wm/4/+SergejM%C3%BCller/posts/73EbP6F1BgC).
 Implementierung: Antispam Bee 2.6.4
 
 **– BBCode als Spam einstufen**
 Bei zahlreichen Spam-Kommentaren handelt es sich um reinen Forum-Spam, welcher massenhaft an WordPress-Blogs verschickt wird. Ob es sich dabei um ein Missgeschick der Programmierer handelt, bleibt ungeklärt.
-Fakt ist: Kommentare mit BBCode im Inhalt sind eindeutig Spam. Es sei denn, im Blog wurden WordPress-Plugins installiert, um Kommentatoren die Nutzung von Bulletin Board Code zu erlauben. Ist Letztes der Fall, so darf die Einstellung nicht eingeschaltet werden.
+Fakt ist: Kommentare mit [https://de.wikipedia.org/wiki/BBCode](https://de.wikipedia.org/wiki/BBCode) im Inhalt sind eindeutig Spam. Es sei denn, im Blog wurden WordPress-Plugins installiert, um Kommentatoren die Nutzung von Bulletin Board Code zu erlauben. Ist Letztes der Fall, so darf die Einstellung nicht eingeschaltet werden.
 Bei aktiver Option prüft Antispam Bee ankommende Kommentare auf die Existenz von BBCode-Links.
 _Implementierung: Antispam Bee 2.5.1_
 
 **– IP-Adresse des Kommentators validieren**
-Als zusätzliche Erkennungsmethode zieht Antispam Bee verfügbare Netzwerkinformationen des Absenders (z.B. Hostname) heran und wertet diese anonym und gewinnbringend aus. Die Analyse erfolgt direkt im Blog ohne externe Dienste.
+Als zusätzliche Erkennungsmethode zieht Antispam Bee verfügbare Netzwerkinformationen des Absenders (z.B. [https://de.wikipedia.org/wiki/Hostname](https://de.wikipedia.org/wiki/Hostname)) heran und wertet diese anonym und gewinnbringend aus. Die Analyse erfolgt direkt im Blog ohne externe Dienste.
 _Implementierung: Antispam Bee 1.4_
 
 **– Reguläre Ausdrücke anwenden**
-Es gibt Spam-Kommentare, die entsprechen einem bestimmten Muster. Diese Schwachstelle nutzt Antispam Bee aus, um unerwünschte Kommentar-Einträge zu filtern. Hierzu werden auf Attribute eines WordPress-Kommentars (Kommentartext, E-Mail-Adresse, Link und IP) vordefinierte und/oder durch Plugin-Nutzer festgelegte Reguläre Ausdrücke angewendet. Die Suche soll eindeutige Zusammenhänge erkennen und Ankömmlinge als Spam einstufen.
-Erfahrene Anwender können also eigene Filter kreieren, welche Antispam Bee zu Spam-Erkennung nutzt. Dafür wurde eine Schnittstelle geschaffen, die weitere RegExp-Regeln annimmt und verarbeitet. Ein Beispiel auf GitHub zeigt die Methodik der Filter-Erweiterung.
+Es gibt Spam-Kommentare, die entsprechen einem bestimmten Muster. Diese Schwachstelle nutzt Antispam Bee aus, um unerwünschte Kommentar-Einträge zu filtern. Hierzu werden auf Attribute eines WordPress-Kommentars (Kommentartext, E-Mail-Adresse, Link und IP) vordefinierte und/oder durch Plugin-Nutzer festgelegte [http://de.wikipedia.org/wiki/Regul%C3%A4rer_Ausdruck](http://de.wikipedia.org/wiki/Regul%C3%A4rer_Ausdruck) angewendet. Die Suche soll eindeutige Zusammenhänge erkennen und Ankömmlinge als Spam einstufen.
+Erfahrene Anwender können also eigene Filter kreieren, welche Antispam Bee zu Spam-Erkennung nutzt. Dafür wurde eine Schnittstelle geschaffen, die weitere RegExp-Regeln annimmt und verarbeitet. [https://gist.github.com/4242142](https://gist.github.com/4242142) zeigt die Methodik der Filter-Erweiterung.
 Sieht simpel aus, doch die Option ist sehr mächtig und vielfältig: Benutzerdefinierte und an die aktuelle Art des Spam-Aufkommens angepasste Antispam-Regel lassen sich jederzeit bestimmen. Fazit: Schnellere Reaktion bei weniger Spam.
 Einschränkung: Nur für Kommentare
 _Implementierung: Antispam Bee 2.5.2_
@@ -41,7 +43,7 @@ Für die steigende Effektivität der Option durch einen reichhaltigen Datenbesta
 _Implementierung: Antispam Bee 2.0_
 
 **– Öffentliche Spamdatenbank berücksichtigen**
-Diese Funktionalität basiert auf progressivem Datenbestand von Stop Forum Spam – einer öffentlich verfügbaren Datenbank mit IP-Adressen aktiver Spammer. Ist ein Kommentar-Spammer im Informationsspeicher des kostenlosen Dienstes vertreten, so stuft Antispam Bee den zugehörigen Beitrag ebenfalls als Missbrauch ein.
+Diese Funktionalität basiert auf progressivem Datenbestand von [http://www.stopforumspam.com/](http://www.stopforumspam.com/) mit IP-Adressen aktiver Spammer. Ist ein Kommentar-Spammer im Informationsspeicher des kostenlosen Dienstes vertreten, so stuft Antispam Bee den zugehörigen Beitrag ebenfalls als Missbrauch ein.
 Je nach Einstellung der Option Eingehende Ping- und Trackbacks ignorieren betrifft diese Vorgehensweise auch Neuzugänge via Trackbacks.
 Datenschutz: Die alleinige IP-Adresse des Kommentators wird an den genannten Online-Service zwecks Status-Abfrage kommuniziert. Anderweitige Daten werden weder gesendet noch gespeichert. In Blogs innerhalb der EU-Länder sollte diese Option nicht aktiviert werden, da IP-Adressen in ungekürzter und unverschlüsselter Form übertragen werden. Das ist technisch unvermeidbar, da Spammer-Datenbanken mit vollständigen und unverschlüsselten IP-Adressen arbeiten und solche auch zur Kommunikation voraussetzen.
 _Implementierung: Antispam Bee 1.7_
@@ -50,19 +52,29 @@ _Implementierung: Antispam Bee 1.7_
 Antispam Bee ist in der Lage das Herkunftsland eines Kommentars anhand der verwendeten IP-Adresse zu identifizieren. Auf diesem Merkmal basierend können abgesetzte Kommentare und Trackbacks aus festgelegten Ländern unterbunden (z.B. aus Asien) oder explizit freigegeben (z.B. nur Europaländer) werden.
 Der Länderfilter befindet sich kurz vorm Ende der langen Prüfroutine, wird also mit einer niedrigen Priorität behandelt. Würde also ein Kommentar alle Schutzmaßnahmen bestehen, entscheidet am Ende dieser Filter, ob das Element als valider Kommentar durchgeht. Die Funktion ist also eine weitere, manuell justierbare Prüfmethode des Antispam-Plugins.
 Beim Aktivieren der Option kommen zwei zusätzliche Felder zum Vorschein, die dem Filter als Grundlage dienen: Blacklist & Whitelist. Entweder oder: Nur eine der Listen darf gefüllt sein, eine Kombination aus beiden Datenbeständen ist nicht möglich. Ist die Plugin-Option Eingehende Ping- und Trackbacks ignorieren in der Spalte SONSTIGES aktiv, so werden Trackbacks vom Ländercheck ausgeschlossen.
-In der Blacklist werden zweistellige Ländercodes im ISO-Format Leerzeichen-separiert eingetragen. Kommentare dieser Länder blockiert das Plugin, andere Länder sind freigegeben. Exemplar: CN US – unterbindet alle Kommentare aus China und den USA, die Restwelt hat dagegen freie (Kommentar-)Eintritt.
+In der Blacklist werden zweistellige [http://www.iso.org/iso/country_names_and_code_elements](http://www.iso.org/iso/country_names_and_code_elements) im ISO-Format Leerzeichen-separiert eingetragen. Kommentare dieser Länder blockiert das Plugin, andere Länder sind freigegeben. Exemplar: CN US – unterbindet alle Kommentare aus China und den USA, die Restwelt hat dagegen freie (Kommentar-)Eintritt.
 Die Whitelist verwaltet Ländercodes, die eine exklusive Genehmigung zum Kommentieren haben. Leser nur aus diesen Ländern dürfen Kommentare und Pings hinterlassen, Einträge der restlichen Region werden automatisch als Spam eingestuft und behandelt. Exemplar: DE AT CH als Wert erlaubt nur Deutschland, Österreich und die Schweiz als Kommentatorländer. Der Rest stirbt.
-Datenschutz: Zur Ermittlung des geografischen Standortes sendet Antispam Bee die anonymisierte, also gekürzte IP-Adresse des Kommentators an die API des Online-Dienstes MaxMind. Anderweitige Daten des Kommentators oder des verwendeten WordPress-Systems sind kein Bestandteil der Übertragung. Die Einstellung ist optional und im Auslieferungszustand nicht aktiv. Die Kosten für MaxMind trägt der Entwickler, Unterstützung willkommen. HTTPS-Verbindung.
-Eingestellt: Antispam Bee 2.6.7 (Warum?)
+_**_Datenschutz:_**_ Zur Ermittlung des geografischen Standortes sendet Antispam Bee die anonymisierte, also gekürzte IP-Adresse des Kommentators an die API des Online-Dienstes MaxMind. Anderweitige Daten des Kommentators oder des verwendeten WordPress-Systems sind kein Bestandteil der Übertragung. Die Einstellung ist optional und im Auslieferungszustand nicht aktiv. Die Kosten für MaxMind trägt der Entwickler, [http://playground.ebiene.de/antispam-bee-wordpress-plugin/#donate](http://playground.ebiene.de/antispam-bee-wordpress-plugin/#donate). HTTPS-Verbindung.
+Eingestellt: Antispam Bee 2.6.7 ([https://plus.google.com/u/0/+SergejM%C3%BCller/posts/ZyquhoYjUyF](https://plus.google.com/u/0/+SergejM%C3%BCller/posts/ZyquhoYjUyF))
 _Implementierung: Antispam Bee 1.7_
 
+– Kommentare nur in einer Sprache zulassen
+Der meiste Spam fällt durch seine “unpassende” Sprache auf: Englische Kommentare verfasst im deutschsprachigen Blog sind meist unerwünschte Werbebotschaften – je nach Zielgruppe des Blogs gibt es sicherlich Ausnahmen. Dieses Kriterium nutzt Antispam Bee für die Spam-Erkennung und Bekämpfung.
+Nach der Aktivierung des Schalters und der Auswahl gewünschter Sprache, sorgt das WordPress-Plugin dafür, dass Kommentare ausschließlich in gewählter Sprache zugelassen werden. Kommentareinträge in anderen Sprachvariationen stuft das Tool permanent als Spam ein.
+Datenschutz: Zur Ermittlung der Sprache wird Google Übersetzer genutzt. Dabei überträgt Antispam Bee den Kommentartext an den Online-Dienst. Anderweitige Daten des Kommentators oder des verwendeten WordPress-Systems sind kein Bestandteil der Übertragung. Die Einstellung ist optional und im Auslieferungszustand nicht aktiv. HTTPS-Verbindung.
+Einschränkung: Nur für Kommentare
+Eingestellt: Antispam Bee 2.6.7 ([https://plus.google.com/u/0/+SergejM%C3%BCller/posts/ZyquhoYjUyF](https://plus.google.com/u/0/+SergejM%C3%BCller/posts/ZyquhoYjUyF))
+Implementierung: Antispam Bee 2.0
+
 #### ERWEITERT
+
+![https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-erweitert.png](https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-erweitert.png)
 **– Erkannten Spam kennzeichnen, nicht löschen**
 Die aktive Option markiert jeden verdächtigen Kommentar und Trackback als Spam. Im inaktiven Zustand löscht Antispam Bee jeden Spamversuch ohne diesen in WordPress zu speichern. Mit der Aktivierung stehen jedem Plugin-Anwender zusätzliche Feinjustierungen zur Verfügung, die nachfolgend erklärt sind.
 _Implementierung: Antispam Bee 0.2_
 
 **– Bei Spam via E-Mail informieren**
-Über eingehende Spam-Kommentare kann der zuständige Blog-Administrator via E-Mail benachrichtigt werden. Die E-Mail beinhaltet Kommentar-relevante Daten und weiterführende Links. Seit Antispam Bee 2.5.7 kann der Filter antispam_bee_notification_subject genutzt werden, um einen benutzerdefinierten Betreff für Benachrichtigungen zu definieren.
+Über eingehende Spam-Kommentare kann der zuständige Blog-Administrator via E-Mail benachrichtigt werden. Die E-Mail beinhaltet Kommentar-relevante Daten und weiterführende Links. Seit Antispam Bee 2.5.7 kann der [http://codex.wordpress.org/Function_Reference/add_filter](http://codex.wordpress.org/Function_Reference/add_filter) antispam_bee_notification_subject genutzt werden, um einen benutzerdefinierten Betreff für Benachrichtigungen zu definieren.
 _Implementierung: Antispam Bee 1.2_
 
 **– Spamgrund zum Kommentar nicht speichern**
@@ -84,6 +96,8 @@ Für diesen Zweck hält das Antispam-Plugin eine Liste mit möglichen Verdachtsg
 _Implementierung: Antispam Bee 2.4_
 
 #### SONSTIGES
+![https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-sonstiges.png](https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-sonstiges.png)
+
 **– Statistiken als Dashboard-Widget generieren**
 Als interaktives Dashboard-Widget im Administrationsbereich: Einen schnellen Überblick über den täglichen Spamaufkommen verschafft der grafisch aufbereitete Zeitverlauf der letzten 30 Tage.
 _Implementierung: Antispam Bee 1.9_
@@ -125,11 +139,11 @@ Diese Verdachtsgründe sind implementiert und haben folgende Bedeutung:
 * Sprache	Kommentare nur in einer Sprache zulassen
 
 ####Logdatei für Fail2Ban
-Das Antispam-Plugin ist in der Lage, erkannten Spam in einer Logdatei zu protokollieren. Das kann sehr nützlich sein, um Spam-Anfragen mithilfe von Fail2Ban bereits auf der Server-Ebene zu erkennen und abzuwehren. Für diesen Zweck wurde eine Filterdatei für die Fail2Ban-Konfiguration entwickelt.
+Das Antispam-Plugin ist in der Lage, erkannten Spam in einer Logdatei zu protokollieren. Das kann sehr nützlich sein, um Spam-Anfragen mithilfe von [Fail2Ban](http://cup.wpcoder.de/fail2ban-ip-firewall/) bereits auf der Server-Ebene zu erkennen und abzuwehren. Für diesen Zweck wurde eine [Filterdatei](https://gist.github.com/sergejmueller/5622883) für die Fail2Ban-Konfiguration entwickelt.
 Simple Inbetriebnahme der Funktion: In der WordPress-Konfigurationsdatei wp-config.php das Logging für Antispam Bee aktivieren, indem der Konstante ANTISPAM_BEE_LOG_FILE der Server-Pfad zum Logfile zugewiesen wird. Die Datei muss beschreibbar sein.
 Exemplarisch:
-define('ANTISPAM_BEE_LOG_FILE', '/var/log/spam.log');
-Implementierung: Antispam Bee 2.5.7
+`define('ANTISPAM_BEE_LOG_FILE', '/var/log/spam.log');`
+_Implementierung: Antispam Bee 2.5.7_
 
 #### Tipps&Tricks
 Nachfolgende Links beinhalten Ratschläge für die Anwendung und Optimierung des Antispam-Plugins für WordPress:
