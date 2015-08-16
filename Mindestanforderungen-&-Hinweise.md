@@ -1,6 +1,7 @@
 ### Mindestanforderungen
-WordPress 3.8
-PHP 5.2.4
+* WordPress 3.8
+* PHP 5.2.4
+
 ### Hinweise
 Nach der Inbetriebnahme der Antispam-Lösung ist das Kommentarformular auf die technische Funktionsweise zu kontrollieren.
 Beim Löschen der Antispam Bee gehen Daten für das Dashboard Widget und den Dashboard Counter im WordPress Adminbereich verloren.
