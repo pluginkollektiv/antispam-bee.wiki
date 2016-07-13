@@ -3,7 +3,7 @@ Entfernung der Funktionen Kommentare nur in einer Sprache zulassen und Bestimmte
 Weiterführende Informationen zum Update auf [Google+](https://plus.google.com/u/0/+SergejM%C3%BCller/posts/ZyquhoYjUyF)
 ### Version 2.6.6 vom 11.04.2015
 Umstellung auf die offizielle/kostenpflichtige Google Translation API
-Weiterführende Informationen zum Update auf [Goolge+](https://plus.google.com/u/0/+SergejM%C3%BCller/posts/ZyquhoYjUyF)
+Weiterführende Informationen zum Update auf [Google+](https://plus.google.com/u/0/+SergejM%C3%BCller/posts/ZyquhoYjUyF)
 Release-Zeitaufwand (Entwicklung & QS): 2,5 Stunden
 ### Version 2.6.5 vom 10.03.2015
 Fix: Parameter-Rückgabe beim dashboard_glance_items Callback
