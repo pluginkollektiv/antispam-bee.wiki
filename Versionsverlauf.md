@@ -44,7 +44,7 @@ Erkennung der Ausnutzung aktueller Sicherheitslücke in Caching-Plugins W3 Total
 Jubiläumsausgabe
 Neues Antispam Bee Maskottchen
 [Antispam-Prüfung ](http://playground.ebiene.de/antispam-bee-wordpress-plugin/#spam_ip) ankommender Kommentarbeiträge auf URL, IP- und E-Mail-Adresse in lokaler Blog-Spamdatenbank
-Version 2.5.3 vom 10.12.2012
+### Version 2.5.3 vom 10.12.2012
 Erweiterung des Regulären Ausdrucks
 ### Version 2.5.2 vom 10.12.2012
 Neue Funktion: [Reguläre Ausdrücke anwenden](http://playground.ebiene.de/antispam-bee-wordpress-plugin/#regexp_check)
