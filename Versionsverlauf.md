@@ -43,11 +43,11 @@ Erkennung der Ausnutzung aktueller Sicherheitslücke in Caching-Plugins W3 Total
 ### Version 2.5.4 vom 19.01.2013
 Jubiläumsausgabe
 Neues Antispam Bee Maskottchen
-[Antispam-Prüfung ](http://playground.ebiene.de/antispam-bee-wordpress-plugin/#spam_ip) ankommender Kommentarbeiträge auf URL, IP- und E-Mail-Adresse in lokaler Blog-Spamdatenbank
+[Antispam-Prüfung ](https://github.com/pluginkollektiv/antispam-bee/wiki/Dokumentation) ankommender Kommentarbeiträge auf URL, IP- und E-Mail-Adresse in lokaler Blog-Spamdatenbank
 ### Version 2.5.3 vom 10.12.2012
 Erweiterung des Regulären Ausdrucks
 ### Version 2.5.2 vom 10.12.2012
-Neue Funktion: [Reguläre Ausdrücke anwenden](http://playground.ebiene.de/antispam-bee-wordpress-plugin/#regexp_check)
+Neue Funktion: [Reguläre Ausdrücke anwenden](https://github.com/pluginkollektiv/antispam-bee/wiki/Dokumentation)
 Weitere Verknüpfungen der Sprachdatei im Plugin
 Veränderte Reihenfolge der Erkennungsfilter
 ### Version 2.5.1 vom 29.11.2012
@@ -96,14 +96,14 @@ Mindestanforderungen: WordPress 3.3 und PHP 5.1.2
 ### Version 2.3 vom 23.12.2011
 [Xmas Edition](https://plus.google.com/+SergejM%C3%BCller/posts/ctV6cjbUV87)
 ### Version 2.2 vom 04.08.2011
-Interaktive Dashboard Spam-Statistik (analog zu [Statify](http://playground.ebiene.de/statify-wordpress-statistik/))
+Interaktive Dashboard Spam-Statistik (analog zu [Statify](https://github.com/pluginkollektiv/statify/wiki))
 Farbliche Anpassung der Optionsseite an WordPress 3.2
 ### Version 2.1 vom 31.05.2011
 Verzicht auf die von Google eingestellte Translate API
-(Die [Core-Funktion](http://playground.ebiene.de/antispam-bee-wordpress-plugin/#translate_api) bleibt aber erhalten)
+(Die [Core-Funktion](https://github.com/pluginkollektiv/antispam-bee/wiki/Dokumentation) bleibt aber erhalten)
 ### Version 2.0 vom 18.03.2011
-[Berücksichtigung des bereits erkannten Spam](http://playground.ebiene.de/antispam-bee-wordpress-plugin/#spam_ip)
-[Kommentare nur in bestimmter Sprache zulassen](http://playground.ebiene.de/antispam-bee-wordpress-plugin/#translate_api)
+[Berücksichtigung des bereits erkannten Spam](https://github.com/pluginkollektiv/antispam-bee/wiki/Dokumentation)
+[Kommentare nur in bestimmter Sprache zulassen](https://github.com/pluginkollektiv/antispam-bee/wiki/Dokumentation)
 Verzicht auf Canvas im Statistik Widget
 Gruppierung der Bereiche innerhalb der GUI
 Umstellung der Mindestvoraussetzung auf WordPress 2.8
@@ -112,14 +112,14 @@ Entfernung des Migrationsskriptes
 Spam-Grund nun auch in der Spam-Übersicht
 Interne Strukturveränderungen
 ### Version 1.9 vom 17.01.2011
-Spamaufkommen als zuschaltbare [Verlauf-Statistik auf dem Dashboard](http://playground.ebiene.de/antispam-bee-wordpress-plugin/#dashboard_chart)
+Spamaufkommen als zuschaltbare [Verlauf-Statistik auf dem Dashboard](https://github.com/pluginkollektiv/antispam-bee/wiki/Dokumentation)
 ### Version 1.8 vom 16.11.2010
 Unterstützung der neuen IPInfoDB API (inkl. API Key)
 ### Version 1.7 vom 01.06.2010
 Visuelle Überarbeitung der Benachrichtigungsemail
-Angabe des Verdachtsgrunds in der [Benachrichtigungsemail](http://playground.ebiene.de/antispam-bee-wordpress-plugin/#email_notify)
-[Länderspezifische Blockierung von Kommentaren](http://playground.ebiene.de/antispam-bee-wordpress-plugin/#country_code) (Optional)
-[Abgleich mit der Spammer-Datenbank von Project Honey Pot](http://playground.ebiene.de/antispam-bee-wordpress-plugin/#honey_pot) (Optional)
+Angabe des Verdachtsgrunds in der [Benachrichtigungsemail](https://github.com/pluginkollektiv/antispam-bee/wiki/Dokumentation)
+[Länderspezifische Blockierung von Kommentaren](https://github.com/pluginkollektiv/antispam-bee/wiki/Dokumentation) (Optional)
+[Abgleich mit der Spammer-Datenbank von Project Honey Pot](https://github.com/pluginkollektiv/antispam-bee/wiki/Dokumentation) (Optional)
 Modernisierung der GUI + Ausklappbare Optionen
 ### Version 1.6 vom 10.05.2010
 Unterstützung von WordPress 3.0
