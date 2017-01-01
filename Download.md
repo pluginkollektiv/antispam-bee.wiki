@@ -1,1 +1,1 @@
-[Download Antispam-Bee](https://wordpress.org/plugins/antispam-bee/)
+[Download Antispam-Bee](https://de.wordpress.org/plugins/antispam-bee/)
