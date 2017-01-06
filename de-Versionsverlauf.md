@@ -160,7 +160,7 @@ Unterstützung von WordPress 3.0
 Umstellung der Mindestvoraussetzung auf WordPress 2.7
 Auslagerung von JavaScript und Stylesheets in eigenständige Dateien
 
-Version 1.5 vom 12.03.2010
+### Version 1.5 vom 12.03.2010
 Keine Prüfung der Kommentare wenn WPtouch die Darstellung der Seiten übernimmt (bei mobilen Geräten der Fall)
 Ausgabe des Counters für Spamkommentare als do_action Hook
 Translation to Portuguese of Brazil
