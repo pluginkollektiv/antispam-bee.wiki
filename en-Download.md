@@ -1,3 +1,14 @@
 Language: [[en|en Download]], [[de|de Download]]
 
 [Download Antispam-Bee](https://wordpress.org/plugins/antispam-bee/)
+
+***
+
+# Jumping marks
+* [[Documentation|en Documentation]]
+* [[Download|en Download]]
+* [[Features|en Features]]
+* [[Functionality|en Functionality]]
+* [[FAQ|en FAQ]]
+* [[Minimum requirements & notes|en Minimum requirements & notes]]
+* [[Changelog|en Changelog]]
