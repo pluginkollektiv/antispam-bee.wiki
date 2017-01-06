@@ -150,3 +150,14 @@ _Implementierung: Antispam Bee 2.5.7_
 #### Tipps & Tricks
 Nachfolgende Links beinhalten Ratschläge für die Anwendung und Optimierung des Antispam-Plugins für WordPress:
 [Spam-Datenbestand reduzieren](https://plus.google.com/+SergejM%C3%BCller/posts/dZmhFZTMTjh)
+
+***
+
+# Sprungmarken
+* [[Dokumentation|de Dokumentation]]
+* [[Download|de Download]]
+* [[Funktionen|de Funktionen]]
+* [[Funktionsweise|de Funktionsweise]]
+* [[Häufige Fragen|de Häufige Fragen]]
+* [[Mindestanforderungen & Hinweise|de Mindestanforderungen & Hinweise]]
+* [[Versionsverlauf|de Versionsverlauf]]
