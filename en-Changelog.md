@@ -1,6 +1,6 @@
 Language: [[en|en Changelog]], [[de|de Versionsverlauf]]
 
-The full english Changelog can be found [here](https://github.com/pluginkollektiv/cachify/blob/master/CHANGELOG.md).
+The full english Changelog can be found [here](https://github.com/pluginkollektiv/antispam-bee/blob/master/CHANGELOG.md).
 
 ***
 
