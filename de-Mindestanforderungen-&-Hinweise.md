@@ -1,3 +1,5 @@
+Language: [[en|en Minimum requirements & notes]], [[de|de Mindestanforderungen & Hinweise]]
+
 ### Mindestanforderungen
 * WordPress 3.8
 * PHP 5.2.4
