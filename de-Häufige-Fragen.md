@@ -1,3 +1,5 @@
+Language: [[en|en FAQ]], [[de|de Häufige Fragen]]
+
 Hat das Online-Handbuch nicht alle Fragen beantwortet? Vielleicht helfen die nachfolgenden Antworten auf die häufig gestellten Fragen.
 
 ### Arbeitet Antispam Bee mit gekürzten IPs?
