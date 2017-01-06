@@ -223,3 +223,14 @@ Möglichkeit Spam zu markieren, nicht sofort zu löschen
 
 ### Version 0.1 vom 03.01.2009:
 WordPress-Plugin Antispam Bee geht online
+
+***
+
+# Sprungmarken
+* [[Dokumentation|de Dokumentation]]
+* [[Download|de Download]]
+* [[Funktionen|de Funktionen]]
+* [[Funktionsweise|de Funktionsweise]]
+* [[Häufige Fragen|de Häufige Fragen]]
+* [[Mindestanforderungen & Hinweise|de Mindestanforderungen & Hinweise]]
+* [[Versionsverlauf|de Versionsverlauf]]
