@@ -1,3 +1,5 @@
+Language: [[en|en Features]], [[de|de Funktionen]]
+
 Woran besteht der Unterschied zu existierenden Lösungen? 
 Antispam Bee …
 * … speichert keine IP-Adressen.
