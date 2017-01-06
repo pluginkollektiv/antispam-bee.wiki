@@ -1,3 +1,5 @@
+Language: [[en|en Functionality]], [[de|de Funktionsweise]]
+
 Mit der letztens vorgestellten und ausführlich beschriebenen Möglichkeit, wo es darum ging Templates händisch für den Spamabwehr vorzubereiten, reduzierte sich das gesamte Spam-Aufkommen bis auf mickrige, jedoch zugegeben nervige fünf Prozent. Kein schlechter Wert, doch es geht definitiv besser: Seit dem Einsatz von Antispam Bee ist überhaupt kein automatischer Spam mehr durchgekommen. 
 
 **Im Klartext: Absolut kein Spam mehr im Blog!**
