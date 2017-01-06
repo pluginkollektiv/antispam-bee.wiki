@@ -6,7 +6,7 @@ Language: [[en|en Minimum requirements & notes]], [[de|de Mindestanforderungen &
 
 ### Hinweise
 Nach der Inbetriebnahme der Antispam-Lösung ist das Kommentarformular auf die technische Funktionsweise zu kontrollieren.
-Beim Löschen der Antispam Bee gehen Daten für das Dashboard Widget und den Dashboard Counter im WordPress Adminbereich verloren.
+Beim Löschen von Antispam Bee gehen Daten für das Dashboard Widget und den Dashboard Counter im WordPress Adminbereich verloren.
 WordPress-Plugins Jetpack Comments und Disqus laden das Kommentarformular in einem iFrame. Darauf hat Antispam Bee keinerlei Zugriff und kann den Spam-Schutz nicht anwenden.
 Keine Unterstützung für AJAX-getriebene Kommentarformulare.
 
