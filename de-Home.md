@@ -1,3 +1,5 @@
+Language: [[en|Home]], [[de|de Home]]
+
 Antispam Bee: Das WordPress-Plugin für den Schutz gegen Spam
 Antispam Bee versteht sich als eine effiziente und zuverlässige, smarte und einfach zu installierende Antispam-Lösung für WordPress-Blogs.
 ![AntiSpam Bee Maskottchen ](https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam_bee.png)
@@ -17,4 +19,12 @@ Spam, das leidige Thema der Blogger. Wie gut, dass es für WordPress bereits Lö
 
 [Versionsverlauf](https://github.com/pluginkollektiv/antispam-bee/wiki/Versionsverlauf)
 
-Dieses Wiki hat die Aufgabe, Plugin-Nutzer_Innen bei der Installation, Einrichtung und Erweiterung des Plugins zu unterstützen.
+***
+
+# Sprungmarken
+* [[Dokumentation|de Dokumentation]]
+* [[Download|de Download]]
+* [[Funktionen|de Funktionen]]
+* [[Funktionsweise|de Funktionsweise]]
+* [[Mindestanforderungen & Hinweise|de Mindestanforderungen & Hinweise]]
+* [[Versionsverlauf|de Versionsverlauf]]
