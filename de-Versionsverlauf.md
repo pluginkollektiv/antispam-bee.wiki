@@ -1,3 +1,5 @@
+Language: [[en|en Changelog]], [[de|de Versionsverlauf]]
+
 ### Version 2.6.7 vom 16.05.2015
 Entfernung der Funktionen Kommentare nur in einer Sprache zulassen und Bestimmte Länder blockieren bzw. erlauben aus finanziellen Gründen
 Weiterführende Informationen zum Update auf [Google+](https://plus.google.com/u/0/+SergejM%C3%BCller/posts/ZyquhoYjUyF)
