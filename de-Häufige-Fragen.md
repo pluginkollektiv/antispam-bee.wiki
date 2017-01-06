@@ -29,3 +29,14 @@ Bedauerlicherweise setzt Project Honey Pot für die Nutzung einen registrierungs
 Genau diese Registrierung empfanden sehr viele Antispam Bee Nutzer als störend – eben aus Angst vor eventuellen Verpflichtungen, Zahlungen und Spam-Zusendungen an die hinterlassene E-Mail-Adresse. Heutzutage auch irgendwie verständlich.
 Mit [Stop Forum Spam](http://www.stopforumspam.com/) wurde brauchbare Alternative gefunden, die über qualitativ hochwertige und aktuelle Datenbestände verfügt. Dabei verlangt der Dienst keine Authentifizierung der Anwender.
 Die Nutzung der öffentlichen Spammer-Datenbank steht als Plugin-Option “Öffentliche Spamdatenbank berücksichtigen” zur Verfügung und wird oben detailliert vorgestellt.
+
+***
+
+# Sprungmarken
+* [[Dokumentation|de Dokumentation]]
+* [[Download|de Download]]
+* [[Funktionen|de Funktionen]]
+* [[Funktionsweise|de Funktionsweise]]
+* [[Häufige Fragen|de Häufige Fragen]]
+* [[Mindestanforderungen & Hinweise|de Mindestanforderungen & Hinweise]]
+* [[Versionsverlauf|de Versionsverlauf]]
