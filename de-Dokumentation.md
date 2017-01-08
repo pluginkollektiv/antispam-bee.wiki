@@ -17,44 +17,44 @@ Die Reihenfolge der gelisteten Filter entspricht exakt der Prüfungshierarchie i
 Autoren mit bereits freigegebenen Kommentaren wird nach der Scharfschaltung der Option immer vertraut. Kommentare dieser Nutzer werden zu keiner Zeit geprüft bzw. in Frage gestellt. E-Mail-Adresse dient als Identifikator.
 _Implementierung: Antispam Bee 1.4_
 
-****– Kommentatoren mit Gravatar vertrauen****
+#### Kommentatoren mit Gravatar vertrauen
 Antispam Bee prüft auf Existenz eines gültigen [Gravatar Prüfung](https://de.gravatar.com/). Kommentatoren mit Gravatar wird vertraut, weitere Antispam-Prüfungen des Kommentars entfallen.
 **Datenschutz:** Das Gravatar-Bild lässt sich anhand der [MD-5](https://de.wikipedia.org/wiki/Message-Digest_Algorithm_5)-verschlüsselten E-Mail-Adresse des Kommentators ermitteln ([personenbezogener Daten nicht erlaubt](https://www.ldi.nrw.de/mainmenu_Datenschutz/Inhalt/FAQ/PersonenbezogeneDaten.php)). Anderweitige Daten des Kommentators wie z.B. die IP-Adresse sind kein Bestandteil der Übertragung. Die Einstellung ist optional und im Auslieferungszustand nicht aktiv.
 _Implementierung: Antispam Bee 2.6.5_
 
-****– Kommentarzeit berücksichtigen****
+#### Kommentarzeit berücksichtigen
 Berücksichtigung der Kommentarzeit. [Details auf Google+](https://plus.google.com/wm/4/+SergejM%C3%BCller/posts/73EbP6F1BgC).
-Implementierung: Antispam Bee 2.6.4
+_Implementierung: Antispam Bee 2.6.4_
 
-**– BBCode als Spam einstufen**
+#### BBCode als Spam einstufen
 Bei zahlreichen Spam-Kommentaren handelt es sich um reinen Forum-Spam, welcher massenhaft an WordPress-Blogs verschickt wird. Ob es sich dabei um ein Missgeschick der Programmierer handelt, bleibt ungeklärt.
 Fakt ist: Kommentare mit [BBCode](https://de.wikipedia.org/wiki/BBCode) im Inhalt sind eindeutig Spam. Es sei denn, im Blog wurden WordPress-Plugins installiert, um Kommentatoren die Nutzung von Bulletin Board Code zu erlauben. Ist Letztes der Fall, so darf die Einstellung nicht eingeschaltet werden.
 Bei aktiver Option prüft Antispam Bee ankommende Kommentare auf die Existenz von BBCode-Links.
 _Implementierung: Antispam Bee 2.5.1_
 
-**– IP-Adresse des Kommentators validieren**
+#### IP-Adresse des Kommentators validieren
 Als zusätzliche Erkennungsmethode zieht Antispam Bee verfügbare Netzwerkinformationen des Absenders (z.B. [Hostname](https://de.wikipedia.org/wiki/Hostname)) heran und wertet diese anonym und gewinnbringend aus. Die Analyse erfolgt direkt im Blog ohne externe Dienste.
 _Implementierung: Antispam Bee 1.4_
 
-**– Reguläre Ausdrücke anwenden**
+#### Reguläre Ausdrücke anwenden
 Es gibt Spam-Kommentare, die entsprechen einem bestimmten Muster. Diese Schwachstelle nutzt Antispam Bee aus, um unerwünschte Kommentar-Einträge zu filtern. Hierzu werden auf Attribute eines WordPress-Kommentars (Kommentartext, E-Mail-Adresse, Link und IP) vordefinierte und/oder durch Plugin-Nutzer festgelegte [Reguläre Ausdrücke ](http://de.wikipedia.org/wiki/Regul%C3%A4rer_Ausdruck) angewendet. Die Suche soll eindeutige Zusammenhänge erkennen und Ankömmlinge als Spam einstufen.
 Erfahrene Anwender können also eigene Filter kreieren, welche Antispam Bee zu Spam-Erkennung nutzt. Dafür wurde eine Schnittstelle geschaffen, die weitere RegExp-Regeln annimmt und verarbeitet. [Beispiel auf GitHub ](https://gist.github.com/4242142) zeigt die Methodik der Filter-Erweiterung.
 Sieht simpel aus, doch die Option ist sehr mächtig und vielfältig: Benutzerdefinierte und an die aktuelle Art des Spam-Aufkommens angepasste Antispam-Regel lassen sich jederzeit bestimmen. Fazit: Schnellere Reaktion bei weniger Spam.
 Einschränkung: Nur für Kommentare
 _Implementierung: Antispam Bee 2.5.2_
 
-**– Lokale Spamdatenbank einbeziehen**
+#### Lokale Spamdatenbank einbeziehen
 Antispam Bee gleicht die URL, IP- und E-Mail-Adresse abgegebener Kommentare mit lokal verfügbaren Werten der bereits als Spam gekennzeichneten Kommentare ab – diese befinden sich in der Blog-Datenbank. Im Klartext: Existiert im Blog bereits ein Spam-Eintrag mit identischer IP oder URL oder E-Mail-Adresse, so wird auch dieser Versuch zu kommentieren als Schädling eingestuft und je nach Einstellungen entsprechend behandelt (markiert oder gelöscht).
 Für die steigende Effektivität der Option durch einen reichhaltigen Datenbestand an lokalem Spam, gehört die Option “Erkannten Spam kennzeichnen, nicht löschen” aktiviert. Eine größere Datenmenge bedeutet automatisch eine höhere Trefferquote für eingehende Spam-Versuche innerhalb eines WordPress-Blogs.
 _Implementierung: Antispam Bee 2.0_
 
-**– Öffentliche Spamdatenbank berücksichtigen**
+#### Öffentliche Spamdatenbank berücksichtigen
 Diese Funktionalität basiert auf progressivem Datenbestand von [Stop Forum Spam](http://www.stopforumspam.com/) mit IP-Adressen aktiver Spammer. Ist ein Kommentar-Spammer im Informationsspeicher des kostenlosen Dienstes vertreten, so stuft Antispam Bee den zugehörigen Beitrag ebenfalls als Missbrauch ein.
 Je nach Einstellung der Option Eingehende Ping- und Trackbacks ignorieren betrifft diese Vorgehensweise auch Neuzugänge via Trackbacks.
 Datenschutz: Die alleinige IP-Adresse des Kommentators wird an den genannten Online-Service zwecks Status-Abfrage kommuniziert. Anderweitige Daten werden weder gesendet noch gespeichert. In Blogs innerhalb der EU-Länder sollte diese Option nicht aktiviert werden, da IP-Adressen in ungekürzter und unverschlüsselter Form übertragen werden. Das ist technisch unvermeidbar, da Spammer-Datenbanken mit vollständigen und unverschlüsselten IP-Adressen arbeiten und solche auch zur Kommunikation voraussetzen.
 _Implementierung: Antispam Bee 1.7_
 
-**– Bestimmte Länder blockieren bzw. erlauben**
+#### Bestimmte Länder blockieren bzw. erlauben
 Antispam Bee ist in der Lage das Herkunftsland eines Kommentars anhand der verwendeten IP-Adresse zu identifizieren. Auf diesem Merkmal basierend können abgesetzte Kommentare und Trackbacks aus festgelegten Ländern unterbunden (z.B. aus Asien) oder explizit freigegeben (z.B. nur Europaländer) werden.
 Der Länderfilter befindet sich kurz vorm Ende der langen Prüfroutine, wird also mit einer niedrigen Priorität behandelt. Würde also ein Kommentar alle Schutzmaßnahmen bestehen, entscheidet am Ende dieser Filter, ob das Element als valider Kommentar durchgeht. Die Funktion ist also eine weitere, manuell justierbare Prüfmethode des Antispam-Plugins.
 Beim Aktivieren der Option kommen zwei zusätzliche Felder zum Vorschein, die dem Filter als Grundlage dienen: Blacklist & Whitelist. Entweder oder: Nur eine der Listen darf gefüllt sein, eine Kombination aus beiden Datenbeständen ist nicht möglich. Ist die Plugin-Option Eingehende Ping- und Trackbacks ignorieren in der Spalte SONSTIGES aktiv, so werden Trackbacks vom Ländercheck ausgeschlossen.
@@ -64,7 +64,7 @@ _**_Datenschutz:_**_ Zur Ermittlung des geografischen Standortes sendet Antispam
 Eingestellt: Antispam Bee 2.6.7 ([Warum?](https://plus.google.com/u/0/+SergejM%C3%BCller/posts/ZyquhoYjUyF))
 _Implementierung: Antispam Bee 1.7_
 
-– Kommentare nur in einer Sprache zulassen
+#### Kommentare nur in einer Sprache zulassen
 Der meiste Spam fällt durch seine “unpassende” Sprache auf: Englische Kommentare verfasst im deutschsprachigen Blog sind meist unerwünschte Werbebotschaften – je nach Zielgruppe des Blogs gibt es sicherlich Ausnahmen. Dieses Kriterium nutzt Antispam Bee für die Spam-Erkennung und Bekämpfung.
 Nach der Aktivierung des Schalters und der Auswahl gewünschter Sprache, sorgt das WordPress-Plugin dafür, dass Kommentare ausschließlich in gewählter Sprache zugelassen werden. Kommentareinträge in anderen Sprachvariationen stuft das Tool permanent als Spam ein.
 Datenschutz: Zur Ermittlung der Sprache wird Google Übersetzer genutzt. Dabei überträgt Antispam Bee den Kommentartext an den Online-Dienst. Anderweitige Daten des Kommentators oder des verwendeten WordPress-Systems sind kein Bestandteil der Übertragung. Die Einstellung ist optional und im Auslieferungszustand nicht aktiv. HTTPS-Verbindung.
@@ -72,39 +72,40 @@ Einschränkung: Nur für Kommentare
 Eingestellt: Antispam Bee 2.6.7 ([Warum?](https://plus.google.com/u/0/+SergejM%C3%BCller/posts/ZyquhoYjUyF))
 Implementierung: Antispam Bee 2.0
 
-#### ERWEITERT
+## ERWEITERT
 
 ![https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-erweitert.png](https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-erweitert.png)
-**– Erkannten Spam kennzeichnen, nicht löschen**
+
+#### Erkannten Spam kennzeichnen, nicht löschen
 Die aktive Option markiert jeden verdächtigen Kommentar und Trackback als Spam. Im inaktiven Zustand löscht Antispam Bee jeden Spamversuch ohne diesen in WordPress zu speichern. Mit der Aktivierung stehen jedem Plugin-Anwender zusätzliche Feinjustierungen zur Verfügung, die nachfolgend erklärt sind.
 _Implementierung: Antispam Bee 0.2_
 
-**– Bei Spam via E-Mail informieren**
+#### Bei Spam via E-Mail informieren
 Über eingehende Spam-Kommentare kann der zuständige Blog-Administrator via E-Mail benachrichtigt werden. Die E-Mail beinhaltet Kommentar-relevante Daten und weiterführende Links. Seit Antispam Bee 2.5.7 kann der [http://codex.wordpress.org/Function_Reference/add_filter](http://codex.wordpress.org/Function_Reference/add_filter) antispam_bee_notification_subject genutzt werden, um einen benutzerdefinierten Betreff für Benachrichtigungen zu definieren.
 _Implementierung: Antispam Bee 1.2_
 
-**– Spamgrund zum Kommentar nicht speichern**
+#### Spamgrund zum Kommentar nicht speichern
 Im Auslieferungszustand speichert Antispam Bee den Verdachtsgrund in Kommentar-Metadaten. Ermittelte Werte listet Antispam Bee in der separaten Tabellenspalte innerhalb der Übersicht mit Spam-Kommentaren auf. Die aktivierte Option unterbindet die Speicherung des Verdachtsgrundes und blendet die genannte Spalte in der Spam-Übersicht aus.
 _Implementierung: Antispam Bee 2.6.0_
 
-**– Vorhandenen Spam nach X Tagen löschen**
+#### Vorhandenen Spam nach X Tagen löschen
 Spam-Einträge, die älter als X Tage sind, werden vom Plugin selbsttätig aus der Spam-Übersicht entfernt. Dadurch bleibt die Größe der Datenbank so klein wie nötig. Ist die Option Lokale Spamdatenbank einbeziehen aktiv, ist es wiederum von Vorteil, über eine größere Menge an bereits erkanntem Spam zu verfügen.
 _Implementierung: Antispam Bee 0.7_
 
-**– Aufbewahrung gilt nur für …**
+#### Aufbewahrung gilt nur für …
 Die aktive Option gepaart mit der Auswahlbox legt für den ausgewählten Typ eine Ausnahme an. Beispiel: Aufbewahrung gilt für Trackbacks würde verdächtige Kommentare unverzüglich löschen, dubiose Trackbacks werden dagegen als Spam markiert und niemals gelöscht. Bei diesem Beispiel wird Kommentarspam stets entfernt, verdächtige Trackbacks können vom Admin geprüft werden.
 _Implementierung: Antispam Bee 0.9_
 
-**– Bei definierten Spamgründen sofort löschen**
+#### Bei definierten Spamgründen sofort löschen
 Das vom Plugin künstlich gesetzte und von meisten Spam-Bots ausgefüllte Formularfeld erkennt zuverlässig nahezu 99 Prozent des gesamten Spam-Aufkommens in WordPress-Blogs. Die „False Positive“-Rate gleicht dagegen einer Null. Wozu dann solchen Spam aufbewahren und darüber per E-Mail benachrichtigt werden? Muss nicht zwingend sein.
 Antispam Bee 2.4 bringt einen internen Filter mit, welcher den erkannten Spam je nach Verdachtsgrund (siehe unten) sofort löscht. Auf diese Weise lässt der Administrator lediglich Spam-Einträge mit fehleranfälligeren Ursachen (Sprache, Landbegrenzung, etc.) im Kommentarbereich des Blogs aufbewahren. Zur Kontrolle oder für die Lernfähigkeit.
 Für diesen Zweck hält das Antispam-Plugin eine Liste mit möglichen Verdachtsgründen zur Auswahl bereit. Kommt ein Kommentar bzw. Trackback mit einem der Gründe aus dieser – vom Nutzer selektierten – Liste herein, entfernt das Plugin den Ankömmling ohne zu zögern. „Parasiten“, die aus anderen Gründen als Spam eingestuft sind, markiert Antispam Bee dagegen nach wie vor und verschickt je nach Einstellung eine passende Benachrichtigung.
 _Implementierung: Antispam Bee 2.4_
 
-#### SONSTIGES
+## SONSTIGES
 ![https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-sonstiges.png](https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-sonstiges.png)
 
-**– Statistiken als Dashboard-Widget generieren**
+#### Statistiken als Dashboard-Widget generieren
 Als interaktives Dashboard-Widget im Administrationsbereich: Einen schnellen Überblick über den täglichen Spamaufkommen verschafft der grafisch aufbereitete Zeitverlauf der letzten 30 Tage.
 _Implementierung: Antispam Bee 1.9_
 
@@ -112,21 +113,21 @@ _Implementierung: Antispam Bee 1.9_
 Antispam Bee Dashboard Statistik
 
 
-**– Spam-Anzahl auf dem Dashboard anzeigen**
+#### Spam-Anzahl auf dem Dashboard anzeigen
 Ist das Antispam-Plugin so konfiguriert, dass betrügerische Kommentare markiert (also nicht gelöscht werden), so ist die Gesamtzahl solcher Einträge auf dem Dashboard innerhalb der Kachel Auf einen Blick als Spam in Rot abgebildet.
 Wird der Spam von Antispam Bee jedoch unverzüglich eliminiert (ohne zu speichern), blendet diese Option eine zusätzliche Spalte mit der Summe der insgesamt erkannten Spam-Kommentare auf dem Dashboard ein. Die Zahl lässt sich im aktuellen Theme ausgeben. Dazu gehört der nachfolgende Code im WordPress-Template an der gewünschten Stelle eingebunden.
-Implementierung: Antispam Bee 1.2
+_Implementierung: Antispam Bee 1.2_
 `<a href="http://antispambee.de">Antispam Bee</a> hat den Blog vor
 <?php do_action('antispam_bee_count') ?> Spam-Kommentaren bewahrt`
 
 
-**– Eingehende Ping- und Trackbacks ignorieren**
+#### Eingehende Ping- und Trackbacks ignorieren
 Per Default werden alle eingehende Ping- und Trackbacks vom Antispam-Plugin analysiert und bei Verdacht zur Spambehandlung markiert. Die Aktivierung dieser Option schaltet die automatische Prüfung der ankommenden Blog-Benachrichtigungen vollständig ab.
-Implementierung: Antispam Bee 0.4
+_Implementierung: Antispam Bee 0.4_
 
-**– Kommentarformular auf Archivseiten**
+#### Kommentarformular auf Archivseiten
 Typischer Einsatzort eines Kommentarformulars ist die Artikelseite (Posts bzw. Pages). Antispam Bee überwacht an den Stellen die Kommentare auf unerwünschte Werbung. Ist das Kommentarformular auch in anderen Bereichen des Blogs wie z.B. Archivseiten eingebunden, so gehört diese Tatsache durch die Aktivierung der Checkbox an das Plugin kommuniziert.
-Implementierung: Antispam Bee 1.3
+_Implementierung: Antispam Bee 1.3_
 
 #### Verdachtsgründe der Spamerkennung
 Antispam Bee unterscheidet zwischen diversen Verdachtsgründen. Kurz: Aus welchem Grund wurde der aktuelle Kommentar oder Trackback als Spam klassifiziert? Diese Gründe kommuniziert die Antispam-Lösung an Blogger, indem der aktuelle Verdachtsgrund in der Benachrichtigungsmail und im Hinweis [Als Spam markiert von Antispam Bee] in der Kommentarübersicht des Blogs bekannt gegeben werden.
@@ -144,14 +145,14 @@ Diese Verdachtsgründe sind implementiert und haben folgende Bedeutung:
 * Ländercode	Bestimmte Länder blockieren bzw. erlauben
 * Sprache	Kommentare nur in einer Sprache zulassen
 
-####Logdatei für Fail2Ban
+###Logdatei für Fail2Ban
 Das Antispam-Plugin ist in der Lage, erkannten Spam in einer Logdatei zu protokollieren. Das kann sehr nützlich sein, um Spam-Anfragen mithilfe von [Fail2Ban](https://github.com/sergejmueller/sergejmueller.github.io/wiki/Fail2Ban:-IP-Firewall) bereits auf der Server-Ebene zu erkennen und abzuwehren. Für diesen Zweck kann eine [Filterdatei](https://tamcore.eu/spammer-mit-fail2ban-und-antispam-bee-loswerden/) für die Fail2Ban-Konfiguration genutzt werden.
 Simple Inbetriebnahme der Funktion: In der WordPress-Konfigurationsdatei wp-config.php das Logging für Antispam Bee aktivieren, indem der Konstante ANTISPAM_BEE_LOG_FILE der Server-Pfad zum Logfile zugewiesen wird. Die Datei muss beschreibbar sein.
 Exemplarisch:
 `define('ANTISPAM_BEE_LOG_FILE', '/var/log/spam.log');`
 _Implementierung: Antispam Bee 2.5.7_
 
-#### Tipps & Tricks
+### Tipps & Tricks
 Nachfolgende Links beinhalten Ratschläge für die Anwendung und Optimierung des Antispam-Plugins für WordPress:
 [Spam-Datenbestand reduzieren](https://plus.google.com/+SergejM%C3%BCller/posts/dZmhFZTMTjh)
 
