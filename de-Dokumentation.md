@@ -4,7 +4,7 @@ Der Funktionsumfang des Antispam-Plugins für WordPress ist überschaubar und ko
 Seit Version 2.4.5 besteht die Optionsseite aus drei Hauptsäulen mit Wahlmöglichkeiten. Die Spalten sind flexibel und reihen sich abhängig von der Fensterbreite nebeneinander an. Nachfolgend werden die einzelnen Spalten als separate Bereiche mit Plugin-Einstellungen vorgestellt.
 
 ### Inhaltsverzeichnis:
-* [[ANTISPAM-REGELN|de Dokumentation#antispam regeln]]
+1. [[ANTISPAM-REGELN|de Dokumentation#antispam regeln]]
 ⋅⋅* [[ANTISPAM-REGELN|de Dokumentation#antispam regeln]]
 
 ## ANTISPAM-REGELN
