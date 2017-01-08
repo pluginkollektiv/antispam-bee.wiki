@@ -4,9 +4,11 @@ Der Funktionsumfang des Antispam-Plugins für WordPress ist überschaubar und ko
 Seit Version 2.4.5 besteht die Optionsseite aus drei Hauptsäulen mit Wahlmöglichkeiten. Die Spalten sind flexibel und reihen sich abhängig von der Fensterbreite nebeneinander an. Nachfolgend werden die einzelnen Spalten als separate Bereiche mit Plugin-Einstellungen vorgestellt.
 
 ### Inhaltsverzeichnis:
-1. [[ANTISPAM-REGELN|de Dokumentation#antispam regeln]]
-⋅⋅* [[Genehmigten Kommentatoren vertrauen|de Dokumentation#genehmigten kommentatoren vertrauen]]
-⋅⋅* [[Kommentatoren mit Gravatar vertrauen|de Dokumentation#kommentatoren mit gravatar vertrauen]]
+* [[ANTISPAM-REGELN|de Dokumentation#antispam regeln]]
+* [[ERWEITERT|de Dokumentation#erweitert]]
+* [[SONSTIGES|de Dokumentation#sonstiges]]
+* [[Logdatei für Fail2Ban|de Dokumentation#logdatei für fail2ban]]
+* [[Tipps & Tricks|de Dokumentation#tipps & tricks]]
 
 ## ANTISPAM-REGELN
 
