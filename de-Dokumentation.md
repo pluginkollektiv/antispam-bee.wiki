@@ -133,7 +133,7 @@ _Implementierung: Antispam Bee 0.4_
 Typischer Einsatzort eines Kommentarformulars ist die Artikelseite (Posts bzw. Pages). Antispam Bee überwacht an den Stellen die Kommentare auf unerwünschte Werbung. Ist das Kommentarformular auch in anderen Bereichen des Blogs wie z.B. Archivseiten eingebunden, so gehört diese Tatsache durch die Aktivierung der Checkbox an das Plugin kommuniziert.
 _Implementierung: Antispam Bee 1.3_
 
-#### Verdachtsgründe der Spamerkennung
+### Verdachtsgründe der Spamerkennung
 Antispam Bee unterscheidet zwischen diversen Verdachtsgründen. Kurz: Aus welchem Grund wurde der aktuelle Kommentar oder Trackback als Spam klassifiziert? Diese Gründe kommuniziert die Antispam-Lösung an Blogger, indem der aktuelle Verdachtsgrund in der Benachrichtigungsmail und im Hinweis [Als Spam markiert von Antispam Bee] in der Kommentarübersicht des Blogs bekannt gegeben werden.
 Diese Verdachtsgründe sind implementiert und haben folgende Bedeutung:
 
@@ -149,7 +149,7 @@ Diese Verdachtsgründe sind implementiert und haben folgende Bedeutung:
 * Ländercode	Bestimmte Länder blockieren bzw. erlauben
 * Sprache	Kommentare nur in einer Sprache zulassen
 
-###Logdatei für Fail2Ban
+### Logdatei für Fail2Ban
 Das Antispam-Plugin ist in der Lage, erkannten Spam in einer Logdatei zu protokollieren. Das kann sehr nützlich sein, um Spam-Anfragen mithilfe von [Fail2Ban](https://github.com/sergejmueller/sergejmueller.github.io/wiki/Fail2Ban:-IP-Firewall) bereits auf der Server-Ebene zu erkennen und abzuwehren. Für diesen Zweck kann eine [Filterdatei](https://tamcore.eu/spammer-mit-fail2ban-und-antispam-bee-loswerden/) für die Fail2Ban-Konfiguration genutzt werden.
 Simple Inbetriebnahme der Funktion: In der WordPress-Konfigurationsdatei wp-config.php das Logging für Antispam Bee aktivieren, indem der Konstante ANTISPAM_BEE_LOG_FILE der Server-Pfad zum Logfile zugewiesen wird. Die Datei muss beschreibbar sein.
 Exemplarisch:
