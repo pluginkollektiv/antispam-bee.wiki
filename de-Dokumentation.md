@@ -5,7 +5,7 @@ Seit Version 2.4.5 besteht die Optionsseite aus drei Hauptsäulen mit Wahlmögli
 
 ### Inhaltsverzeichnis:
 1. [[ANTISPAM-REGELN|de Dokumentation#antispam regeln]]
-⋅⋅* [[ANTISPAM-REGELN|de Dokumentation#antispam regeln]]
+⋅⋅1. [[ANTISPAM-REGELN|de Dokumentation#antispam regeln]]
 
 ## ANTISPAM-REGELN
 
