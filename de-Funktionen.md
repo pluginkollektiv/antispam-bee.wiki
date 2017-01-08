@@ -14,7 +14,7 @@ Antispam Bee …
 * … verwendet kein JavaScript, keine Cookies, keine Timeouts.
 * … nimmt die notwendige Anpassung am Theme selbstständig vor.
 * … schützt vor Spam in Kommentaren, Track- und Pingbacks.
-* … zeigt den Spamaufkommen als Statistik auf dem Dashboard an.
+* … zeigt das Spamaufkommen als Statistik auf dem Dashboard an.
 * … speichert keine Daten auf externen Servern ab.
 * … bedarf keiner permanenten Administration.
 * … markiert verdächtige Beiträge als Spam. Oder löscht sie.
