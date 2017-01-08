@@ -5,7 +5,8 @@ Seit Version 2.4.5 besteht die Optionsseite aus drei Hauptsäulen mit Wahlmögli
 
 ### Inhaltsverzeichnis:
 1. [[ANTISPAM-REGELN|de Dokumentation#antispam regeln]]
-⋅⋅1. [[ANTISPAM-REGELN|de Dokumentation#antispam regeln]]
+⋅⋅* [[Genehmigten Kommentatoren vertrauen|de Dokumentation#genehmigten kommentatoren vertrauen]]
+⋅⋅* [[Kommentatoren mit Gravatar vertrauen|de Dokumentation#kommentatoren mit gravatar vertrauen]]
 
 ## ANTISPAM-REGELN
 
