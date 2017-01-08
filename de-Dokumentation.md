@@ -8,7 +8,7 @@ Seit Version 2.4.5 besteht die Optionsseite aus drei Hauptsäulen mit Wahlmögli
 * [[ERWEITERT|de Dokumentation#erweitert]]
 * [[SONSTIGES|de Dokumentation#sonstiges]]
 * [[Logdatei für Fail2Ban|de Dokumentation#logdatei für fail2ban]]
-* [[Tipps & Tricks|de Dokumentation#tipps & tricks]]
+* [[Tipps & Tricks|de Dokumentation#tipps--tricks]]
 
 ## ANTISPAM-REGELN
 
