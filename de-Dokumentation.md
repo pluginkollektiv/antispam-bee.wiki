@@ -7,6 +7,7 @@ Seit Version 2.4.5 besteht die Optionsseite aus drei Hauptsäulen mit Wahlmögli
 * [[ANTISPAM-REGELN|de Dokumentation#antispam regeln]]
 * [[ERWEITERT|de Dokumentation#erweitert]]
 * [[SONSTIGES|de Dokumentation#sonstiges]]
+* [[Verdachtsgründe der Spamerkennung|de Dokumentation#verdachtsgründe der spamerkennung]]
 * [[Logdatei für Fail2Ban|de Dokumentation#logdatei für fail2ban]]
 * [[Tipps & Tricks|de Dokumentation#tipps--tricks]]
 
