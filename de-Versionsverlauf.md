@@ -1,11 +1,11 @@
 Language: [[en|en Changelog]], [[de|de Versionsverlauf]]
 
-### 2.6.9 vom 15.08.2016
+### Version 2.6.9 vom 15.08.2016
 * Aktualisierung der Spenden Links im gesamten Plugin
 * Behebt einen Fehler, durch den auf dem Dashboard fälschlicherweise JavaScript geladen wird
 * Gewährleistet die Kompatibilität mit der neuesten WordPress-Version
 
-### 2.6.8 vom 12.07.2016
+### Version 2.6.8 vom 12.07.2016
 * eine POT-Datei hinzugefügt
 * deutsche Übersetzung aktualisiert, formale Version hinzugefügt
 * Die Text Domain des Plugins in der ReadMe aktualisiert. Statt einem Unterstrich enthält der Name nun ein Bindestrich.
