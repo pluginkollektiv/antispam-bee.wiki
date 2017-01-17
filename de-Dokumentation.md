@@ -12,13 +12,12 @@ Seit Version 2.4.5 besteht die Optionsseite aus drei Hauptsäulen mit Wahlmögli
 * [[Tipps & Tricks|de Dokumentation#tipps--tricks]]
 
 ## ANTISPAM-REGELN
-
-![Filter in Antispam Bee Einstellungen](https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-filter.png)
+![Filter in den Antispam Bee Einstellungen](https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-filter.png)
 
 Die Reihenfolge der gelisteten Filter entspricht exakt der Prüfungshierarchie im Plugin-Core. Die Rangordnung wurde nicht etwa zufällig festgelegt, der Fokus liegt auf der Entlastung der eigenen Datenbank.
 
 #### Genehmigten Kommentatoren vertrauen
-Autoren mit bereits freigegebenen Kommentaren wird nach der Scharfschaltung der Option immer vertraut. Kommentare dieser Nutzer werden zu keiner Zeit geprüft bzw. in Frage gestellt. E-Mail-Adresse dient als Identifikator.
+Autoren mit bereits freigegebenen Kommentaren wird nach der Scharfschaltung der Option immer vertraut. Kommentare dieser Nutzer werden zu keiner Zeit geprüft bzw. in Frage gestellt. Die E-Mail-Adresse dient als Identifikator.
 _Implementierung: Antispam Bee 1.4_
 
 #### Kommentatoren mit Gravatar vertrauen
