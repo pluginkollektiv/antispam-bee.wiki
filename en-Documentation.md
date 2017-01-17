@@ -10,3 +10,12 @@ Since version 2.4.5, the option page consists of three main columns with choices
 * [[Suspicion of spam detection|en Documentation#suspicion of spam detection]]
 * [[Log file for Fail2Ban|en Documentation#log file for fail2ban]]
 * [[Tipps & Tricks|en Documentation#tipps--tricks]]
+
+## ANTISPAM FILTER
+![Filters in the Antispam Bee settings](https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-filter.png)
+
+The order of the listed filters corresponds exactly to the test order in the plugin core. The rank order was not determined randomly, the focus is to reduce the load on your own database.
+
+#### Trust approved commenters
+Authors with previously released comments will always be trusted with the choice of this option. Comments from these users are not checked or questioned at any time. E-mail address serves as an identifier.
+_Implementation: Antispam Bee 1.4_
