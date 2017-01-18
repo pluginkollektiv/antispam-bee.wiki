@@ -4,9 +4,10 @@ Hat das Online-Handbuch nicht alle Fragen beantwortet? Vielleicht helfen die nac
 
 ### Arbeitet Antispam Bee mit gekürzten IPs?
 Generell ja. Allerdings ist eine Inbetriebnahme des Antispam-Plugins bei gekürzten bzw. annullierten IP-Adressen in Kommentar-Metadaten nicht empfohlen. Da der Name und die E-Mail-Adresse der Kommentare nicht eindeutig sind, ist eine IP-Adresse die einzig verlässliche Kennzahl. Je vollständiger die gespeicherten IP-Adressen sind, desto zuverlässiger auch die Zuordnung bzw. Erkennung von Spam.
+
 ### Warum und wie kann ich Antispam Bee unterstützen?
 Die wichtige Frage nach Warum?: Die permanente Weiterentwicklung des Plugins, die Bearbeitung der Nutzeranfragen auf unterschiedlichsten Kanälen, die Überwachung des Spam-Aufkommens, zahlreiche Testphasen und Updates beanspruchen Zeit. Viel Zeit.
-Zur Analyse der Spam-Kommentare werden sogenannte „Fässer für Honig oder Honey Pots“ aufgestellt, um Spammer anzulocken und deren Verhalten auszuwerten. Dafür sind mehrere Server angemietet. Selbst im Antispam Bee Plugin wird auf kostenpflichtige Dienstleistungen zurückgegriffen (beispielsweise die Erkennung des Herkunftslandes), um auf zuverlässige, aktuelle und stets erreichbare Daten zurückgreifen zu können. Kurz: Der Betrieb der WordPress-Erweiterung und die Forschung im Segment „Antispam“ kosten zusätzlich auch Geld.
+Wir freuen uns daher über jede [Spende](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=8CH5FPR88QYML).
 
 ### Nicht erkannten Spam einreichen?
 Hat das Antispam-Plugin einige Spam-Kommentare durchgelassen, so können diese Kommentare zwecks Analyse gemeldet werden. Hierfür wurde eine [Google Tabelle](http://goo.gl/forms/ITzVHXkLVL) angelegt.
