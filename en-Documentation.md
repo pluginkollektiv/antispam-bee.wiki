@@ -19,3 +19,5 @@ The order of the listed filters corresponds exactly to the test order in the plu
 #### Trust approved commenters
 Authors with previously released comments will always be trusted with the choice of this option. Comments from these users are not checked or questioned at any time. E-mail address serves as an identifier.
 _Implementation: Antispam Bee 1.4_
+
+#### Trust commenters with a Gravatar
