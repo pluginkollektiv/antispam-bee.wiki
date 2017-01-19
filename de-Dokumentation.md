@@ -18,7 +18,7 @@ Die Reihenfolge der gelisteten Filter entspricht exakt der Prüfungshierarchie i
 
 #### Genehmigten Kommentatoren vertrauen
 Autoren mit bereits freigegebenen Kommentaren wird nach der Scharfschaltung der Option immer vertraut. Kommentare dieser Nutzer werden zu keiner Zeit geprüft bzw. in Frage gestellt. Die E-Mail-Adresse dient als Identifikator.
-_Implementierung: Antispam Bee 1.4_
+<br />_Implementierung: Antispam Bee 1.4_
 
 #### Kommentatoren mit Gravatar vertrauen
 Antispam Bee prüft auf Existenz eines gültigen [Gravatar Prüfung](https://de.gravatar.com/). Kommentatoren mit Gravatar wird vertraut, weitere Antispam-Prüfungen des Kommentars entfallen.
