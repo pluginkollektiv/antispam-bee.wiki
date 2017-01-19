@@ -23,7 +23,7 @@ Antispam Bee …
 * … ist in der Lage, Spam je nach Spamgrund zu löschen.
 * … benachrichtigt bei (Spam-)Neuzugängen per E-Mail.
 * … ist auf keine weiteren (Antispam-)Plugins angewiesen.
-* … ist an dieser Stelle vollständig dokumentiert.
+* … ist über dieses Wiki vollständig dokumentiert.
 * … versteht IPv4 und IPv6.
 * … kooperiert mit Fail2Ban.
 * … ist auch für kommerzielle Projekte kostenlos. [Akismet nicht](https://akismet.com/plans/).
