@@ -18,6 +18,9 @@ The order of the listed filters corresponds exactly to the test order in the plu
 
 #### Trust approved commenters
 Authors with previously released comments will always be trusted with the choice of this option. Comments from these users are not checked or questioned at any time. E-mail address serves as an identifier.
-_Implementation: Antispam Bee 1.4_
+<br />_Implementation: Antispam Bee 1.4_
 
 #### Trust commenters with a Gravatar
+Antispam Bee checks for the existence of a valid [gravatar](https://en.gravatar.com/). Commentators with a Gravatar are familiar, further Antispam examinations of the comment will not be done.
+<br />_**Data protection:**_
+<br />_Implementation: Antispam Bee 2.6.5_
