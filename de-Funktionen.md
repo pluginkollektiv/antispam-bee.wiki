@@ -29,7 +29,7 @@ Antispam Bee …
 * … ist auch für kommerzielle Projekte kostenlos. [Akismet nicht](https://akismet.com/plans/).
 
 ### Mehr Transparenz für Antispam Bee
-Im Auslieferungszustand markiert Antispam Bee jeden Schädling als Spam. Spam-Einträge können im WordPress-Administrationsbereich unter Kommentare > Spam angesehen und verwaltet werden. Die ebenfalls in der Spam-Übersicht platzierte Schalfläche Spam leeren entfernt vorhandene Einträge mit nur einem Klick. Die periodische Bereinigung der Liste kann das Plugin ebenfalls übernehmen (dazu [[hier|de Dokumentation#vorhandenen spam nach x tagen löschen]] mehr).
+Im Auslieferungszustand markiert Antispam Bee jeden Schädling als Spam. Spam-Einträge können im WordPress-Administrationsbereich unter Kommentare > Spam angesehen und verwaltet werden. Die ebenfalls in der Spam-Übersicht platzierte Schalfläche "Spam leeren" entfernt vorhandene Einträge mit nur einem Klick. Die periodische Bereinigung der Liste kann das Plugin ebenfalls übernehmen (dazu [[hier|de Dokumentation#vorhandenen spam nach x tagen löschen]] mehr).
 Jede Spam-Erkennung begleitet das Antispam-Plugin mit einer Benachrichtigung via E-Mail. Zusätzlich zu allgemeinen Informationen beinhaltet die E-Mail weiterführende Links zum Löschen und Wiederherstellen des Kommentars. Die Benachrichtigung ist optional und kann in den Einstellungen abgewählt werden.
 
 ***
