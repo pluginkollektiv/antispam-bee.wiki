@@ -22,7 +22,7 @@ Autoren mit bereits freigegebenen Kommentaren wird nach der Scharfschaltung der 
 
 #### Kommentatoren mit Gravatar vertrauen
 Antispam Bee prüft auf Existenz eines gültigen [Gravatar Prüfung](https://de.gravatar.com/). Kommentatoren mit Gravatar wird vertraut, weitere Antispam-Prüfungen des Kommentars entfallen.
-**Datenschutz:** Das Gravatar-Bild lässt sich anhand der [MD-5](https://de.wikipedia.org/wiki/Message-Digest_Algorithm_5)-verschlüsselten E-Mail-Adresse des Kommentators ermitteln ([personenbezogener Daten nicht erlaubt](https://www.ldi.nrw.de/mainmenu_Datenschutz/Inhalt/FAQ/PersonenbezogeneDaten.php)). Anderweitige Daten des Kommentators wie z.B. die IP-Adresse sind kein Bestandteil der Übertragung. Die Einstellung ist optional und im Auslieferungszustand nicht aktiv.
+<br />_**Datenschutz:**_ Das Gravatar-Bild lässt sich anhand der [MD-5](https://de.wikipedia.org/wiki/Message-Digest_Algorithm_5)-verschlüsselten E-Mail-Adresse des Kommentators ermitteln ([personenbezogener Daten nicht erlaubt](https://www.ldi.nrw.de/mainmenu_Datenschutz/Inhalt/FAQ/PersonenbezogeneDaten.php)). Anderweitige Daten des Kommentators wie z.B. die IP-Adresse sind kein Bestandteil der Übertragung. Die Einstellung ist optional und im Auslieferungszustand nicht aktiv.
 <br />_Implementierung: Antispam Bee 2.6.5_
 
 #### Kommentarzeit berücksichtigen
@@ -54,7 +54,7 @@ Für die steigende Effektivität der Option durch einen reichhaltigen Datenbesta
 #### Öffentliche Spamdatenbank berücksichtigen
 Diese Funktionalität basiert auf progressivem Datenbestand von [Stop Forum Spam](http://www.stopforumspam.com/) mit IP-Adressen aktiver Spammer. Ist ein Kommentar-Spammer im Informationsspeicher des kostenlosen Dienstes vertreten, so stuft Antispam Bee den zugehörigen Beitrag ebenfalls als Missbrauch ein.
 Je nach Einstellung der Option Eingehende Ping- und Trackbacks ignorieren betrifft diese Vorgehensweise auch Neuzugänge via Trackbacks.
-Datenschutz: Die alleinige IP-Adresse des Kommentators wird an den genannten Online-Service zwecks Status-Abfrage kommuniziert. Anderweitige Daten werden weder gesendet noch gespeichert. In Blogs innerhalb der EU-Länder sollte diese Option nicht aktiviert werden, da IP-Adressen in ungekürzter und unverschlüsselter Form übertragen werden. Das ist technisch unvermeidbar, da Spammer-Datenbanken mit vollständigen und unverschlüsselten IP-Adressen arbeiten und solche auch zur Kommunikation voraussetzen.
+<br />_**Datenschutz:**_ Die alleinige IP-Adresse des Kommentators wird an den genannten Online-Service zwecks Status-Abfrage kommuniziert. Anderweitige Daten werden weder gesendet noch gespeichert. In Blogs innerhalb der EU-Länder sollte diese Option nicht aktiviert werden, da IP-Adressen in ungekürzter und unverschlüsselter Form übertragen werden. Das ist technisch unvermeidbar, da Spammer-Datenbanken mit vollständigen und unverschlüsselten IP-Adressen arbeiten und solche auch zur Kommunikation voraussetzen.
 <br />_Implementierung: Antispam Bee 1.7_
 
 #### Bestimmte Länder blockieren bzw. erlauben
