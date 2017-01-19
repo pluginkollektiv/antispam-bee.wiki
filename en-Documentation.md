@@ -32,3 +32,11 @@ Consideration of comment time. [Details on Google+](https://plus.google.com/wm/4
 <br />_Implementation: Antispam Bee 2.6.4_
 
 #### BBCode is spam
+Many spam comments are purely forum spam, which is massively sent to WordPress blogs. Whether this is a misbehavior of the programmers remains unclear.
+The fact is: Comments with [BBCode](https://en.wikipedia.org/wiki/BBCode) in the content are clearly spam. Unless WordPress plugins were installed in the blog to allow commentators to use bulletin board code. If this is the case, the setting must not be switched on.
+When activated, Antispam Bee checks incoming comments for the existence of BBCode links.
+<br />_Implementation: Antispam Bee 2.5.1_
+
+#### Validate the ip address of commenters
+As an additional detection method, Antispam Bee checks available network information from the sender (e.g. [hostname](https://en.wikipedia.org/wiki/Hostname)) and evaluates it anonymously and profitably. The analysis takes place directly in the blog without external services.
+<br />_Implementation: Antispam Bee 1.4_
