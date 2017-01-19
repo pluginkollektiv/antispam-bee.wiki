@@ -87,7 +87,7 @@ Die aktive Option markiert jeden verdächtigen Kommentar und Trackback als Spam.
 Über eingehende Spam-Kommentare kann der zuständige Blog-Administrator via E-Mail benachrichtigt werden. Die E-Mail beinhaltet Kommentar-relevante Daten und weiterführende Links. Seit Antispam Bee 2.5.7 kann der [http://codex.wordpress.org/Function_Reference/add_filter](http://codex.wordpress.org/Function_Reference/add_filter) antispam_bee_notification_subject genutzt werden, um einen benutzerdefinierten Betreff für Benachrichtigungen zu definieren.
 <br />_Implementierung: Antispam Bee 1.2_
 
-#### Spamgrund zum Kommentar nicht speichern
+#### Spamgrund des Kommentars nicht speichern
 Im Auslieferungszustand speichert Antispam Bee den Verdachtsgrund in Kommentar-Metadaten. Ermittelte Werte listet Antispam Bee in der separaten Tabellenspalte innerhalb der Übersicht mit Spam-Kommentaren auf. Die aktivierte Option unterbindet die Speicherung des Verdachtsgrundes und blendet die genannte Spalte in der Spam-Übersicht aus.
 <br />_Implementierung: Antispam Bee 2.6.0_
 
