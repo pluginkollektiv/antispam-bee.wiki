@@ -24,3 +24,8 @@ Authors with previously released comments will always be trusted with the choice
 Antispam Bee checks for the existence of a valid [gravatar](https://en.gravatar.com/). Commentators with a Gravatar are familiar, further Antispam examinations of the comment will not be done.
 <br />_**Data protection:**_
 <br />_Implementation: Antispam Bee 2.6.5_
+
+
+
+
+#### Delete existing spam after X days
