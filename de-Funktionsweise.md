@@ -5,7 +5,7 @@ Die Verfahrensweise hinter der Antispam-Erweiterung ist plausibel und kann in nu
 Weder Cookies kommen zum Einsatz, noch wird ein aktiviertes JavaScript benötigt. In Verdachtsfällen benachrichtigt Antispam Bee per E-Mail.
 
 ###Schutz gegen Spam bei Track- und Pingbacks
-Seit Antispam Bee 0.3 prüft das WordPress-Plugin die eingehenden Ping- und Trackbacks auf ihre Gültigkeit und Berechtigung. Während des Kontrollvorgangs werden gekürzte IP-Adressen (Host und Original) des Servers abgeglichen: Stimmen die geprüften IPs nicht überein, wurde der Ping vom anderen Server abgeschickt als die eigentliche IP. Somit also nur simuliert, somit also Spam.
+Seit Antispam Bee 0.3 prüft das WordPress-Plugin die eingehenden Ping- und Trackbacks auf ihre Gültigkeit und Berechtigung. Während des Kontrollvorgangs werden gekürzte IP-Adressen (Host und Original) des Servers abgeglichen: Stimmen die geprüften IPs nicht überein, wurde der Ping von einem anderen Server abgeschickt. Somit also nur simuliert, somit also Spam.
 
 ***
 
