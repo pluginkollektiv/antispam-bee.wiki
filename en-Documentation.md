@@ -27,7 +27,8 @@ Antispam Bee checks for the existence of a valid [gravatar](https://en.gravatar.
 <br />_**Data protection:**_
 <br />_Implementation: Antispam Bee 2.6.5_
 
+#### Consider the comment time
+Consideration of comment time. [Details on Google+](https://plus.google.com/wm/4/+SergejM%C3%BCller/posts/73EbP6F1BgC) (only in german).
+<br />_Implementation: Antispam Bee 2.6.4_
 
-
-
-#### Delete existing spam after X days
+#### BBCode is spam
