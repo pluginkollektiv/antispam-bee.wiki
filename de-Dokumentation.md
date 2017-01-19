@@ -21,7 +21,7 @@ Autoren mit bereits freigegebenen Kommentaren wird nach der Scharfschaltung der 
 <br />_Implementierung: Antispam Bee 1.4_
 
 #### Kommentatoren mit Gravatar vertrauen
-Antispam Bee prüft auf Existenz eines gültigen [Gravatar Prüfung](https://de.gravatar.com/). Kommentatoren mit Gravatar wird vertraut, weitere Antispam-Prüfungen des Kommentars entfallen.
+Antispam Bee prüft auf die Existenz eines gültigen [Gravatars](https://de.gravatar.com/). Kommentatoren mit Gravatar wird vertraut, weitere Antispam-Prüfungen des Kommentars entfallen.
 <br />_**Datenschutz:**_ Das Gravatar-Bild lässt sich anhand der [MD-5](https://de.wikipedia.org/wiki/Message-Digest_Algorithm_5)-verschlüsselten E-Mail-Adresse des Kommentators ermitteln ([personenbezogener Daten nicht erlaubt](https://www.ldi.nrw.de/mainmenu_Datenschutz/Inhalt/FAQ/PersonenbezogeneDaten.php)). Anderweitige Daten des Kommentators wie z.B. die IP-Adresse sind kein Bestandteil der Übertragung. Die Einstellung ist optional und im Auslieferungszustand nicht aktiv.
 <br />_Implementierung: Antispam Bee 2.6.5_
 
