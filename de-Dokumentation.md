@@ -63,16 +63,16 @@ Der Länderfilter befindet sich kurz vorm Ende der langen Prüfroutine, wird als
 Beim Aktivieren der Option kommen zwei zusätzliche Felder zum Vorschein, die dem Filter als Grundlage dienen: Blacklist & Whitelist. Entweder oder: Nur eine der Listen darf gefüllt sein, eine Kombination aus beiden Datenbeständen ist nicht möglich. Ist die Plugin-Option Eingehende Ping- und Trackbacks ignorieren in der Spalte SONSTIGES aktiv, so werden Trackbacks vom Ländercheck ausgeschlossen.
 In der Blacklist werden zweistellige [Ländercodes](http://www.iso.org/iso/country_names_and_code_elements) im ISO-Format Leerzeichen-separiert eingetragen. Kommentare dieser Länder blockiert das Plugin, andere Länder sind freigegeben. Exemplar: CN US – unterbindet alle Kommentare aus China und den USA, die Restwelt hat dagegen freie (Kommentar-)Eintritt.
 Die Whitelist verwaltet Ländercodes, die eine exklusive Genehmigung zum Kommentieren haben. Leser nur aus diesen Ländern dürfen Kommentare und Pings hinterlassen, Einträge der restlichen Region werden automatisch als Spam eingestuft und behandelt. Exemplar: DE AT CH als Wert erlaubt nur Deutschland, Österreich und die Schweiz als Kommentatorländer. Der Rest stirbt.
-_**Datenschutz:**_ Zur Ermittlung des geografischen Standortes sendet Antispam Bee die anonymisierte, also gekürzte IP-Adresse des Kommentators an die API des Online-Dienstes MaxMind. Anderweitige Daten des Kommentators oder des verwendeten WordPress-Systems sind kein Bestandteil der Übertragung. Die Einstellung ist optional und im Auslieferungszustand nicht aktiv. Die Kosten für MaxMind trägt der Entwickler. HTTPS-Verbindung.
-**Eingestellt: Antispam Bee 2.6.7** ([Warum?](https://plus.google.com/u/0/+SergejM%C3%BCller/posts/ZyquhoYjUyF))
+<br />_**Datenschutz:**_ Zur Ermittlung des geografischen Standortes sendet Antispam Bee die anonymisierte, also gekürzte IP-Adresse des Kommentators an die API des Online-Dienstes MaxMind. Anderweitige Daten des Kommentators oder des verwendeten WordPress-Systems sind kein Bestandteil der Übertragung. Die Einstellung ist optional und im Auslieferungszustand nicht aktiv. Die Kosten für MaxMind trägt der Entwickler. HTTPS-Verbindung.
+<br />**Eingestellt: Antispam Bee 2.6.7** ([Warum?](https://plus.google.com/u/0/+SergejM%C3%BCller/posts/ZyquhoYjUyF))
 <br />_Implementierung: Antispam Bee 1.7_
 
 #### Kommentare nur in einer Sprache zulassen
 Der meiste Spam fällt durch seine “unpassende” Sprache auf: Englische Kommentare verfasst im deutschsprachigen Blog sind meist unerwünschte Werbebotschaften – je nach Zielgruppe des Blogs gibt es sicherlich Ausnahmen. Dieses Kriterium nutzt Antispam Bee für die Spam-Erkennung und Bekämpfung.
 Nach der Aktivierung des Schalters und der Auswahl gewünschter Sprache, sorgt das WordPress-Plugin dafür, dass Kommentare ausschließlich in gewählter Sprache zugelassen werden. Kommentareinträge in anderen Sprachvariationen stuft das Tool permanent als Spam ein.
-Datenschutz: Zur Ermittlung der Sprache wird Google Übersetzer genutzt. Dabei überträgt Antispam Bee den Kommentartext an den Online-Dienst. Anderweitige Daten des Kommentators oder des verwendeten WordPress-Systems sind kein Bestandteil der Übertragung. Die Einstellung ist optional und im Auslieferungszustand nicht aktiv. HTTPS-Verbindung.
-Einschränkung: Nur für Kommentare
-**Eingestellt: Antispam Bee 2.6.7** ([Warum?](https://plus.google.com/u/0/+SergejM%C3%BCller/posts/ZyquhoYjUyF))
+<br />_**Datenschutz:**_ Zur Ermittlung der Sprache wird Google Übersetzer genutzt. Dabei überträgt Antispam Bee den Kommentartext an den Online-Dienst. Anderweitige Daten des Kommentators oder des verwendeten WordPress-Systems sind kein Bestandteil der Übertragung. Die Einstellung ist optional und im Auslieferungszustand nicht aktiv. HTTPS-Verbindung.
+<br />Einschränkung: Nur für Kommentare
+<br />**Eingestellt: Antispam Bee 2.6.7** ([Warum?](https://plus.google.com/u/0/+SergejM%C3%BCller/posts/ZyquhoYjUyF))
 <br />_Implementierung: Antispam Bee 2.0_
 
 ## ERWEITERT
