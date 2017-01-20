@@ -47,3 +47,8 @@ Experienced users can create their own filters, which Antispam Bee can use for s
 Looks simple, but the option is very powerful and diverse: custom antispam rules that are adapted to the current type of spam can be determined at any time. Conclusion: Faster response with less spam.
 Restriction: For comments only
 <br />_Implementation: Antispam Bee 2.5.2_
+
+#### Look in the local spam database
+Antispam Bee compares the URL, IP and email addresses of posted comments with locally available values of spam-marked comments - which are in the blog database. In plaintext: If the blog already contains a spam entry with an identical IP, URL or e-mail address, this attempt to comment is classified as a pest and treated accordingly (marked or deleted) depending on the settings.
+The option "Mark as spam, do not delete" should be activated for the increasing effectiveness of the option through a rich set of data of local spam. A larger amount of data automatically means a higher hit rate for incoming spam attempts within a WordPress blog.
+<br />_Implementation: Antispam Bee 2.0_
