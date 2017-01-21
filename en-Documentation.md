@@ -87,3 +87,13 @@ The plugin created artificially comment form and which is filled by most spam bo
 Antispam Bee 2.4 brings an internal filter, which immediately deletes the detected spam depending on the reason (see below). In this way, the administrator can only keep spam entries with more error-prone causes (language, country limit etc.) in the comment area of ​​the blog. For control or learning.
 For this purpose, the Antispam plugin provides a list of possible suspicious reasons to choose from. If a comment or trackback comes up with one of the reasons from this - user selected - list, the plugin removes the newcomer without hesitation. "Parasites", which are classified for reasons other than spam, are marked by Antispam Bee and Antispam Bee will sent a suitable notification depending on the setting.
 <br />_Implementation: Antispam Bee 2.4_
+
+## MORE
+![https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-sonstiges.png](https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-sonstiges.png)
+
+#### Statistics on the dashboard
+As an interactive dashboard widget in the administration area: A quick overview of the daily spam traffic is provided by the graphically prepared timeline of the last 30 days.
+<br />_Implementation: Antispam Bee 1.9_
+
+![Antispam Bee statistics Dashboard](https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-statistik.png)
+Antispam Bee statistics on the dashboard
