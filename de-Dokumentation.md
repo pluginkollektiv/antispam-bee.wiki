@@ -124,7 +124,7 @@ Wird der Spam von Antispam Bee jedoch unverzüglich eliminiert (ohne zu speicher
 
 
 #### Eingehende Ping- und Trackbacks ignorieren
-Per Default werden alle eingehende Ping- und Trackbacks vom Antispam-Plugin analysiert und bei Verdacht zur Spambehandlung markiert. Die Aktivierung dieser Option schaltet die automatische Prüfung der ankommenden Blog-Benachrichtigungen vollständig ab.
+Standardmäßig werden alle eingehende Ping- und Trackbacks vom Antispam-Plugin analysiert und bei Verdacht zur Spambehandlung markiert. Die Aktivierung dieser Option schaltet die automatische Prüfung der ankommenden Blog-Benachrichtigungen vollständig ab.
 <br />_Implementierung: Antispam Bee 0.4_
 
 #### Kommentarformular auf Archivseiten
