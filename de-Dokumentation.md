@@ -60,7 +60,7 @@ Je nach Einstellung der Option "Eingehende Ping- und Trackbacks ignorieren" betr
 #### Bestimmte Länder blockieren bzw. erlauben
 Antispam Bee ist in der Lage das Herkunftsland eines Kommentars anhand der verwendeten IP-Adresse zu identifizieren. Auf diesem Merkmal basierend können abgesetzte Kommentare und Trackbacks aus festgelegten Ländern unterbunden (z.B. aus Asien) oder explizit freigegeben (z.B. nur Europaländer) werden.
 Der Länderfilter befindet sich kurz vor dem Ende der langen Prüfroutine, wird also mit einer niedrigen Priorität behandelt. Würde also ein Kommentar alle Schutzmaßnahmen bestehen, entscheidet am Ende dieser Filter, ob das Element als valider Kommentar durchgeht. Die Funktion ist also eine weitere, manuell justierbare Prüfmethode des Antispam-Plugins.
-Beim Aktivieren der Option kommen zwei zusätzliche Felder zum Vorschein, die dem Filter als Grundlage dienen: Blacklist & Whitelist. Entweder oder: Nur eine der Listen darf gefüllt sein, eine Kombination aus beiden Datenbeständen ist nicht möglich. Ist die Plugin-Option Eingehende Ping- und Trackbacks ignorieren in der Spalte SONSTIGES aktiv, so werden Trackbacks vom Ländercheck ausgeschlossen.
+Beim Aktivieren der Option kommen zwei zusätzliche Felder zum Vorschein, die dem Filter als Grundlage dienen: Blacklist & Whitelist. Entweder oder: Nur eine der Listen darf gefüllt sein, eine Kombination aus beiden Datenbeständen ist nicht möglich. Ist die Plugin-Option "Eingehende Ping- und Trackbacks ignorieren" in der Spalte SONSTIGES aktiv, so werden Trackbacks vom Ländercheck ausgeschlossen.
 In der Blacklist werden zweistellige [Ländercodes](http://www.iso.org/iso/country_names_and_code_elements) im ISO-Format Leerzeichen-separiert eingetragen. Kommentare dieser Länder blockiert das Plugin, andere Länder sind freigegeben. Exemplar: CN US – unterbindet alle Kommentare aus China und den USA, die Restwelt hat dagegen freie (Kommentar-)Eintritt.
 Die Whitelist verwaltet Ländercodes, die eine exklusive Genehmigung zum Kommentieren haben. Leser nur aus diesen Ländern dürfen Kommentare und Pings hinterlassen, Einträge der restlichen Region werden automatisch als Spam eingestuft und behandelt. Exemplar: DE AT CH als Wert erlaubt nur Deutschland, Österreich und die Schweiz als Kommentatorländer. Der Rest stirbt.
 <br />_**Datenschutz:**_ Zur Ermittlung des geografischen Standortes sendet Antispam Bee die anonymisierte, also gekürzte IP-Adresse des Kommentators an die API des Online-Dienstes MaxMind. Anderweitige Daten des Kommentators oder des verwendeten WordPress-Systems sind kein Bestandteil der Übertragung. Die Einstellung ist optional und im Auslieferungszustand nicht aktiv. Die Kosten für MaxMind trägt der Entwickler. HTTPS-Verbindung.
@@ -121,7 +121,6 @@ Wird der Spam von Antispam Bee jedoch unverzüglich eliminiert (ohne zu speicher
 `<a href="http://antispambee.de">Antispam Bee</a> hat den Blog vor
 <?php do_action('antispam_bee_count') ?> Spam-Kommentaren bewahrt`
 <br />_Implementierung: Antispam Bee 1.2_
-
 
 #### Eingehende Ping- und Trackbacks ignorieren
 Standardmäßig werden alle eingehende Ping- und Trackbacks vom Antispam-Plugin analysiert und bei Verdacht zur Spambehandlung markiert. Die Aktivierung dieser Option schaltet die automatische Prüfung der ankommenden Blog-Benachrichtigungen vollständig ab.
