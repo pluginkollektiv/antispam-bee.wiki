@@ -121,7 +121,7 @@ The typical location of a comment form is the article page (posts or pages). Ant
 ## Log file for Fail2Ban
 The Antispam plugin is able to log spam detected in a log file. This can be very useful to detect spam requests by [fail2ban](https://github.com/sergejmueller/sergejmueller.github.io/wiki/Fail2Ban:-IP-Firewall) at the server level. For this purpose, a [filter file](https://tamcore.eu/spammer-mit-fail2ban-und-antispam-bee-loswerden/) can be used for the Fail2Ban configuration.
 Simple commissioning of the function: Activate the logging for Antispam Bee in the WordPress configuration file wp-config.php by assigning the constant ANTISPAM_BEE_LOG_FILE to the server path to the logfile. The file must be writable.
-Example:
+<br />Example:
 `define('ANTISPAM_BEE_LOG_FILE', '/var/log/spam.log');`
 <br />_Implementation: Antispam Bee 2.5.7_
 
