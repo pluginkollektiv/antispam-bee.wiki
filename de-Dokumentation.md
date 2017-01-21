@@ -91,7 +91,7 @@ Im Auslieferungszustand speichert Antispam Bee den Verdachtsgrund in Kommentar-M
 <br />_Implementierung: Antispam Bee 2.6.0_
 
 #### Vorhandenen Spam nach X Tagen löschen
-Spam-Einträge, die älter als X Tage sind, werden vom Plugin selbsttätig aus der Spam-Übersicht entfernt. Dadurch bleibt die Größe der Datenbank so klein wie nötig. Ist die Option Lokale Spamdatenbank einbeziehen aktiv, ist es wiederum von Vorteil, über eine größere Menge an bereits erkanntem Spam zu verfügen.
+Spam-Einträge, die älter als X Tage sind, werden vom Plugin selbsttätig aus der Spam-Übersicht entfernt. Dadurch bleibt die Größe der Datenbank so klein wie nötig. Ist die Option "Lokale Spamdatenbank einbeziehen" aktiv, ist es wiederum von Vorteil, über eine größere Menge an bereits erkanntem Spam zu verfügen.
 <br />_Implementierung: Antispam Bee 0.7_
 
 #### Aufbewahrung gilt nur für …
