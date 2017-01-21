@@ -76,10 +76,9 @@ Nach der Aktivierung des Schalters und der Auswahl gewünschter Sprache, sorgt d
 <br />_Implementierung: Antispam Bee 2.0_
 
 ## ERWEITERT
-
 ![https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-erweitert.png](https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-erweitert.png)
 
-#### Erkannten Spam kennzeichnen, nicht löschen
+#### Erkannten Spam markieren, nicht löschen
 Die aktive Option markiert jeden verdächtigen Kommentar und Trackback als Spam. Im inaktiven Zustand löscht Antispam Bee jeden Spamversuch ohne diesen in WordPress zu speichern. Mit der Aktivierung stehen jedem Plugin-Anwender zusätzliche Feinjustierungen zur Verfügung, die nachfolgend erklärt sind.
 <br />_Implementierung: Antispam Bee 0.2_
 
