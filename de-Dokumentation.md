@@ -53,7 +53,7 @@ Für die steigende Effektivität der Option durch einen reichhaltigen Datenbesta
 
 #### Öffentliche Spamdatenbank berücksichtigen
 Diese Funktionalität basiert auf progressivem Datenbestand von [Stop Forum Spam](https://www.stopforumspam.com/) mit IP-Adressen aktiver Spammer. Ist ein Kommentar-Spammer im Informationsspeicher des kostenlosen Dienstes vertreten, so stuft Antispam Bee den zugehörigen Beitrag ebenfalls als Missbrauch ein.
-Je nach Einstellung der Option Eingehende Ping- und Trackbacks ignorieren betrifft diese Vorgehensweise auch Neuzugänge via Trackbacks.
+Je nach Einstellung der Option "Eingehende Ping- und Trackbacks ignorieren" betrifft diese Vorgehensweise auch Neuzugänge via Trackbacks.
 <br />_**Datenschutz:**_ Die alleinige IP-Adresse des Kommentators wird an den genannten Online-Service zwecks Status-Abfrage kommuniziert. Anderweitige Daten werden weder gesendet noch gespeichert. In Blogs innerhalb der EU-Länder sollte diese Option nicht aktiviert werden, da IP-Adressen in ungekürzter und unverschlüsselter Form übertragen werden. Das ist technisch unvermeidbar, da Spammer-Datenbanken mit vollständigen und unverschlüsselten IP-Adressen arbeiten und solche auch zur Kommunikation voraussetzen.
 <br />_Implementierung: Antispam Bee 1.7_
 
