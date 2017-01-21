@@ -109,6 +109,8 @@ Antispam Bee statistics on the dashboard
 ### Log file for Fail2Ban
 
 ### Tips & Tricks
+The following links contain tips for using and optimizing the Antispam plugin for WordPress:
+[Reduce spam] (https://plus.google.com/+SergejM%C3%BCller/posts/dZmhFZTMTjh)
 
 ***
 
