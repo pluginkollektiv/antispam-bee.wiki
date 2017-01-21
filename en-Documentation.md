@@ -55,9 +55,9 @@ The option "Mark as spam, do not delete" should be activated for the increasing 
 
 #### Use a public antispam database
 
-#### Bestimmte Länder blockieren bzw. erlauben
+#### Block comments from specific countries
 
-#### Kommentare nur in einer Sprache zulassen
+#### Allow comments only in certain language
 
 ## ADVANCED
 ![https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-erweitert.png](https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-erweitert.png)
