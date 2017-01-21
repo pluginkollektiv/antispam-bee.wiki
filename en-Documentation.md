@@ -117,6 +117,20 @@ The typical location of a comment form is the article page (posts or pages). Ant
 <br />_Implementation: Antispam Bee 1.3_
 
 ## Suspicion of spam detection
+Antispam Bee distinguishes between various suspicious reasons. In short: For what reason was the current comment or trackback classified as spam? These reasons are communicated by the Antispam solution to bloggers by announcing the current suspicious reason in the notification mail and the notice [marked as spam by Antispam Bee] in the comment overview of the blog.
+hese suspicious reasons are implemented and have the following meaning:
+
+Identification		| Bedeutung bzw. Funktion
+---			| ---
+Empty data		| Comment with empty or incomplete values
+CSS Hack		| Bot gets into the blown commentary
+BBCode			| BBCode is spam
+Counterfeit IP		| Validate the ip address of commenters
+Regular expression	| Use regular expressions
+Local database		| Look in the local spam database
+DNSBL Spam		| Use a public antispam database
+Country code		| Block comments from specific countries
+Language		| Allow comments only in certain language
 
 ## Log file for Fail2Ban
 The Antispam plugin is able to log spam detected in a log file. This can be very useful to detect spam requests by [Fail2Ban](https://github.com/sergejmueller/sergejmueller.github.io/wiki/Fail2Ban:-IP-Firewall) at the server level. For this purpose, a [filter file](https://tamcore.eu/spammer-mit-fail2ban-und-antispam-bee-loswerden/) can be used for the Fail2Ban configuration.
