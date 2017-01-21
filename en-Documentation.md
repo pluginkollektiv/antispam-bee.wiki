@@ -104,11 +104,11 @@ Antispam Bee statistics on the dashboard
 
 #### Comment form used outside of posts
 
-### Suspicion of spam detection
+## Suspicion of spam detection
 
-### Log file for Fail2Ban
+## Log file for Fail2Ban
 
-### Tips & Tricks
+## Tips & Tricks
 The following links contain tips for using and optimizing the Antispam plugin for WordPress:
 [Reduce spam] (https://plus.google.com/+SergejM%C3%BCller/posts/dZmhFZTMTjh)
 
