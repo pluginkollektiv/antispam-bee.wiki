@@ -11,7 +11,7 @@ Since version 2.4.5, the option page consists of three main columns with choices
 * [[MORE|en Documentation#more]]
 * [[Suspicion of spam detection|en Documentation#suspicion of spam detection]]
 * [[Log file for Fail2Ban|en Documentation#log file for fail2ban]]
-* [[Tips & Tricks|en Documentation#tipps--tricks]]
+* [[Tips & Tricks|en Documentation#tips--tricks]]
 
 ## ANTISPAM FILTER
 ![Filters in the Antispam Bee settings](https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-filter.png)
