@@ -120,7 +120,7 @@ The typical location of a comment form is the article page (posts or pages). Ant
 Antispam Bee distinguishes between various suspicious reasons. In short: For what reason was the current comment or trackback classified as spam? These reasons are communicated by the Antispam solution to bloggers by announcing the current suspicious reason in the notification mail and the notice [marked as spam by Antispam Bee] in the comment overview of the blog.
 hese suspicious reasons are implemented and have the following meaning:
 
-Identification		| Bedeutung bzw. Funktion
+Identification		| Meaning or function
 ---			| ---
 Empty data		| Comment with empty or incomplete values
 CSS Hack		| Bot gets into the blown commentary
