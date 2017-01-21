@@ -149,8 +149,8 @@ Diese Verdachtsgründe sind implementiert und haben folgende Bedeutung:
 
 ## Logdatei für Fail2Ban
 Das Antispam-Plugin ist in der Lage, erkannten Spam in einer Logdatei zu protokollieren. Das kann sehr nützlich sein, um Spam-Anfragen mithilfe von [Fail2Ban](https://github.com/sergejmueller/sergejmueller.github.io/wiki/Fail2Ban:-IP-Firewall) bereits auf der Server-Ebene zu erkennen und abzuwehren. Für diesen Zweck kann eine [Filterdatei](https://tamcore.eu/spammer-mit-fail2ban-und-antispam-bee-loswerden/) für die Fail2Ban-Konfiguration genutzt werden.
-Simple Inbetriebnahme der Funktion: In der WordPress-Konfigurationsdatei wp-config.php das Logging für Antispam Bee aktivieren, indem der Konstante ANTISPAM_BEE_LOG_FILE der Server-Pfad zum Logfile zugewiesen wird. Die Datei muss beschreibbar sein.
-Exemplarisch:
+Simple Inbetriebnahme der Funktion: In der WordPress-Konfigurationsdatei wp-config.php das Logging für Antispam Bee aktivieren, indem die Konstante ANTISPAM_BEE_LOG_FILE dem Server-Pfad zum Logfile zugewiesen wird. Die Datei muss beschreibbar sein.
+<br />Exemplarisch:
 `define('ANTISPAM_BEE_LOG_FILE', '/var/log/spam.log');`
 <br />_Implementierung: Antispam Bee 2.5.7_
 
