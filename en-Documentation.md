@@ -11,7 +11,7 @@ Since version 2.4.5, the option page consists of three main columns with choices
 * [[MORE|en Documentation#more]]
 * [[Suspicion of spam detection|en Documentation#suspicion of spam detection]]
 * [[Log file for Fail2Ban|en Documentation#log file for fail2ban]]
-* [[Tipps & Tricks|en Documentation#tipps--tricks]]
+* [[Tips & Tricks|en Documentation#tipps--tricks]]
 
 ## ANTISPAM FILTER
 ![Filters in the Antispam Bee settings](https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-filter.png)
@@ -97,3 +97,26 @@ As an interactive dashboard widget in the administration area: A quick overview 
 
 ![Antispam Bee statistics Dashboard](https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-statistik.png)
 Antispam Bee statistics on the dashboard
+
+#### Spam counter on the dashboard
+
+#### Do not check trackbacks / pingbacks
+
+#### Comment form used outside of posts
+
+### Suspicion of spam detection
+
+### Log file for Fail2Ban
+
+### Tips & Tricks
+
+***
+
+# Jumping marks
+* [[Documentation|en Documentation]]
+* [[Download|en Download]]
+* [[Features|en Features]]
+* [[Functionality|en Functionality]]
+* [[FAQ|en FAQ]]
+* [[Minimum requirements & notes|en Minimum requirements & notes]]
+* [[Changelog|en Changelog]]
