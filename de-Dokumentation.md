@@ -108,7 +108,7 @@ Für diesen Zweck hält das Antispam-Plugin eine Liste mit möglichen Verdachtsg
 ![https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-sonstiges.png](https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-sonstiges.png)
 
 #### Statistiken als Dashboard-Widget generieren
-Als interaktives Dashboard-Widget im Administrationsbereich: Einen schnellen Überblick über den täglichen Spamaufkommen verschafft der grafisch aufbereitete Zeitverlauf der letzten 30 Tage.
+Als interaktives Dashboard-Widget im Administrationsbereich: Einen schnellen Überblick über das tägliche Spamaufkommen verschafft der grafisch aufbereitete Zeitverlauf der letzten 30 Tage.
 <br />_Implementierung: Antispam Bee 1.9_
 
 ![AntispamBee Statistik Dashboard](https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-statistik.png)
