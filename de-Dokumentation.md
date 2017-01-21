@@ -135,17 +135,17 @@ Typischer Einsatzort eines Kommentarformulars ist die Artikelseite (Posts bzw. P
 Antispam Bee unterscheidet zwischen diversen Verdachtsgründen. Kurz: Aus welchem Grund wurde der aktuelle Kommentar oder Trackback als Spam klassifiziert? Diese Gründe kommuniziert die Antispam-Lösung an Blogger, indem der aktuelle Verdachtsgrund in der Benachrichtigungsmail und im Hinweis [Als Spam markiert von Antispam Bee] in der Kommentarübersicht des Blogs bekannt gegeben werden.
 Diese Verdachtsgründe sind implementiert und haben folgende Bedeutung:
 
-**Kennung	Bedeutung bzw. Funktion**
-* Leere Daten	Kommentar mit leeren oder unvollständigen Werten
-* CSS Hack	Bot gerät ins ausgeblendete Kommentarfeld
-
-* BBCode	BBCode als Spam einstufen
-* Regulärer Ausdruck	Reguläre Ausdrücke anwenden
-* Gefälschte IP	IP-Adresse des Kommentators validieren
-* Lokale Datenbank	Lokale Spamdatenbank einbeziehen
-* DNSBL Spam	Öffentliche Spamdatenbank berücksichtigen
-* Ländercode	Bestimmte Länder blockieren bzw. erlauben
-* Sprache	Kommentare nur in einer Sprache zulassen
+Kennung			| Bedeutung bzw. Funktion
+---			| ---
+Leere Daten		| Kommentar mit leeren oder unvollständigen Werten
+CSS Hack		| Bot gerät ins ausgeblendete Kommentarfeld
+BBCode			| BBCode als Spam einstufen
+Gefälschte IP		| IP-Adresse des Kommentators validieren
+Regulärer Ausdruck	| Reguläre Ausdrücke anwenden
+Lokale Datenbank	| Lokale Spamdatenbank einbeziehen
+DNSBL Spam		| Öffentliche Spamdatenbank berücksichtigen
+Ländercode		| Bestimmte Länder blockieren bzw. erlauben
+Sprache			| Kommentare nur in einer Sprache zulassen
 
 ## Logdatei für Fail2Ban
 Das Antispam-Plugin ist in der Lage, erkannten Spam in einer Logdatei zu protokollieren. Das kann sehr nützlich sein, um Spam-Anfragen mithilfe von [Fail2Ban](https://github.com/sergejmueller/sergejmueller.github.io/wiki/Fail2Ban:-IP-Firewall) bereits auf der Server-Ebene zu erkennen und abzuwehren. Für diesen Zweck kann eine [Filterdatei](https://tamcore.eu/spammer-mit-fail2ban-und-antispam-bee-loswerden/) für die Fail2Ban-Konfiguration genutzt werden.
