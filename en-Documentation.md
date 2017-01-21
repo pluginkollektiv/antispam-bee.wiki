@@ -65,3 +65,7 @@ The option "Mark as spam, do not delete" should be activated for the increasing 
 #### Mark as spam, do not delete
 If this option is active, it marks any suspicious comment and trackback as spam. In the inactive state, Antispam Bee deletes any spam attempt without saving it in WordPress. When activated, additional fine adjustments are available to each plugin user, which are explained in the following.
 <br />_Implementation: Antispam Bee 0.2_
+
+#### Notification by email
+The blog administrator can be informed about incoming spam comments via e-mail. The e-mail contains comment-relevant data and further links. Since Antispam Bee 2.5.7, the [filter](https://developer.wordpress.org/reference/functions/add_filter/) antispam_bee_notification_subject can be used to define a custom subject for notifications.
+<br />_Implementation: Antispam Bee 1.2_
