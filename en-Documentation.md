@@ -52,3 +52,16 @@ Restriction: For comments only
 Antispam Bee compares the URL, IP and email addresses of posted comments with locally available values of spam-marked comments - which are in the blog database. In plaintext: If the blog already contains a spam entry with an identical IP, URL or e-mail address, this attempt to comment is classified as a pest and treated accordingly (marked or deleted) depending on the settings.
 The option "Mark as spam, do not delete" should be activated for the increasing effectiveness of the option through a rich set of data of local spam. A larger amount of data automatically means a higher hit rate for incoming spam attempts within a WordPress blog.
 <br />_Implementation: Antispam Bee 2.0_
+
+#### Use a public antispam database
+
+#### Bestimmte Länder blockieren bzw. erlauben
+
+#### Kommentare nur in einer Sprache zulassen
+
+## ADVANCED
+![https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-erweitert.png](https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-erweitert.png)
+
+#### Mark as spam, do not delete
+If this option is active, it marks any suspicious comment and trackback as spam. In the inactive state, Antispam Bee deletes any spam attempt without saving it in WordPress. When activated, additional fine adjustments are available to each plugin user, which are explained in the following.
+<br />_Implementation: Antispam Bee 0.2_
