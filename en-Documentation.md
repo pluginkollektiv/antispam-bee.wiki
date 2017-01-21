@@ -54,6 +54,10 @@ The option "Mark as spam, do not delete" should be activated for the increasing 
 <br />_Implementation: Antispam Bee 2.0_
 
 #### Use a public antispam database
+This functionality is based on the progressive data set of [Stop Forum Spam](https://www.stopforumspam.com/) with IP addresses of active spammers. If a comment spammer is present in the information store of the free service, Antispam Bee also classifies the associated contribution as an misuse.
+Depending on the setting "Do not check trackbacks / pingbacks", this approach also affects new entries via trackbacks.
+<br />_**Data protection:**_
+<br />_Implementation: Antispam Bee 1.7_
 
 #### Block comments from specific countries
 
