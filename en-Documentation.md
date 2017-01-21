@@ -69,3 +69,17 @@ If this option is active, it marks any suspicious comment and trackback as spam.
 #### Notification by email
 The blog administrator can be informed about incoming spam comments via e-mail. The e-mail contains comment-relevant data and further links. Since Antispam Bee 2.5.7, the [filter](https://developer.wordpress.org/reference/functions/add_filter/) antispam_bee_notification_subject can be used to define a custom subject for notifications.
 <br />_Implementation: Antispam Bee 1.2_
+
+#### Not save the spam reason
+By default, Antispam Bee saves the suspicion in comment metadata. Antispam Bee lists the calculated values in the separate tab column within the overview with spam comments. If this option is enabled, it prevents the suspicious reason from being stored and does not display the column in the spam overview.
+<br />_Implementation: Antispam Bee 2.6.0_
+
+#### Delete existing spam after X days
+Spam entrys, which are older than X days, are automatically removed from the spam overview by the plugin. This keeps the size of the database as small as necessary. If the "Look in the local spam database" option is active, it is again advantageous to have a larger amount of spam already detected.
+<br />_Implementation: Antispam Bee 0.7_
+
+#### Limit approval to …
+The active option paired with the selection box creates an exception for the selected type. Example: Limit approval to trackbacks deletes immediately suspicious comments, but dubious trackbacks are marked as spam and never deleted. In this example, comment-spam is always removed, suspicious trackbacks can be checked by the admin.
+<br />_Implementation: Antispam Bee 0.9_
+
+#### Delete comments by spam reasons
