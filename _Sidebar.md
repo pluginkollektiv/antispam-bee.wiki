@@ -8,6 +8,7 @@
 * [[Funktionsweise|de Funktionsweise]]
 * [[Häufige Fragen|de Häufige Fragen]]
 * [[Mindestanforderungen & Hinweise|de Mindestanforderungen & Hinweise]]
+* [[Unterstützung|de Unterstützung]]
 * [[Versionsverlauf|de Versionsverlauf]]
 
 # [[English (Englisch)|Home]]
