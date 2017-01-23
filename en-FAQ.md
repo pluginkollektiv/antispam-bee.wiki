@@ -13,7 +13,7 @@ No, the plugin works as is. You may want to configure your favorite settings, th
 ### Does Antispam Bee work with shortened IPs?
 Generally yes. However, commissioning the Antispam plugin for canceled or shortened IP addresses in comment metadata is not recommended. Because the name and the e-mail address of the comments are not unique, an IP address is the only reliable measure. The more complete the stored IP addresses, the more reliable the assignment or detection of spam.
 
-### ### How can I submit undetected spam?
+### How can I submit undetected spam?
 If the Antispam plugin has passed some spam comments, these comments can be reported for analysis. A [Google table](http://goo.gl/forms/ITzVHXkLVL) was created for this purpose.
 
 ### How do I find the country code for a spam comment?
