@@ -41,4 +41,5 @@ After each spam detection the Antispam plugin will notifiy via e-mail. In additi
 * [[Functionality|en Functionality]]
 * [[FAQ|en FAQ]]
 * [[Minimum requirements & notes|en Minimum requirements & notes]]
+* [[Donate|en Donate]]
 * [[Changelog|en Changelog]]
