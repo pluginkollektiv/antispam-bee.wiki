@@ -16,4 +16,5 @@ Since Antispam Bee 0.3, the WordPress plugin checks the incoming ping and trackb
 * [[Functionality|en Functionality]]
 * [[FAQ|en FAQ]]
 * [[Minimum requirements & notes|en Minimum requirements & notes]]
+* [[Donate|en Donate]]
 * [[Changelog|en Changelog]]
