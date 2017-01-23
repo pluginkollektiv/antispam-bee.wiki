@@ -16,4 +16,5 @@ Seit Antispam Bee 0.3 prüft das WordPress-Plugin die eingehenden Ping- und Trac
 * [[Funktionsweise|de Funktionsweise]]
 * [[Häufige Fragen|de Häufige Fragen]]
 * [[Mindestanforderungen & Hinweise|de Mindestanforderungen & Hinweise]]
+* [[Unterstützung|de Unterstützung]]
 * [[Versionsverlauf|de Versionsverlauf]]
