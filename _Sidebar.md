@@ -19,4 +19,5 @@
 * [[Functionality|en Functionality]]
 * [[FAQ|en FAQ]]
 * [[Minimum requirements & notes|en Minimum requirements & notes]]
+* [[Donate|en Donate]]
 * [[Changelog|en Changelog]]
