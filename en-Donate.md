@@ -7,3 +7,15 @@ Would you like to promote the development of _Antispam Bee_?
 * [PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=8CH5FPR88QYML)
 
 Thanks!
+
+***
+
+# Jumping marks
+* [[Documentation|en Documentation]]
+* [[Download|en Download]]
+* [[Features|en Features]]
+* [[Functionality|en Functionality]]
+* [[FAQ|en FAQ]]
+* [[Minimum requirements & notes|en Minimum requirements & notes]]
+* [[Donate|en Donate]]
+* [[Changelog|en Changelog]]
