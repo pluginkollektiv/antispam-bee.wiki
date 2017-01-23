@@ -166,4 +166,5 @@ Nachfolgende Links beinhalten Ratschläge für die Anwendung und Optimierung des
 * [[Funktionsweise|de Funktionsweise]]
 * [[Häufige Fragen|de Häufige Fragen]]
 * [[Mindestanforderungen & Hinweise|de Mindestanforderungen & Hinweise]]
+* [[Unterstützung|de Unterstützung]]
 * [[Versionsverlauf|de Versionsverlauf]]
