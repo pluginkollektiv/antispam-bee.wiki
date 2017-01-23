@@ -14,4 +14,5 @@ Spam, the vexatious topic of bloggers. How good that there are already solutions
 * [[Functionality|en Functionality]]
 * [[FAQ|en FAQ]]
 * [[Minimum requirements & notes|en Minimum requirements & notes]]
+* [[Donate|en Donate]]
 * [[Changelog|en Changelog]]
