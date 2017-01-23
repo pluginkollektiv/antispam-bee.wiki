@@ -19,4 +19,5 @@ Keine Unterstützung für AJAX-getriebene Kommentarformulare.
 * [[Funktionsweise|de Funktionsweise]]
 * [[Häufige Fragen|de Häufige Fragen]]
 * [[Mindestanforderungen & Hinweise|de Mindestanforderungen & Hinweise]]
+* [[Unterstützung|de Unterstützung]]
 * [[Versionsverlauf|de Versionsverlauf]]
