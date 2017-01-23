@@ -164,4 +164,5 @@ The following links contain tips for using and optimizing the Antispam plugin fo
 * [[Functionality|en Functionality]]
 * [[FAQ|en FAQ]]
 * [[Minimum requirements & notes|en Minimum requirements & notes]]
+* [[Donate|en Donate]]
 * [[Changelog|en Changelog]]
