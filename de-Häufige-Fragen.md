@@ -30,7 +30,7 @@ Hat das Antispam-Plugin einige Spam-Kommentare durchgelassen, so können diese K
 ***
 
 ### Wie finde ich den Ländercode eines Spam-Kommentars heraus?
-Antispam Bee hat eine Aktion implementiert bekommen, die das Herkunftsland eines eingegangenen Kommentars ermittelt. Dieser Wert kann dazu genutzt werden, ausgewählte Länder zu blockieren bzw. zu erlauben. Man spricht von Black- und White-Listen. Diese Listen werden mit [ISO-Codes](https://www.iso.org/obp/ui/#search) der Länder versehen, die der Administrator freigibt oder sperrt.
+Antispam Bee hat eine Aktion implementiert bekommen, die das Herkunftsland eines eingegangenen Kommentars ermittelt. Dieser Wert kann dazu genutzt werden, ausgewählte Länder zu blockieren bzw. zu erlauben. Man spricht von Black- und White-Listen. Diese Listen werden mit [ISO-Codes](https://www.iso.org/iso/country_names_and_code_elements) der Länder versehen, die der Administrator freigibt oder sperrt.
 Der Dienst [MaxMind](https://www.maxmind.com/de/home) liefert zu jeder beliebigen IP-Adresse relevante Informationen (Eingabefeld in der Mitte der Webseite). Dazu gehört auch der zweistellige Ländercode am Anfang der ausgegebenen Tabelle.
 Die IP des Kommentators befindet sich in WordPress innerhalb der Kommentarübersicht und in der E-Mail-Benachrichtigung.
 
