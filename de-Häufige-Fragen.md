@@ -45,7 +45,7 @@ Eine Anpassung in der Varnish-Konfigurationsdatei /etc/varnish/default.vcl schaf
 
 ***
 
-### Gibt es einige bezahlte Dienstleistungen oder Einschränkungen?
+### Gibt es bezahlte Dienstleistungen oder Einschränkungen?
 Nein, Antispam Bee ist und bleibt sowohl für private und als auch kommerzielle Projekte kostenlos. Es kann auf so vielen Websites verwendet werden, wie Sie wollen. Es gibt keine Beschränkung für die Anzahl der Websites, auf denen Sie das Plugin verwenden können.
 
 ***
