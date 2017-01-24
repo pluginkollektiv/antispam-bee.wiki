@@ -19,7 +19,7 @@ Nein, das Plugin funktioniert ohne dein Zutun. Falls du jedoch möchtest kannst 
 
 ***
 
-### Arbeitet Antispam Bee mit gekürzten IPs?
+### Funktioniert Antispam Bee mit gekürzten IPs?
 Generell ja. Allerdings ist eine Inbetriebnahme des Antispam-Plugins bei gekürzten bzw. annullierten IP-Adressen in Kommentar-Metadaten nicht empfohlen. Da der Name und die E-Mail-Adresse der Kommentare nicht eindeutig sind, ist eine IP-Adresse die einzig verlässliche Kennzahl. Je vollständiger die gespeicherten IP-Adressen sind, desto zuverlässiger auch die Zuordnung bzw. Erkennung von Spam.
 
 ***
@@ -46,7 +46,7 @@ Eine Anpassung in der Varnish-Konfigurationsdatei /etc/varnish/default.vcl schaf
 ***
 
 ### Gibt es bezahlte Dienstleistungen oder Einschränkungen?
-Nein, Antispam Bee ist und bleibt sowohl für private und als auch kommerzielle Projekte kostenlos. Es kann auf so vielen Websites verwendet werden, wie Sie wollen. Es gibt keine Beschränkung für die Anzahl der Websites, auf denen Sie das Plugin verwenden können.
+Nein, Antispam Bee ist und bleibt sowohl für private als auch für kommerzielle Projekte kostenlos. Es kann auf so vielen Websites verwendet werden, wie Sie wollen. Es gibt keine Beschränkung für die Anzahl der Websites, auf denen Sie das Plugin verwenden können.
 
 ***
 
