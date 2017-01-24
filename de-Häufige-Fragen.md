@@ -19,7 +19,7 @@ Nein, das Plugin funktioniert ohne dein Zutun. Falls du jedoch möchtest kannst 
 
 ***
 
-### Funktioniert Antispam Bee mit gekürzten IPs?
+### Arbeitet Antispam Bee mit gekürzten IPs?
 Generell ja. Allerdings ist eine Inbetriebnahme des Antispam-Plugins bei gekürzten bzw. annullierten IP-Adressen in Kommentar-Metadaten nicht empfohlen. Da der Name und die E-Mail-Adresse der Kommentare nicht eindeutig sind, ist eine IP-Adresse die einzig verlässliche Kennzahl. Je vollständiger die gespeicherten IP-Adressen sind, desto zuverlässiger auch die Zuordnung bzw. Erkennung von Spam.
 
 ***
