@@ -7,7 +7,8 @@ Erweiterung der RegExp-Regeln bzw. der Regulären Ausdrücke. Somit lassen sich 
 
 *Typ: Array*
 
-'''function antispam_bee_patterns() {
+'''
+function antispam_bee_patterns() {
     add_filter( 'antispam_bee_patterns', 'antispam_bee_add_custom_patterns' );
 }
 add_action( 'init', 'antispam_bee_patterns' );
@@ -40,7 +41,8 @@ function antispam_bee_add_custom_patterns($patterns) {
 	);
 
 	return $patterns;
-}'''
+}
+'''
 
 ***
 
