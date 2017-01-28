@@ -44,7 +44,7 @@ Es gibt Spam-Kommentare, die entsprechen einem bestimmten Muster. Diese Schwachs
 Erfahrene Anwender können also eigene Filter kreieren, welche Antispam Bee zu Spam-Erkennung nutzt. Dafür wurde eine Schnittstelle geschaffen, die weitere RegExp-Regeln annimmt und verarbeitet. [Ein Beispiel auf GitHub ](https://gist.github.com/4242142) zeigt die Methodik der Filter-Erweiterung.
 Sieht simpel aus, doch die Option ist sehr mächtig und vielfältig: Benutzerdefinierte und an die aktuelle Art des Spam-Aufkommens angepasste Antispam-Regel lassen sich jederzeit bestimmen. Fazit: Schnellere Reaktion bei weniger Spam.
 <br />_Einschränkung: Nur für Kommentare_
-<br />_Hook: antispam_bee_patterns_
+<br />_Hook: [[antispam_bee_patterns|de Hooks#antispam_bee_patterns]]_
 <br />_Implementierung: Antispam Bee 2.5.2_
 
 #### Lokale Spamdatenbank einbeziehen
@@ -85,7 +85,7 @@ Die aktive Option markiert jeden verdächtigen Kommentar und Trackback als Spam.
 
 #### Bei Spam via E-Mail informieren
 Über eingehende Spam-Kommentare kann der zuständige Blog-Administrator via E-Mail benachrichtigt werden. Die E-Mail beinhaltet Kommentar-relevante Daten und weiterführende Links. Seit Antispam Bee 2.5.7 kann der [Filter](https://developer.wordpress.org/reference/functions/add_filter/) antispam_bee_notification_subject genutzt werden, um einen benutzerdefinierten Betreff für Benachrichtigungen zu definieren.
-<br />_Hook: antispam_bee_notification_subject_
+<br />_Hook: [[antispam_bee_notification_subject|de Hooks#antispam_bee_notification_subject]]_
 <br />_Implementierung: Antispam Bee 1.2_
 
 #### Spamgrund des Kommentars nicht speichern
