@@ -52,10 +52,10 @@ Nein, Antispam Bee ist und bleibt sowohl für private als auch für kommerzielle
 
 # Sprungmarken
 * [[Dokumentation|de Dokumentation]]
-* [[Download|de Download]]
-* [[Funktionen|de Funktionen]]
 * [[Funktionsweise|de Funktionsweise]]
+* [[Hooks|de Hooks]]
 * [[Häufige Fragen|de Häufige Fragen]]
-* [[Mindestanforderungen & Hinweise|de Mindestanforderungen & Hinweise]]
+* [[Funktionen|de Funktionen]]
+* [[Download & Hinweise|de Download & Hinweise]]
 * [[Unterstützung|de Unterstützung]]
 * [[Versionsverlauf|de Versionsverlauf]]
