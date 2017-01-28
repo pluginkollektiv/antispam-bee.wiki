@@ -41,7 +41,7 @@ Als zusätzliche Erkennungsmethode zieht Antispam Bee verfügbare Netzwerkinform
 
 #### Reguläre Ausdrücke anwenden
 Es gibt Spam-Kommentare, die entsprechen einem bestimmten Muster. Diese Schwachstelle nutzt Antispam Bee aus, um unerwünschte Kommentar-Einträge zu filtern. Hierzu werden auf Attribute eines WordPress-Kommentars (Kommentartext, E-Mail-Adresse, Link und IP) vordefinierte und/oder durch Plugin-Nutzer festgelegte [Reguläre Ausdrücke ](http://de.wikipedia.org/wiki/Regul%C3%A4rer_Ausdruck) angewendet. Die Suche soll eindeutige Zusammenhänge erkennen und Ankömmlinge als Spam einstufen.
-Erfahrene Anwender können also eigene Filter kreieren, welche Antispam Bee zu Spam-Erkennung nutzt. Dafür wurde eine Schnittstelle geschaffen, die weitere RegExp-Regeln annimmt und verarbeitet. [[Ein Beispiel auf der Hooks Wiki-Seite|de Hooks#antispam_bee_patterns]] zeigt die Methodik der Filter-Erweiterung.
+Erfahrene Anwender können also eigene Filter kreieren, welche Antispam Bee zu Spam-Erkennung nutzt. Dafür wurde eine Schnittstelle geschaffen, die weitere RegExp-Regeln annimmt und verarbeitet. [[Ein Beispiel auf der Hooks-Seite des Wikis|de Hooks#antispam_bee_patterns]] zeigt die Methodik der Filter-Erweiterung.
 Sieht simpel aus, doch die Option ist sehr mächtig und vielfältig: Benutzerdefinierte und an die aktuelle Art des Spam-Aufkommens angepasste Antispam-Regel lassen sich jederzeit bestimmen. Fazit: Schnellere Reaktion bei weniger Spam.
 <br />_Einschränkung: Nur für Kommentare_
 <br />_Hook: [[antispam_bee_patterns|de Hooks#antispam_bee_patterns]]_
