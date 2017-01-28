@@ -3,11 +3,11 @@ Language: [[en|en Hooks]], [[de|de Hooks]]
 Hooks allow to the user to extend the functional extent of a WordPress-Plugins. The following Hooks are deposited in _Antispam Bee_ and can be addressed or controlled via code:
 
 ### antispam_bee_patterns
-Erweiterung der RegExp-Regeln bzw. der Regulären Ausdrücke. Somit lassen sich benutzerdefinierte und an die aktuelle Art des Spam-Aufkommens angepasste Antispam-Regel jederzeit bestimmen. Fazit: Schnellere Reaktion bei weniger Spam. Dennoch bitten wir diesen [Spam zu melden](http://goo.gl/forms/ITzVHXkLVL) oder die Erweiterung hier auf dem GitHub Repository einzureichen.
+Extension of RegExp rules or regular expressions. This allows you to specify custom antispam rules that are adapted to the current type of spam at any time. Conclusion: Faster response with less spam. Nevertheless, we would be glad if you report this [spam](http://goo.gl/forms/ITzVHXkLVL) or if you pull the extension here on the GitHub repository.
 
 *Type: Array*
 
-**Beispiel:**
+**Example:**
 
 ```
 function antispam_bee_patterns() {
@@ -15,7 +15,7 @@ function antispam_bee_patterns() {
 }
 add_action( 'init', 'antispam_bee_patterns' );
  
-// Einzelne Filter bestimmen (author, host, body, ip, email). Mehrere Reguläre Ausdrücke durch | trennen
+// Determine individual filters (author, host, body, ip, email). Separate multiple regular expressions with |
 function antispam_bee_add_custom_patterns($patterns) {
 	
 	// Autoren filtern
@@ -23,22 +23,22 @@ function antispam_bee_add_custom_patterns($patterns) {
 		'author' => 'Autor1|Autor2|Autor3'
 	);
 
-	// URL filtern (Beispiel filtert example.de.cool und example.de mit und ohne www.)
+	// Filter URL (example filters example.de.cool and example.de with and without www.)
 	$patterns[] = array(
 		'host' => '^(www\.)?example\.de\.cool$|^(www\.)?example\.de$'
 	);
 
-	// Kommentarinhalt filtern (Beispiel behandelt 3 oder mehr Links im Kommentar als Spam)
+	// Filter comment content (example treats 3 or more links in the comment as spam)
 	$patterns[] = array(
 		'body' => '(.*(http|https|ftp|ftps)\:\/\/){3,}'
 	);
 
-	// IP Adresse filtern (Beispiel filtert 192.168.XXX.XXX)
+	// Filter IP address (example filters 192.168.XXX.XXX)
 	$patterns[] = array(
 		'ip' => '^(192\.)(168\.)(([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])\.)([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])$'
 	);
 
-	// E-Mail-Adresse filtern (Beispiel behandelt .xx oder .xxx als Spam)
+	// Filter e-mail address (example treats .xx or .xxx as spam)
 	$patterns[] = array(
 		'email' => '(^[a-zA-Z0-9_.+-]+@[a-zA-Z0-9-]+\.(xx|xxx)+$)'
 	);
@@ -48,7 +48,7 @@ function antispam_bee_add_custom_patterns($patterns) {
 ```
 
 ### antispam_bee_notification_subject
-Mithilfe dieses Plugin-Filters kann der Betreff der Benachrichtigungsmails nach eigenen Wünschen definiert werden.
+With this plugin filter the subject of the notification mails can be defined according to your own wishes.
 
 *Type: String*
 
