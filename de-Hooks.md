@@ -15,6 +15,7 @@ add_action( 'init', 'antispam_bee_patterns' );
  
 // Einzelne Filter bestimmen (author, host, body, ip, email). Mehrere Reguläre Ausdrücke durch | trennen
 function antispam_bee_add_custom_patterns($patterns) {
+	
 	// Autoren filtern
 	$patterns[] = array(
 		'author' => 'Autor1|Autor2|Autor3'
