@@ -7,8 +7,7 @@
 * [[Hooks|de Hooks]]
 * [[Häufige Fragen|de Häufige Fragen]]
 * [[Funktionen|de Funktionen]]
-* [[Download|de Download]]
-* [[Mindestanforderungen & Hinweise|de Mindestanforderungen & Hinweise]]
+* [[Download & Hinweise|de Download & Hinweise]]
 * [[Unterstützung|de Unterstützung]]
 * [[Versionsverlauf|de Versionsverlauf]]
 
@@ -19,7 +18,6 @@
 * [[Hooks|en Hooks]]
 * [[FAQ|en FAQ]]
 * [[Features|en Features]]
-* [[Download|en Download]]
-* [[Minimum requirements & notes|en Minimum requirements & notes]]
+* [[Download & Notes|en Download & Notes]]
 * [[Donate|en Donate]]
 * [[Changelog|en Changelog]]
