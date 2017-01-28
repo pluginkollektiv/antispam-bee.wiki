@@ -47,6 +47,9 @@ function antispam_bee_add_custom_patterns($patterns) {
 }
 ```
 
+### antispam_bee_notification_subject
+Mithilfe dieses Plugin-Filters kann der Betreff der Benachrichtigungsmails nach eigenen Wünschen definiert werden.
+
 ***
 
 # Sprungmarken
