@@ -13,7 +13,6 @@ Spam, das leidige Thema der Blogger. Wie gut, dass für WordPress bereits Lösun
 * [[Hooks|de Hooks]]
 * [[Häufige Fragen|de Häufige Fragen]]
 * [[Funktionen|de Funktionen]]
-* [[Download|de Download]]
-* [[Mindestanforderungen & Hinweise|de Mindestanforderungen & Hinweise]]
+* [[Download & Hinweise|de Download & Hinweise]]
 * [[Unterstützung|de Unterstützung]]
 * [[Versionsverlauf|de Versionsverlauf]]
