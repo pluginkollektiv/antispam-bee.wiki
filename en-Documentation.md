@@ -43,7 +43,8 @@ As an additional detection method, Antispam Bee checks available network informa
 There are spam comments that correspond to a specific pattern. Antispam Bee uses this to filter unwanted comments. For this purpose, predefined and/or plug-in-defined [regular expressions](https://en.wikipedia.org/wiki/Regular_expression) are used for attributes of a WordPress comment (comment text, e-mail address, link and IP). The search is intended to recognize clear contexts and classify spam.
 Experienced users can create their own filters, which Antispam Bee can use for spam detection. For this purpose, an interface has been created which accepts and processes further RegExp rules. [An example on GitHub](https://gist.github.com/4242142) shows the methodology of the filter extension.
 Looks simple, but the option is very powerful and diverse: custom antispam rules that are adapted to the current type of spam can be determined at any time. Conclusion: Faster response with less spam.
-Restriction: For comments only
+<br />_Restriction: For comments only_
+<br />_Hook: antispam_bee_patterns_
 <br />_Implementation: Antispam Bee 2.5.2_
 
 #### Look in the local spam database
@@ -84,6 +85,7 @@ If this option is active, it marks any suspicious comment and trackback as spam.
 
 #### Notification by email
 The blog administrator can be informed about incoming spam comments via e-mail. The e-mail contains comment-relevant data and further links. Since Antispam Bee 2.5.7, the [filter](https://developer.wordpress.org/reference/functions/add_filter/) antispam_bee_notification_subject can be used to define a custom subject for notifications.
+<br />_Hook: antispam_bee_notification_subject_
 <br />_Implementation: Antispam Bee 1.2_
 
 #### Not save the spam reason
