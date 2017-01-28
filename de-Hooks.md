@@ -33,9 +33,9 @@ function antispam_bee_add_custom_patterns($patterns) {
 		'body' => '(.*(http|https|ftp|ftps)\:\/\/){3,}'
 	);
 
-	// IP Adresse filtern (Beispiel filtert 000.000.XXX.XXX)
+	// IP Adresse filtern (Beispiel filtert 192.168.XXX.XXX)
 	$patterns[] = array(
-		'ip' => '^(000\.)(000\.)(([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])\.)([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])$'
+		'ip' => '^(192\.)(168\.)(([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])\.)([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])$'
 	);
 
 	// E-Mail-Adresse filtern (Beispiel behandelt .xx oder .xxx als Spam)
