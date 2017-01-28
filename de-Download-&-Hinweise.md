@@ -1,4 +1,4 @@
-Language: [[en|en Download]], [[de|de Download und Hinweise]]
+Language: [[en|en Download & Notes]], [[de|de Download & Hinweise]]
 
 [Download Antispam-Bee](https://de.wordpress.org/plugins/antispam-bee/)
 
