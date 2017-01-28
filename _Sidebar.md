@@ -14,10 +14,11 @@
 # [[English (Englisch)|Home]]
 
 * [[Documentation|en Documentation]]
-* [[Download|en Download]]
-* [[Features|en Features]]
 * [[Functionality|en Functionality]]
+* [[Hooks|en Hooks]]
 * [[FAQ|en FAQ]]
+* [[Features|en Features]]
+* [[Download|en Download]]
 * [[Minimum requirements & notes|en Minimum requirements & notes]]
 * [[Donate|en Donate]]
 * [[Changelog|en Changelog]]
