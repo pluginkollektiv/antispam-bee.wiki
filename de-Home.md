@@ -9,10 +9,11 @@ Spam, das leidige Thema der Blogger. Wie gut, dass für WordPress bereits Lösun
 
 # Sprungmarken
 * [[Dokumentation|de Dokumentation]]
-* [[Download|de Download]]
-* [[Funktionen|de Funktionen]]
 * [[Funktionsweise|de Funktionsweise]]
+* [[Hooks|de Hooks]]
 * [[Häufige Fragen|de Häufige Fragen]]
+* [[Funktionen|de Funktionen]]
+* [[Download|de Download]]
 * [[Mindestanforderungen & Hinweise|de Mindestanforderungen & Hinweise]]
 * [[Unterstützung|de Unterstützung]]
 * [[Versionsverlauf|de Versionsverlauf]]
