@@ -16,7 +16,6 @@ Thanks!
 * [[Hooks|en Hooks]]
 * [[FAQ|en FAQ]]
 * [[Features|en Features]]
-* [[Download|en Download]]
-* [[Minimum requirements & notes|en Minimum requirements & notes]]
+* [[Download & Notes|en Download & Notes]]
 * [[Donate|en Donate]]
 * [[Changelog|en Changelog]]
