@@ -11,10 +11,10 @@ Seit Antispam Bee 0.3 prüft das WordPress-Plugin die eingehenden Ping- und Trac
 
 # Sprungmarken
 * [[Dokumentation|de Dokumentation]]
-* [[Download|de Download]]
-* [[Funktionen|de Funktionen]]
 * [[Funktionsweise|de Funktionsweise]]
+* [[Hooks|de Hooks]]
 * [[Häufige Fragen|de Häufige Fragen]]
-* [[Mindestanforderungen & Hinweise|de Mindestanforderungen & Hinweise]]
+* [[Funktionen|de Funktionen]]
+* [[Download & Hinweise|de Download & Hinweise]]
 * [[Unterstützung|de Unterstützung]]
 * [[Versionsverlauf|de Versionsverlauf]]
