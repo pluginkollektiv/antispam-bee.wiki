@@ -22,7 +22,7 @@ Authors with previously released comments will always be trusted with the choice
 
 #### Trust commenters with a Gravatar
 Antispam Bee checks for the existence of a valid [gravatar](https://en.gravatar.com/). Commentators with a Gravatar are familiar, further Antispam examinations of the comment will not be done.
-<br />_**Data protection:**_
+<br />_**Data protection:**_ The Gravatar can be determined by an [MD-5-Hash](https://en.wikipedia.org/wiki/MD5) of the email address of the commenter. Other data of the commentator like the IP address are not part of the transmission. This setting is optional and not part of the default settings.
 <br />_Implementation: Antispam Bee 2.6.5_
 
 #### Consider the comment time
