@@ -55,7 +55,7 @@ The option "Mark as spam, do not delete" should be activated for the increasing 
 #### Use a public antispam database
 This functionality is based on the progressive data set of [Stop Forum Spam](https://www.stopforumspam.com/) with IP addresses of active spammers. If a comment spammer is present in the information store of the free service, Antispam Bee also classifies the associated contribution as an misuse.
 Depending on the setting "Do not check trackbacks / pingbacks", this approach also affects new entries via trackbacks.
-<br />_**Data protection:**_
+<br />_**Data protection:**_ To get the status, the IP address of the commentator will be send to the data provider stopforumspam.com. Other data will not be send. Since the IP address is send without being shortend or hashed, this option should not be activated in EU countries. On a technical level, the provider of these kinds of databases rely on complete IP addresses to provide their service.
 <br />_Implementation: Antispam Bee 1.7_
 
 #### Block comments from specific countries
