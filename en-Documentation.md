@@ -64,7 +64,7 @@ The country filter is located just before the end of the long test routine, so i
 When the option is activated, two additional fields appear, which are the basis for the filter: Blacklist & Whitelist. Either or: Only one of the lists can be filled, a combination of both data sets is not possible. If the plugin option "not check trackbacks / pingbacks" is active in the MORE column, then trackbacks are excluded from the country check.
 In the blacklist, double-digit [country codes](https://www.iso.org/iso/country_names_and_code_elements) are to be specified in ISO format separated by a comma. Comments from these countries are blocked by the plugin, other countries are released. Example: CN, US - prevents all comments from China and the USA, the rest of the world has free (commentary) entry.
 The Whitelist maintains country codes that have an exclusive permission to comment. Only Readers from these countries may leave comments and pings. Entries from the rest of the region are automatically classified as spam and treated. Example: DE, AT, CH as a value allowes Germany, Austria and Switzerland as commentator the only countries. The rest dies.
-<br />_**Data protection:**_
+<br />_**Data protection:**_ To determine the geographical position of the user, Antispam Bee sends an anonymised (this means shortend) IP-Address to the online service [IP2Country](https://ip2country.info/). Other data of the commentator is not send. This settings is optional and not part of the default settings.
 <br />**Rejected: Antispam Bee 2.6.7** ([Why?](https://plus.google.com/u/0/+SergejM%C3%BCller/posts/ZyquhoYjUyF))
 <br />_Implementation: Antispam Bee 1.7_
 
