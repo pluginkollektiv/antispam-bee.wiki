@@ -71,7 +71,6 @@ The Whitelist maintains country codes that have an exclusive permission to comme
 Most spam attracts attention from its "unsuitable" language: English comments written in a German-language blog are usually unwanted advertising messages - depending on the target group of the blog there are certainly exceptions. This criterion uses Antispam Bee for spam detection and combat.
 After activating this option and choosing the desired language, the WordPress plugin ensures that comments are allowed only in selected language. Comments in other language variations are permanently classified as spam.
 <br />_**Data protection:**_ To detect the language, Antispam Bee is using Google Translate. It sends a part of the comment to the service. Other data about the commentator (like IP or email address) are not send. This setting is optional and not part of the default setting.
-
 <br />**Restriction: Only for comments**
 <br />_Implementation: Antispam Bee 2.0_
 
