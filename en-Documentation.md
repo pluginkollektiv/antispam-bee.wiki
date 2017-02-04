@@ -65,7 +65,6 @@ When the option is activated, two additional fields appear, which are the basis 
 In the blacklist, double-digit [country codes](https://www.iso.org/iso/country_names_and_code_elements) are to be specified in ISO format separated by a comma. Comments from these countries are blocked by the plugin, other countries are released. Example: CN, US - prevents all comments from China and the USA, the rest of the world has free (commentary) entry.
 The Whitelist maintains country codes that have an exclusive permission to comment. Only Readers from these countries may leave comments and pings. Entries from the rest of the region are automatically classified as spam and treated. Example: DE, AT, CH as a value allowes Germany, Austria and Switzerland as commentator the only countries. The rest dies.
 <br />_**Data protection:**_ To determine the geographical position of the user, Antispam Bee sends an anonymised (this means shortend) IP-Address to the online service [IP2Country](https://ip2country.info/). Other data of the commentator is not send. This settings is optional and not part of the default settings.
-<br />**Rejected: Antispam Bee 2.6.7** ([Why?](https://plus.google.com/u/0/+SergejM%C3%BCller/posts/ZyquhoYjUyF))
 <br />_Implementation: Antispam Bee 1.7_
 
 #### Allow comments only in certain language
@@ -74,7 +73,6 @@ After activating this option and choosing the desired language, the WordPress pl
 <br />_**Data protection:**_ To detect the language, Antispam Bee is using Google Translate. It sends a part of the comment to the service. Other data about the commentator (like IP or email address) are not send. This setting is optional and not part of the default setting.
 
 <br />**Restriction: Only for comments**
-<br />**Rejected: Antispam Bee 2.6.7** ([Why?](https://plus.google.com/u/0/+SergejM%C3%BCller/posts/ZyquhoYjUyF))
 <br />_Implementation: Antispam Bee 2.0_
 
 ## ADVANCED
