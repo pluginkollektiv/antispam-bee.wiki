@@ -132,18 +132,19 @@ The typical location of a comment form is the article page (posts or pages). Ant
 
 ## Suspicion of spam detection
 Antispam Bee distinguishes between various suspicious reasons. In short: For what reason was the current comment or trackback classified as spam? These reasons are communicated by the Antispam solution to bloggers by announcing the current suspicious reason in the notification mail and the notice [marked as spam by Antispam Bee] in the comment overview of the blog.
-hese suspicious reasons are implemented and have the following meaning:
+These suspicious reasons are implemented and have the following meaning:
 
 Identification		| Meaning or function
 ---			| ---
-Empty data		| Comment with empty or incomplete values
 CSS Hack		| Bot gets into the blown commentary
-BBCode			| BBCode is spam
-Counterfeit IP		| Validate the ip address of commenters
-Regular expression	| Use regular expressions
-Local database		| Look in the local spam database
+Comment time		| 
+Empty data		| Comment with empty or incomplete values
+Fake IP			| Validate the ip address of commenters
+Local DB Spam		| Look in the local spam database
+Country check		| Block comments from specific countries
 DNSBL Spam		| Use a public antispam database
-Country code		| Block comments from specific countries
+BBCode			| BBCode is spam
+RegExp			| Use regular expressions
 Language		| Allow comments only in certain language
 
 ## Log file for Fail2Ban
