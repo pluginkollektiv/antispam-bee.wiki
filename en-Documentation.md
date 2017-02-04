@@ -135,16 +135,16 @@ These suspicious reasons are implemented and have the following meaning:
 
 Identification		| Meaning or function
 ---			| ---
-CSS Hack		| Bot gets into the blown commentary
-Comment time		| 
-Empty data		| Comment with empty or incomplete values
-Fake IP			| Validate the ip address of commenters
-Local DB Spam		| Look in the local spam database
-Country check		| Block comments from specific countries
-DNSBL Spam		| Use a public antispam database
-BBCode			| BBCode is spam
-RegExp			| Use regular expressions
-Language		| Allow comments only in certain language
+CSS Hack		| Bot entered data into the hidden (honeypot) comment field
+Comment time		| Comment was submitted too quickly (default threshold is 5 seconds)
+Empty Data		| Comment was empty or had incomplete values
+Fake IP			| Commenter's IP address was not valid
+Local DB Spam		| Commenter's IP address or email matches one already marked as spam
+Country check		| Comment was submitted from one of the blacklisted countries
+DNSBL Spam		| Commenter's IP address or email was found within StopForumSpam database
+BBCode			| Comment contains BBCode tags
+RegExp			| Comment matches one of the regular expression filters
+Comment Language	| Comment was not in the whitelisted language
 
 ## Log file for Fail2Ban
 The Antispam plugin is able to log spam detected in a log file. This can be very useful to detect spam requests by [Fail2Ban](https://github.com/sergejmueller/sergejmueller.github.io/wiki/Fail2Ban:-IP-Firewall) at the server level. For this purpose, a [filter file](https://tamcore.eu/spammer-mit-fail2ban-und-antispam-bee-loswerden/) can be used for the Fail2Ban configuration.
