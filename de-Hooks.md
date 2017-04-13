@@ -54,7 +54,7 @@ Mithilfe dieses Plugin-Filters kann der Betreff der Benachrichtigungsmails nach 
 
 ### ab_get_allowed_translate_languages
 Dieser Filter kann dafür benutzt werden die Sprachauswahl für die Funktion [Kommentare nur in einer Sprache zulassen](https://github.com/pluginkollektiv/antispam-bee/wiki/de-Dokumentation#kommentare-nur-in-einer-sprache-zulassen) anzupassen.
-_Seit: Antispam Bee 2.7.1_
+<br>_Seit: Antispam Bee 2.7.1_
 
 *Typ: Array*
 
