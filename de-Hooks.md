@@ -67,6 +67,7 @@ add_filter( 'ab_get_allowed_translate_languages', function( $languages ) {
 });
 ```
 
+Alle unterstützten Sprachen finden sich bei [Google](https://cloud.google.com/translate/docs/languages).
 
 ***
 
