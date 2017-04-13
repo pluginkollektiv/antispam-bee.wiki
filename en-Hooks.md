@@ -52,6 +52,20 @@ With this plugin filter the subject of the notification mails can be defined acc
 
 *Type: String*
 
+### ab_get_allowed_translate_languages
+This filter can be used to change the languages in the dropdown for the feature [Allow comments only in certain language](https://github.com/pluginkollektiv/antispam-bee/wiki/en-Documentation#allow-comments-only-in-certain-language).
+
+*Typ: Array*
+
+**Example: Add Afrikaans to the list of languages**
+
+```
+add_filter( 'ab_get_allowed_translate_languages', function( $languages ) {
+  $languages['af'] => 'Afrikaans';
+  return $languages;
+});
+```
+
 ***
 
 # Jumping marks
