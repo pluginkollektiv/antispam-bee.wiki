@@ -67,6 +67,8 @@ add_filter( 'ab_get_allowed_translate_languages', function( $languages ) {
 });
 ```
 
+All supported languages can be found on this [Google support page](https://cloud.google.com/translate/docs/languages).
+
 ***
 
 # Jumping marks
