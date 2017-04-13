@@ -54,6 +54,7 @@ With this plugin filter the subject of the notification mails can be defined acc
 
 ### ab_get_allowed_translate_languages
 This filter can be used to change the languages in the dropdown for the feature [Allow comments only in certain language](https://github.com/pluginkollektiv/antispam-bee/wiki/en-Documentation#allow-comments-only-in-certain-language).
+<br>_Since: Antispam Bee 2.7.1_
 
 *Type: Array*
 
