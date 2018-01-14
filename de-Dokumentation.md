@@ -122,7 +122,7 @@ Wird der Spam von Antispam Bee jedoch unverzüglich eliminiert (ohne zu speicher
 <a href="http://antispambee.de">Antispam Bee</a> hat den Blog vor
 <?php do_action('antispam_bee_count') ?> Spam-Kommentaren bewahrt
 ```
-<br />_Implementierung: Antispam Bee 1.2_
+_Implementierung: Antispam Bee 1.2_
 
 #### Eingehende Ping- und Trackbacks ignorieren
 Standardmäßig werden alle eingehende Ping- und Trackbacks vom Antispam-Plugin analysiert und bei Verdacht zur Spambehandlung markiert. Die Aktivierung dieser Option schaltet die automatische Prüfung der ankommenden Blog-Benachrichtigungen vollständig ab.
