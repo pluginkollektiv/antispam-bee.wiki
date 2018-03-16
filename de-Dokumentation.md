@@ -116,8 +116,7 @@ Antispam Bee Dashboard Statistik
 
 
 #### Spam-Anzahl auf dem Dashboard anzeigen
-Ist das Antispam-Plugin so konfiguriert, dass betrügerische Kommentare markiert (also nicht gelöscht werden), so ist die Gesamtzahl solcher Einträge auf dem Dashboard innerhalb der Kachel Auf einen Blick als Spam in Rot abgebildet.
-Wird der Spam von Antispam Bee jedoch unverzüglich eliminiert (ohne zu speichern), blendet diese Option eine zusätzliche Spalte mit der Summe der insgesamt erkannten Spam-Kommentare auf dem Dashboard ein. Die Zahl lässt sich im aktuellen Theme ausgeben. Dazu gehört der nachfolgende Code im WordPress-Template an der gewünschten Stelle eingebunden.
+Diese Option blendet eine zusätzliche Zeile mit der Summe der insgesamt erkannten Spam-Kommentare auf dem Dashboard ein. Die Zahl lässt sich auch im aktuellen Theme ausgeben. Dazu gehört der nachfolgende Code im WordPress-Template an der gewünschten Stelle eingebunden.
 ```
 <a href="http://antispambee.de">Antispam Bee</a> hat den Blog vor
 <?php do_action('antispam_bee_count') ?> Spam-Kommentaren bewahrt
