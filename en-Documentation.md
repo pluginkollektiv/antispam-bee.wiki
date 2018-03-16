@@ -115,8 +115,7 @@ As an interactive dashboard widget in the administration area: A quick overview 
 Antispam Bee statistics on the dashboard
 
 #### Spam counter on the dashboard
-If the Antispam plugin is configured to mark fraudulent comments (to not delete them), the total number of such entries is displayed on the dashboard in red within the tile "at a glance".
-However, if the spam is immediately deleted by Antispam Bee (without saving it), this option displays on the dashboard an additional column with the sum of the total detected spam comments. The number can be printed in the current theme. To do this include the following code in the WordPress template at the desired location.
+This option displays an additional line with the sum of the total detected spam comments on the dashboard. The number can be displayed in the current theme. To do this include the following code in the WordPress template at the desired location.
 ```
 <a href="http://antispambee.de">Antispam Bee</a> spared the blog of <?php do_action('antispam_bee_count') ?> spam comments
 ```
