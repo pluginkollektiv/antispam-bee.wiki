@@ -52,12 +52,6 @@ Antispam Bee compares the URL, IP and email addresses of posted comments with lo
 The option "Mark as spam, do not delete" should be activated for the increasing effectiveness of the option through a rich set of data of local spam. A larger amount of data automatically means a higher hit rate for incoming spam attempts within a WordPress blog.
 <br />_Implementation: Antispam Bee 2.0_
 
-#### Use a public antispam database
-This functionality is based on the progressive data set of [Stop Forum Spam](https://www.stopforumspam.com/) with IP addresses of active spammers. If a comment spammer is present in the information store of the free service, Antispam Bee also classifies the associated contribution as an misuse.
-Depending on the setting "Do not check trackbacks / pingbacks", this approach also affects new entries via trackbacks.
-<br />_**Data protection:**_ To get the status, the IP address of the commentator will be send to the data provider stopforumspam.com. Other data will not be send. Since the IP address is send without being shortend or hashed, this option should not be activated in EU countries. On a technical level, the provider of these kinds of databases rely on complete IP addresses to provide their service.
-<br />_Implementation: Antispam Bee 1.7_
-
 #### Block comments from specific countries
 Antispam Bee is able to identify the country of origin of a comment by the IP address used. Based on this characteristic, remote comments and trackbacks from fixed countries can be prevented (e.g. from Asia) or explicitly released (e.g. only European countries).
 The country filter is located just before the end of the long test routine, so it is treated with a low priority. If, therefore, a comment were to persists all protective measures, then at the end, this filter decides whether the element should pass as a valid comment or not. The function is a further, manually adjustable test method of the Antispam plugin.
@@ -135,13 +129,12 @@ These suspicious reasons are implemented and have the following meaning:
 
 Identification		| Meaning or function
 ---			| ---
-CSS Hack		| Bot entered data into the hidden (honeypot) comment field
+Honeypot		| Bot entered data into the hidden (honeypot) comment field
 Comment time		| Comment was submitted too quickly (default threshold is 5 seconds)
 Empty Data		| Comment was empty or had incomplete values
 Fake IP			| Commenter's IP address was not valid
 Local DB Spam		| Commenter's IP address or email matches one already marked as spam
 Country check		| Comment was submitted from one of the blacklisted countries
-DNSBL Spam		| Commenter's IP address or email was found within StopForumSpam database
 BBCode			| Comment contains BBCode tags
 RegExp			| Comment matches one of the regular expression filters
 Comment Language	| Comment was not in the whitelisted language
