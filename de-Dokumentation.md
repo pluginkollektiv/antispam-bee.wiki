@@ -70,7 +70,7 @@ Die Whitelist verwaltet Ländercodes, die eine exklusive Genehmigung zum Komment
 #### Kommentare nur in einer Sprache zulassen
 Der meiste Spam fällt durch seine “unpassende” Sprache auf: Englische Kommentare verfasst in einem deutschsprachigen Blog sind meist unerwünschte Werbebotschaften – je nach Zielgruppe des Blogs gibt es sicherlich Ausnahmen. Dieses Kriterium nutzt Antispam Bee für die Spam-Erkennung und Bekämpfung.
 Nach der Aktivierung des Schalters und der Auswahl gewünschter Sprache, sorgt das WordPress-Plugin dafür, dass Kommentare ausschließlich in gewählter Sprache zugelassen werden. Kommentareinträge in anderen Sprachvariationen stuft das Tool permanent als Spam ein.
-<br />_**Datenschutz:**_ Zur Ermittlung der Sprache wird Google Übersetzer genutzt. Dabei überträgt Antispam Bee den Kommentartext an den Online-Dienst. Anderweitige Daten des Kommentators oder des verwendeten WordPress-Systems sind kein Bestandteil der Übertragung. Die Einstellung ist optional und im Auslieferungszustand nicht aktiv. HTTPS-Verbindung.
+<br />_**Datenschutz:**_ Zur Ermittlung der Sprache wird Google Übersetzer genutzt. Dabei überträgt Antispam Bee die ersten zehn Worte des Kommentartexts an den Online-Dienst. Anderweitige Daten des Kommentators oder des verwendeten WordPress-Systems sind kein Bestandteil der Übertragung. Die Einstellung ist optional und im Auslieferungszustand nicht aktiv. HTTPS-Verbindung.
 <br />**Einschränkung: Nur für Kommentare**
 <br />_Implementierung: Antispam Bee 2.0_
 
