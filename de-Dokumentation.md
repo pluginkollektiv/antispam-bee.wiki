@@ -52,12 +52,6 @@ Antispam Bee gleicht die URL, IP- und E-Mail-Adresse abgegebener Kommentare mit 
 Für die steigende Effektivität der Option durch einen reichhaltigen Datenbestand an lokalem Spam, gehört die Option “Erkannten Spam kennzeichnen, nicht löschen” aktiviert. Eine größere Datenmenge bedeutet automatisch eine höhere Trefferquote für eingehende Spam-Versuche innerhalb eines WordPress-Blogs.
 <br />_Implementierung: Antispam Bee 2.0_
 
-#### Öffentliche Spamdatenbank berücksichtigen
-Diese Funktionalität basiert auf progressivem Datenbestand von [Stop Forum Spam](https://www.stopforumspam.com/) mit IP-Adressen aktiver Spammer. Ist ein Kommentar-Spammer im Informationsspeicher des kostenlosen Dienstes vertreten, so stuft Antispam Bee den zugehörigen Beitrag ebenfalls als Missbrauch ein.
-Je nach Einstellung der Option "Eingehende Ping- und Trackbacks ignorieren" betrifft diese Vorgehensweise auch Neuzugänge via Trackbacks.
-<br />_**Datenschutz:**_ Die alleinige IP-Adresse des Kommentators wird an den genannten Online-Service zwecks Status-Abfrage kommuniziert. Anderweitige Daten werden weder gesendet noch gespeichert. In Blogs innerhalb der EU-Länder sollte diese Option nicht aktiviert werden, da IP-Adressen in ungekürzter und unverschlüsselter Form übertragen werden. Das ist technisch unvermeidbar, da Spammer-Datenbanken mit vollständigen und unverschlüsselten IP-Adressen arbeiten und solche auch zur Kommunikation voraussetzen.
-<br />_Implementierung: Antispam Bee 1.7_
-
 #### Bestimmte Länder blockieren bzw. erlauben
 Antispam Bee ist in der Lage das Herkunftsland eines Kommentars anhand der verwendeten IP-Adresse zu identifizieren. Auf diesem Merkmal basierend können abgesetzte Kommentare und Trackbacks aus festgelegten Ländern unterbunden (z.B. aus Asien) oder explizit freigegeben (z.B. nur Europaländer) werden.
 Der Länderfilter befindet sich kurz vor dem Ende der langen Prüfroutine, wird also mit einer niedrigen Priorität behandelt. Würde also ein Kommentar alle Schutzmaßnahmen bestehen, entscheidet am Ende dieser Filter, ob das Element als valider Kommentar durchgeht. Die Funktion ist also eine weitere, manuell justierbare Prüfmethode des Antispam-Plugins.
@@ -138,12 +132,11 @@ Diese Verdachtsgründe sind implementiert und haben folgende Bedeutung:
 Kennung			| Bedeutung bzw. Funktion
 ---			| ---
 Leere Daten		| Kommentar mit leeren oder unvollständigen Werten
-CSS Hack		| Bot gerät ins ausgeblendete Kommentarfeld
+Honeypot		| Bot gerät ins ausgeblendete Kommentarfeld
 BBCode			| BBCode als Spam einstufen
 Gefälschte IP		| IP-Adresse des Kommentators validieren
 Regulärer Ausdruck	| Reguläre Ausdrücke anwenden
 Lokale Datenbank	| Lokale Spamdatenbank einbeziehen
-DNSBL Spam		| Öffentliche Spamdatenbank berücksichtigen
 Ländercode		| Bestimmte Länder blockieren bzw. erlauben
 Sprache			| Kommentare nur in einer Sprache zulassen
 
