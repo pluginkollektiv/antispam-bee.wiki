@@ -4,7 +4,7 @@ Dass die professionelle und passionierte (Weiter)Entwicklung eines Plugins mit (
 
 Lust die Weiterentwicklung von _Antispam Bee_ voranzutreiben?
 
-* [PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=8CH5FPR88QYML)
+* [PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=TD4AMD2D8EMZW)
 
 Danke!
 
