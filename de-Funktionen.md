@@ -6,7 +6,6 @@ Antispam Bee …
 * … schließt Kommentare aus gewünschten Ländern aus.
 * … lernt dazu und nimmt bereits markierten Spam als Quelle.
 * … beschränkt auf Wunsch die Sprache des Kommentars.
-* … zieht die öffentliche Spammer-Datenbank heran.
 * … kann bereits genehmigten Kommentatoren vertrauen.
 * … verfügt über zahlreiche, administrierbare Schutzmethoden.
 * … besteht aus wenig Code und verbraucht kaum Ressourcen.
@@ -14,7 +13,7 @@ Antispam Bee …
 * … verwendet kein JavaScript, keine Cookies, keine Timeouts.
 * … nimmt die notwendige Anpassung am Theme selbstständig vor.
 * … schützt vor Spam in Kommentaren, Track- und Pingbacks.
-* … zeigt das Spamaufkommen als Statistik auf dem Dashboard an.
+* … zeigt das Spam-Aufkommen als Statistik auf dem Dashboard an.
 * … speichert keine Daten auf externen Servern ab.
 * … bedarf keiner permanenten Administration.
 * … markiert verdächtige Beiträge als Spam. Oder löscht sie.
