@@ -5,7 +5,6 @@ What is the difference to existing solutions? Antispam Bee …
 * … excludes comments from desired countries.
 * … learns and takes already marked spam as a source.
 * … can limit the language of the comment.
-* … can take advantage of a public spammers database.
 * … can trust already approved commentators.
 * … has numerous, manageable protection methods.
 * … consists of little code and consumes hardly any resources.
