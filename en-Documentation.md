@@ -77,36 +77,8 @@ If this option is active, it marks any suspicious comment and trackback as spam.
 
 #### Notification by email
 The blog administrator can be informed about incoming spam comments via e-mail. The e-mail contains comment-relevant data and further links. Since Antispam Bee 2.5.7, the [filter](https://developer.wordpress.org/reference/functions/add_filter/) `antispam_bee_notification_subject` can be used to define a custom subject for notifications. Since Antispam Bee 2.8 the filter `antispam_bee_notification_recipients` can be used to change, who receives this email.
-<br />_Hook: [[antispam_bee_notification_subject|en Hooks#antispam_bee_notification_subject]]_
+<br />_Hooks: [[antispam_bee_notification_subject|en-Hooks#antispam_bee_notification_subject]],[[antispam_bee_notification_recipients|en-Hooks#antispam_bee_notification_recipients]]_
 <br />_Implementation: Antispam Bee 1.2_
-
-#### Filter examples:
-*Add another recipient:*
-```
-function add_email_recipients( $recipients ) {
-  $recipients[] = 'add_another@recipient.com'; 
-  return $recipients;
-}
-add_filter( 'antispam_bee_notification_recipients', 'add_email_recipients' );
-```
-
-*Define new recipients:*
-```
-function new_email_recipients( $old_recipients ) {
-  $new_recipients = array('new@recipient.com'); 
-  return $new_recipients;
-}
-add_filter( 'antispam_bee_notification_recipients', 'new_email_recipients' );
-```
-
-*Change subject of the notification email:*
-```
-function new_subject_line() {
-  return 'Spam detected';
-}
-add_filter( 'antispam_bee_notification_subject', 'new_subject_line' );
-```
-
 
 #### Not save the spam reason
 By default, Antispam Bee saves the suspicion in comment metadata. Antispam Bee lists the calculated values in the separate tab column within the overview with spam comments. If this option is enabled, it prevents the suspicious reason from being stored and does not display the column in the spam overview.
