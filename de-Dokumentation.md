@@ -76,8 +76,8 @@ Die aktive Option markiert jeden verdächtigen Kommentar und Trackback als Spam.
 <br />_Implementierung: Antispam Bee 0.2_
 
 #### Bei Spam via E-Mail informieren
-Über eingehende Spam-Kommentare kann der zuständige Blog-Administrator via E-Mail benachrichtigt werden. Die E-Mail beinhaltet Kommentar-relevante Daten und weiterführende Links. Seit Antispam Bee 2.5.7 kann der [Filter](https://developer.wordpress.org/reference/functions/add_filter/) antispam_bee_notification_subject genutzt werden, um einen benutzerdefinierten Betreff für Benachrichtigungen zu definieren.
-<br />_Hook: [[antispam_bee_notification_subject|de Hooks#antispam_bee_notification_subject]]_
+Über eingehende Spam-Kommentare kann der zuständige Blog-Administrator via E-Mail benachrichtigt werden. Die E-Mail beinhaltet Kommentar-relevante Daten und weiterführende Links. Seit Antispam Bee 2.5.7 kann der [Filter](https://developer.wordpress.org/reference/functions/add_filter/) `antispam_bee_notification_subject` genutzt werden, um einen benutzerdefinierten Betreff für Benachrichtigungen zu definieren. Mit Hilfe des Filters `antispam_bee_notification_recipients` können Sie festlegen, wer die Benachrichtigung erhält.
+<br />_Hook: [[antispam_bee_notification_subject|de-Hooks#antispam_bee_notification_subject]], [[antispam_bee_notification_recipients|de-Hooks#antispam_bee_notification_recipients]]_
 <br />_Implementierung: Antispam Bee 1.2_
 
 #### Spamgrund des Kommentars nicht speichern
