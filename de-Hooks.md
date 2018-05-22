@@ -46,6 +46,28 @@ function antispam_bee_add_custom_patterns($patterns) {
 	return $patterns;
 }
 ```
+### antispam_bee_notification_recipients
+Dieser Filter ermöglicht es Ihnen zu definieren, wer eine Benachrichtigungsemail erhält.
+
+*Typ: Array*
+
+*Eine Zieladresse hinzufügen:*
+```
+function add_email_recipients( $recipients ) {
+  $recipients[] = 'add_another@recipient.com'; 
+  return $recipients;
+}
+add_filter( 'antispam_bee_notification_recipients', 'add_email_recipients' );
+```
+
+*Komplett neue Zieladressen erstellen:*
+```
+function new_email_recipients( $old_recipients ) {
+  $new_recipients = array('new@recipient.com'); 
+  return $new_recipients;
+}
+add_filter( 'antispam_bee_notification_recipients', 'new_email_recipients' );
+```
 
 ### antispam_bee_notification_subject
 Mithilfe dieses Plugin-Filters kann der Betreff der Benachrichtigungsmails nach eigenen Wünschen definiert werden.
