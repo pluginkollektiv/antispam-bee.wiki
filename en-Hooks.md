@@ -46,6 +46,29 @@ function antispam_bee_add_custom_patterns($patterns) {
 	return $patterns;
 }
 ```
+### antispam_bee_notification_recipients
+Define, who receives the notification email
+
+*Type: array*
+
+*Add another recipient:*
+```
+function add_email_recipients( $recipients ) {
+  $recipients[] = 'add_another@recipient.com'; 
+  return $recipients;
+}
+add_filter( 'antispam_bee_notification_recipients', 'add_email_recipients' );
+```
+
+*Define new recipients:*
+```
+function new_email_recipients( $old_recipients ) {
+  $new_recipients = array('new@recipient.com'); 
+  return $new_recipients;
+}
+add_filter( 'antispam_bee_notification_recipients', 'new_email_recipients' );
+```
+
 
 ### antispam_bee_notification_subject
 With this plugin filter the subject of the notification mails can be defined according to your own wishes.
