@@ -97,10 +97,11 @@ function new_email_recipients( $old_recipients ) {
   return $new_recipients;
 }
 add_filter( 'antispam_bee_notification_recipients', 'new_email_recipients' );
+```
 
 *Change subject of the notification email:*
 ```
-funcition new_subject_line() {
+function new_subject_line() {
   return 'Spam detected';
 }
 add_filter( 'antispam_bee_notification_subject', 'new_subject_line' );
