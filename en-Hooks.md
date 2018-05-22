@@ -49,7 +49,7 @@ function antispam_bee_add_custom_patterns($patterns) {
 ### antispam_bee_notification_recipients
 Define, who receives the notification email
 
-*Type: array*
+*Type: Array*
 
 *Add another recipient:*
 ```
