@@ -15,11 +15,11 @@ Language: [[en|en Changelog]], [[de|de Versionsverlauf]]
 
 ### Version 2.6.7 vom 16.05.2015
 * Entfernung der Funktionen Kommentare nur in einer Sprache zulassen und Bestimmte Länder blockieren bzw. erlauben aus finanziellen Gründen
-* Weiterführende Informationen zum Update auf [Google+](https://plus.google.com/u/0/+SergejM%C3%BCller/posts/ZyquhoYjUyF)
+* Weiterführende Informationen zum Update auf [~~Google+~~_GitHub_](https://github.com/pluginkollektiv/antispam-bee/wiki/de-News-2015-04-10)
 
 ### Version 2.6.6 vom 11.04.2015
 * Umstellung auf die offizielle/kostenpflichtige Google Translation API
-* Weiterführende Informationen zum Update auf [Google+](https://plus.google.com/u/0/+SergejM%C3%BCller/posts/ZyquhoYjUyF)
+* Weiterführende Informationen zum Update auf [~~Google+~~_GitHub_](https://github.com/pluginkollektiv/antispam-bee/wiki/de-News-2015-04-10)
 * Release-Zeitaufwand (Entwicklung & QS): 2,5 Stunden
 
 ### Version 2.6.5 vom 10.03.2015
@@ -29,7 +29,7 @@ Language: [[en|en Changelog]], [[de|de Versionsverlauf]]
 * Release-Zeitaufwand (Entwicklung & QS): 12 Stunden
 
 ### Version 2.6.4 vom 17.11.2014
-* Einführung der Option “[Kommentarzeit berücksichtigen](https://plus.google.com/wm/4/+SergejM%C3%BCller/posts/73EbP6F1BgC)“
+* Einführung der Option “[Kommentarzeit berücksichtigen](https://github.com/pluginkollektiv/antispam-bee/wiki/de-News-2014-11-17)“
 * Release-Zeitaufwand (Entwicklung & QS): 6,25 Stunden
 
 ### Version 2.6.3 vom 05.11.2014
@@ -66,7 +66,7 @@ Language: [[en|en Changelog]], [[de|de Versionsverlauf]]
 * Neue Erkennungsfilter für Spam-Kommentare
 
 ### Version 2.5.5 vom 04.05.2013
-* Erkennung der Ausnutzung aktueller Sicherheitslücke in Caching-Plugins W3 Total Cache und WP Super Cache. [Weiteres auf Google+](https://plus.google.com/+SergejM%C3%BCller/posts/afWWQbUh4at)
+* Erkennung der Ausnutzung aktueller Sicherheitslücke in Caching-Plugins W3 Total Cache und WP Super Cache. [Weiteres auf ~~Google+~~_GitHub_](https://github.com/pluginkollektiv/antispam-bee/wiki/de-News-2013-05-04)
 
 ### Version 2.5.4 vom 19.01.2013
 * Jubiläumsausgabe
@@ -88,7 +88,7 @@ Language: [[en|en Changelog]], [[de|de Versionsverlauf]]
 * Anonymisierte IP beim Ländercheck
 
 ### Version 2.5.0 vom 24.11.2012
-* Jahresausgabe: [Edition 2012](https://plus.google.com/+SergejM%C3%BCller/posts/6JUC6PHXd6A)
+* Jahresausgabe: [Edition 2012](https://github.com/pluginkollektiv/antispam-bee/wiki/de-News-2012-11-24)
 
 ### Version 2.4.6 vom 22.11.2012
 * Sprachdatei für Russisch
@@ -134,7 +134,7 @@ Language: [[en|en Changelog]], [[de|de Versionsverlauf]]
 * Mindestanforderungen: WordPress 3.3 und PHP 5.1.2
 
 ### Version 2.3 vom 23.12.2011
-* [Xmas Edition](https://plus.google.com/+SergejM%C3%BCller/posts/ctV6cjbUV87)
+* [Xmas Edition](https://github.com/pluginkollektiv/antispam-bee/wiki/de-News-2011-12-23)
 
 ### Version 2.2 vom 04.08.2011
 * Interaktive Dashboard Spam-Statistik (analog zu [Statify](https://github.com/pluginkollektiv/statify/wiki))

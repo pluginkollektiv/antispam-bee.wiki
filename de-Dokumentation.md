@@ -26,7 +26,7 @@ Antispam Bee prüft auf die Existenz eines gültigen [Gravatars](https://de.grav
 <br />_Implementierung: Antispam Bee 2.6.5_
 
 #### Kommentarzeit berücksichtigen
-Berücksichtigung der Kommentarzeit. [Details auf Google+](https://plus.google.com/wm/4/+SergejM%C3%BCller/posts/73EbP6F1BgC).
+Berücksichtigung der Kommentarzeit. [Details auf ~~Google+~~_GitHub_](https://github.com/pluginkollektiv/antispam-bee/wiki/de-News-2014-11-17).
 <br />_Implementierung: Antispam Bee 2.6.4_
 
 #### BBCode als Spam einstufen

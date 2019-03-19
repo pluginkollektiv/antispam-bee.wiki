@@ -26,7 +26,7 @@ Antispam Bee checks for the existence of a valid [gravatar](https://en.gravatar.
 <br />_Implementation: Antispam Bee 2.6.5_
 
 #### Consider the comment time
-Consideration of comment time. [Details on Google+](https://plus.google.com/wm/4/+SergejM%C3%BCller/posts/73EbP6F1BgC) (only in german).
+Consideration of comment time. [Details on ~~Google+~~_GitHub_](https://github.com/pluginkollektiv/antispam-bee/wiki/de-News-2014-11-17) (only in german).
 <br />_Implementation: Antispam Bee 2.6.4_
 
 #### BBCode is spam
@@ -148,7 +148,7 @@ Simple commissioning of the function: Activate the logging for Antispam Bee in t
 
 ## Tips & Tricks
 The following links contain tips for using and optimizing the Antispam plugin for WordPress:
-[Reduce spam] (https://plus.google.com/+SergejM%C3%BCller/posts/dZmhFZTMTjh)
+[Reduce spam] (https://github.com/pluginkollektiv/antispam-bee/wiki/de-News-2013-06-12)
 
 ***
 
