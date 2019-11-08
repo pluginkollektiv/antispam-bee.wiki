@@ -147,8 +147,18 @@ Simple commissioning of the function: Activate the logging for Antispam Bee in t
 <br />_Implementation: Antispam Bee 2.5.7_
 
 ## Tips & Tricks
-The following links contain tips for using and optimizing the Antispam plugin for WordPress:
-[Reduce spam] (https://plus.google.com/+SergejM%C3%BCller/posts/dZmhFZTMTjh)
+
+### Tip for Antispam Bee: Reduce spam data volume
+
+We recommend not to delete spam detected by Antispam Bee immediately, but to keep it in the WordPress database - the plugin option "Mark as spam, do not delete" is responsible for this. The reason: If the function "Look in the local spam database" is activated, Antispam Bee considers already detected spam comments.
+
+But depending on the size of the WordPress project, the database runs full - exaggerated ;) Although the plugin can automatically clean up the database after X days and delete older entries, there is a way to get by with a much smaller amount of suspicious comment entries. Namely:
+
+Activate the plugin option "Delete comments by spam reasons" and select "Honeypot" there. Save settings.
+
+From now on Antispam Bee deletes every spam comment that has filled in the invisible input field - this is 100 % spam bot. Such comments do not need to be saved in WordPress, because bots of this kind always use the same technique to send the comment and are reliably recognized by Antispam Bee without having to access the local file.
+
+After the conversion, Antispam Bee really only stores spam comments that have been "noticed" by other filter techniques. The number of local spam comments is thus reduced many times over, without any restrictions on anti-spam protection.
 
 ***
 
