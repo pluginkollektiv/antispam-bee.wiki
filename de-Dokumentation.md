@@ -155,7 +155,7 @@ Ich empfehle, durch Antispam Bee erkannten Spam nicht sofort zu löschen, sonder
 
 Aber je nach Größe des WordPress-Projektes läuft die Datenbank schnell voll - übertrieben ausgedrückt ;) Zwar kann das Plugin den Datenbestand nach X Tagen automatisch bereinigen und ältere Einträge löschen, doch es gibt einen Weg, mit einem deutlich kleineren Bestand an verdächtigen Kommentar-Einträgen auszukommen. Und zwar:
 
-Die Plugin-Option „Bei definierten Spamgründen sofort löschen“ aktivieren und dort „CSS Hack“ auswählen. Einstellungen speichern.
+Die Plugin-Option „Bei definierten Spamgründen sofort löschen“ aktivieren und dort „Honeypot“ auswählen. Einstellungen speichern.
 
 Ab sofort löscht Antispam Bee jeden Spam-Kommentar, der das unsichtbare Eingabefeld ausgefüllt hat - es handelt sich hier 100 % um einen Spam-Bot. Solche Kommentare braucht man in WordPress nicht speichern, da Bots dieser Art immer wieder die gleiche Technik zum Absetzen des Kommentars verwenden und von Antispam Bee zuverlässig erkannt werden, ohne dabei auf den lokalen Bestand zugreifen zu müssen.
 
