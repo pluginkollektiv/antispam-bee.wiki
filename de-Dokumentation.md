@@ -151,7 +151,7 @@ Simple Inbetriebnahme der Funktion: In der WordPress-Konfigurationsdatei wp-conf
 
 ### Tipp zu Antispam Bee: Spam-Datenbestand reduzieren
 
-Ich empfehle, durch Antispam Bee erkannten Spam nicht sofort zu löschen, sondern in der WordPress-Datenbank aufzubewahren - dafür ist die Plugin-Option „Erkannten Spam kennzeichnen, nicht löschen“ zuständig. Der Grund: Bei aktivierter Funktion „Lokale Spamdatenbank einbeziehen“ berücksichtigt Antispam Bee bereits erkannte Spam-Kommentare.
+Wir empfehlen, durch Antispam Bee erkannten Spam nicht sofort zu löschen, sondern in der WordPress-Datenbank aufzubewahren - dafür ist die Plugin-Option „Erkannten Spam kennzeichnen, nicht löschen“ zuständig. Der Grund: Bei aktivierter Funktion „Lokale Spamdatenbank einbeziehen“ berücksichtigt Antispam Bee bereits erkannte Spam-Kommentare.
 
 Aber je nach Größe des WordPress-Projektes läuft die Datenbank schnell voll - übertrieben ausgedrückt ;) Zwar kann das Plugin den Datenbestand nach X Tagen automatisch bereinigen und ältere Einträge löschen, doch es gibt einen Weg, mit einem deutlich kleineren Bestand an verdächtigen Kommentar-Einträgen auszukommen. Und zwar:
 
