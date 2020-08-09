@@ -85,7 +85,7 @@ This filter can be used to change the languages in the dropdown for the feature 
 
 ```
 add_filter( 'ab_get_allowed_translate_languages', function( $languages ) {
-  $languages['af'] => 'Afrikaans';
+  $languages['af'] = 'Afrikaans';
   return $languages;
 });
 ```
