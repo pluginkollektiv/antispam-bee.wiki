@@ -84,7 +84,7 @@ Dieser Filter kann dafür benutzt werden die Sprachauswahl für die Funktion [Ko
 
 ```
 add_filter( 'ab_get_allowed_translate_languages', function( $languages ) {
-  $languages['af'] => 'Afrikaans';
+  $languages['af'] = 'Afrikaans';
   return $languages;
 });
 ```
