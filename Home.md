@@ -13,6 +13,5 @@ Spam, the vexatious topic of bloggers. How good that there are already solutions
 * [[Hooks|en Hooks]]
 * [[FAQ|en FAQ]]
 * [[Features|en Features]]
-* [[Download & Notes|en Download & Notes]]
 * [[Donate|en Donate]]
 * [[Changelog|en Changelog]]
