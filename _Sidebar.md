@@ -1,4 +1,12 @@
-# [[Home|Home]]
+# [[English (Englisch)|Home]]
+
+* [[Documentation|en Documentation]]
+* [[Functionality|en Functionality]]
+* [[Hooks|en Hooks]]
+* [[FAQ|en FAQ]]
+* [[Features|en Features]]
+* [[Donate|en Donate]]
+* [[Changelog|en Changelog]]
 
 # [[Deutsch (German)|de Home]]
 
@@ -9,13 +17,3 @@
 * [[Funktionen|de Funktionen]]
 * [[Unterstützung|de Unterstützung]]
 * [[Versionsverlauf|de Versionsverlauf]]
-
-# [[English (Englisch)|Home]]
-
-* [[Documentation|en Documentation]]
-* [[Functionality|en Functionality]]
-* [[Hooks|en Hooks]]
-* [[FAQ|en FAQ]]
-* [[Features|en Features]]
-* [[Donate|en Donate]]
-* [[Changelog|en Changelog]]
