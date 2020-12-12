@@ -7,7 +7,6 @@
 * [[Hooks|de Hooks]]
 * [[Häufige Fragen|de Häufige Fragen]]
 * [[Funktionen|de Funktionen]]
-* [[Download & Hinweise|de Download & Hinweise]]
 * [[Unterstützung|de Unterstützung]]
 * [[Versionsverlauf|de Versionsverlauf]]
 
@@ -18,6 +17,5 @@
 * [[Hooks|en Hooks]]
 * [[FAQ|en FAQ]]
 * [[Features|en Features]]
-* [[Download & Notes|en Download & Notes]]
 * [[Donate|en Donate]]
 * [[Changelog|en Changelog]]
