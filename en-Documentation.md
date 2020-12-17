@@ -16,68 +16,40 @@ Since version 2.4.5, the option page consists of three main columns with choices
 Moved to https://antispambee.pluginkollektiv.org/documentation/#antispam-filter
 
 #### Trust approved commenters
-Authors with previously released comments will always be trusted with the choice of this option. Comments from these users are not checked or questioned at any time. E-mail address serves as an identifier.
-<br />_Implementation: Antispam Bee 1.4_
+Moved to https://antispambee.pluginkollektiv.org/documentation/#trust-approved-commenters
 
 #### Trust commenters with a Gravatar
-Antispam Bee checks for the existence of a valid [gravatar](https://en.gravatar.com/). Commentators with a Gravatar are familiar, further Antispam examinations of the comment will not be done.
-<br />_**Data protection:**_ The Gravatar can be determined by an [MD-5-Hash](https://en.wikipedia.org/wiki/MD5) of the email address of the commenter. Other data of the commentator like the IP address are not part of the transmission. This setting is optional and not part of the default settings.
-<br />_Implementation: Antispam Bee 2.6.5_
+Moved to https://antispambee.pluginkollektiv.org/documentation/#trust-commenters-with-a-gravatar
 
 #### Consider the comment time
-Consideration of comment time. [Details on Google+](https://plus.google.com/wm/4/+SergejM%C3%BCller/posts/73EbP6F1BgC) (only in german).
-<br />_Implementation: Antispam Bee 2.6.4_
+Moved to https://antispambee.pluginkollektiv.org/documentation/#consider-the-comment-time
 
 #### BBCode is spam
-Many spam comments are purely forum spam, which is massively sent to WordPress blogs. Whether this is a misbehavior of the programmers remains unclear.
-The fact is: Comments with [BBCode](https://en.wikipedia.org/wiki/BBCode) in the content are clearly spam. Unless WordPress plugins were installed in the blog to allow commentators to use bulletin board code. If this is the case, the setting must not be switched on.
-When activated, Antispam Bee checks incoming comments for the existence of BBCode links.
-<br />_Implementation: Antispam Bee 2.5.1_
+Moved to https://antispambee.pluginkollektiv.org/documentation/#bbcode-links-are-spam
 
 #### Validate the ip address of commenters
-As an additional detection method, Antispam Bee checks available network information from the sender (e.g. [hostname](https://en.wikipedia.org/wiki/Hostname)) and evaluates it anonymously and profitably. The analysis takes place directly in the blog without external services.
-<br />_Implementation: Antispam Bee 1.4_
+Moved to https://antispambee.pluginkollektiv.org/documentation/#validate-the-ip-address-of-commenters
 
 #### Use regular expressions
-There are spam comments that correspond to a specific pattern. Antispam Bee uses this to filter unwanted comments. For this purpose, predefined and/or plug-in-defined [regular expressions](https://en.wikipedia.org/wiki/Regular_expression) are used for attributes of a WordPress comment (comment text, e-mail address, link and IP). The search is intended to recognize clear contexts and classify spam.
-Experienced users can create their own filters, which Antispam Bee can use for spam detection. For this purpose, an interface has been created which accepts and processes further RegExp rules. [[An example on the Hooks Wiki page|en Hooks#antispam_bee_patterns]] shows the methodology of the filter extension.
-Looks simple, but the option is very powerful and diverse: custom antispam rules that are adapted to the current type of spam can be determined at any time. Conclusion: Faster response with less spam.
-<br />_Restriction: For comments only_
-<br />_Hook: [[antispam_bee_patterns|en Hooks#antispam_bee_patterns]]_
-<br />_Implementation: Antispam Bee 2.5.2_
+Moved to https://antispambee.pluginkollektiv.org/documentation/#use-regular-expressions
 
 #### Look in the local spam database
-Antispam Bee compares the URL, IP and email addresses of posted comments with locally available values of spam-marked comments - which are in the blog database. In plaintext: If the blog already contains a spam entry with an identical IP, URL or e-mail address, this attempt to comment is classified as a pest and treated accordingly (marked or deleted) depending on the settings.
-The option "Mark as spam, do not delete" should be activated for the increasing effectiveness of the option through a rich set of data of local spam. A larger amount of data automatically means a higher hit rate for incoming spam attempts within a WordPress blog.
-<br />_Implementation: Antispam Bee 2.0_
+Moved to https://antispambee.pluginkollektiv.org/documentation/#look-in-the-local-spam-database
 
 #### Block comments from specific countries
-Antispam Bee is able to identify the country of origin of a comment by the IP address used. Based on this characteristic, remote comments and trackbacks from fixed countries can be prevented (e.g. from Asia) or explicitly released (e.g. only European countries).
-The country filter is located just before the end of the long test routine, so it is treated with a low priority. If, therefore, a comment were to persists all protective measures, then at the end, this filter decides whether the element should pass as a valid comment or not. The function is a further, manually adjustable test method of the Antispam plugin.
-When the option is activated, two additional fields appear, which are the basis for the filter: Blacklist & Whitelist. Either or: Only one of the lists can be filled, a combination of both data sets is not possible. If the plugin option "not check trackbacks / pingbacks" is active in the MORE column, then trackbacks are excluded from the country check.
-In the blacklist, double-digit [country codes](https://www.iso.org/iso/country_names_and_code_elements) are to be specified in ISO format separated by a comma. Comments from these countries are blocked by the plugin, other countries are released. Example: CN, US - prevents all comments from China and the USA, the rest of the world has free (commentary) entry.
-The Whitelist maintains country codes that have an exclusive permission to comment. Only Readers from these countries may leave comments and pings. Entries from the rest of the region are automatically classified as spam and treated. Example: DE, AT, CH as a value allowes Germany, Austria and Switzerland as commentator the only countries. The rest dies.
-<br />_**Data protection:**_ To determine the geographical position of the user, Antispam Bee sends an anonymised (this means shortend) IP-Address to the online service [IP2Country](https://ip2country.info/). Other data of the commentator is not send. This settings is optional and not part of the default settings.
-<br />_Implementation: Antispam Bee 1.7_
+Moved to https://antispambee.pluginkollektiv.org/documentation/#block-comments-from-specific-countries
 
 #### Allow comments only in certain language
-Most spam attracts attention from its "unsuitable" language: English comments written in a German-language blog are usually unwanted advertising messages - depending on the target group of the blog there are certainly exceptions. This criterion uses Antispam Bee for spam detection and combat.
-After activating this option and choosing the desired language, the WordPress plugin ensures that comments are allowed only in selected language. Comments in other language variations are permanently classified as spam.
-<br />_**Data protection:**_ To detect the language, Antispam Bee is using [franc](https://github.com/wooorm/franc). It sends the comment to the service via HTTPS. Other data about the commentator (like IP or email address) are not send. This setting is optional and not part of the default setting.
-<br />**Restriction: Only for comments**
-<br />_Implementation: Antispam Bee 2.0_
+Moved to https://antispambee.pluginkollektiv.org/documentation/#allow-comments-only-in-certain-language
 
 ## ADVANCED
-![https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-erweitert.png](https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-erweitert.png)
+Moved to https://antispambee.pluginkollektiv.org/documentation/#advanced
 
 #### Mark as spam, do not delete
-If this option is active, it marks any suspicious comment and trackback as spam. In the inactive state, Antispam Bee deletes any spam attempt without saving it in WordPress. When activated, additional fine adjustments are available to each plugin user, which are explained in the following.
-<br />_Implementation: Antispam Bee 0.2_
+Moved to https://antispambee.pluginkollektiv.org/documentation/#mark-as-spam-do-not-delete
 
 #### Notification by email
-The blog administrator can be informed about incoming spam comments via e-mail. The e-mail contains comment-relevant data and further links. Since Antispam Bee 2.5.7, the [filter](https://developer.wordpress.org/reference/functions/add_filter/) `antispam_bee_notification_subject` can be used to define a custom subject for notifications. Since Antispam Bee 2.8 the filter `antispam_bee_notification_recipients` can be used to change, who receives this email.
-<br />_Hooks: [[antispam_bee_notification_subject|en-Hooks#antispam_bee_notification_subject]],[[antispam_bee_notification_recipients|en-Hooks#antispam_bee_notification_recipients]]_
-<br />_Implementation: Antispam Bee 1.2_
+Moved to https://antispambee.pluginkollektiv.org/documentation/#notification-by-email
 
 #### Not save the spam reason
 By default, Antispam Bee saves the suspicion in comment metadata. Antispam Bee lists the calculated values in the separate tab column within the overview with spam comments. If this option is enabled, it prevents the suspicious reason from being stored and does not display the column in the spam overview.
