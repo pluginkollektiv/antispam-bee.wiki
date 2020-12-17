@@ -12,9 +12,8 @@ Since version 2.4.5, the option page consists of three main columns with choices
 * [[Tips & Tricks|en Documentation#tips--tricks]]
 
 ## ANTISPAM FILTER
-![Filters in the Antispam Bee settings](https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-filter.png)
 
-The order of the listed filters corresponds exactly to the test order in the plugin core. The rank order was not determined randomly, the focus is to reduce the load on your own database.
+Moved to https://antispambee.pluginkollektiv.org/documentation/#antispam-filter
 
 #### Trust approved commenters
 Authors with previously released comments will always be trusted with the choice of this option. Comments from these users are not checked or questioned at any time. E-mail address serves as an identifier.
