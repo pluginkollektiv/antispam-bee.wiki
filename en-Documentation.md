@@ -52,16 +52,13 @@ Moved to https://antispambee.pluginkollektiv.org/documentation/#mark-as-spam-do-
 Moved to https://antispambee.pluginkollektiv.org/documentation/#notification-by-email
 
 #### Not save the spam reason
-By default, Antispam Bee saves the suspicion in comment metadata. Antispam Bee lists the calculated values in the separate tab column within the overview with spam comments. If this option is enabled, it prevents the suspicious reason from being stored and does not display the column in the spam overview.
-<br />_Implementation: Antispam Bee 2.6.0_
+Moved to https://antispambee.pluginkollektiv.org/documentation/#not-save-the-spam-reason
 
 #### Delete existing spam after X days
-Spam entrys, which are older than X days, are automatically removed from the spam overview by the plugin. This keeps the size of the database as small as necessary. If the "Look in the local spam database" option is active, it is again advantageous to have a larger amount of spam already detected.
-<br />_Implementation: Antispam Bee 0.7_
+Moved to https://antispambee.pluginkollektiv.org/documentation/#delete-existing-spam-after-x-days
 
 #### Limit approval to …
-The active option paired with the selection box creates an exception for the selected type. Example: Limit approval to trackbacks deletes immediately suspicious comments, but dubious trackbacks are marked as spam and never deleted. In this example, comment-spam is always removed, suspicious trackbacks can be checked by the admin.
-<br />_Implementation: Antispam Bee 0.9_
+Moved to https://antispambee.pluginkollektiv.org/documentation/#limit-approval-to
 
 #### Delete comments by spam reasons
 The plugin created artificially comment form and which is filled by most spam bots recognizes nearly 99 percent of the total spam volume in WordPress blogs. The False Positive rate, on the other hand, equals zero. Why then keep such spam and be notified via e-mail? Does not have to be mandatory.
@@ -73,49 +70,22 @@ For this purpose, the Antispam plugin provides a list of possible suspicious rea
 ![https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-sonstiges.png](https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-sonstiges.png)
 
 #### Statistics on the dashboard
-As an interactive dashboard widget in the administration area: A quick overview of the daily spam traffic is provided by the graphically prepared timeline of the last 30 days.
-<br />_Implementation: Antispam Bee 1.9_
-
-![Antispam Bee statistics Dashboard](https://raw.githubusercontent.com/pluginkollektiv/assets/master/antispam-bee/images/antispam-bee-statistik.png)
-Antispam Bee statistics on the dashboard
+Moved to https://antispambee.pluginkollektiv.org/documentation/#statistics-on-the-dashboard
 
 #### Spam counter on the dashboard
-This option displays an additional line with the sum of the total detected spam comments on the dashboard. The number can be displayed in the current theme. To do this include the following code in the WordPress template at the desired location.
-```
-<a href="http://antispambee.de">Antispam Bee</a> spared the blog of <?php do_action('antispam_bee_count') ?> spam comments
-```
-_Implementation: Antispam Bee 1.2_
+Moved to https://antispambee.pluginkollektiv.org/documentation/#spam-counter-on-the-dashboard
 
 #### Do not check trackbacks / pingbacks
-By default, all incoming ping and trackbacks are analyzed by the Antispam plugin and marked in case of suspicion. Enabling this option completely turns off the automatic check of incoming blog notifications.
-<br />_Implementation: Antispam Bee 0.4_
+Moved to https://antispambee.pluginkollektiv.org/documentation/#do-not-check-trackbacks-pingbacks
 
 #### Comment form used outside of posts
-The typical location of a comment form is the article page (posts or pages). Antispam Bee monitors in these places the comments on unwanted advertising. If the comment form is also integrated in other areas of the blog (e.g. archive pages), then this fact should be communicated to the plugin by activating the checkbox.
-<br />_Implementation: Antispam Bee 1.3_
+Moved to https://antispambee.pluginkollektiv.org/documentation/#comment-form-used-outside-of-posts
 
 ## Suspicion of spam detection
-Antispam Bee distinguishes between various suspicious reasons. In short: For what reason was the current comment or trackback classified as spam? These reasons are communicated by the Antispam solution to bloggers by announcing the current suspicious reason in the notification mail and the notice [marked as spam by Antispam Bee] in the comment overview of the blog.
-These suspicious reasons are implemented and have the following meaning:
-
-Identification		| Meaning or function
----			| ---
-Honeypot		| Bot entered data into the hidden (honeypot) comment field
-Comment time		| Comment was submitted too quickly (default threshold is 5 seconds)
-Empty Data		| Comment was empty or had incomplete values
-Fake IP			| Commenter's IP address was not valid
-Local DB Spam		| Commenter's IP address or email matches one already marked as spam
-Country check		| Comment was submitted from one of the blacklisted countries
-BBCode			| Comment contains BBCode tags
-RegExp			| Comment matches one of the regular expression filters
-Comment Language	| Comment was not in the whitelisted language
+Moved to https://antispambee.pluginkollektiv.org/documentation/#suspicion-of-spam-detection
 
 ## Log file for Fail2Ban
-The Antispam plugin is able to log spam detected in a log file. This can be very useful to detect spam requests by [Fail2Ban](https://github.com/sergejmueller/sergejmueller.github.io/wiki/Fail2Ban:-IP-Firewall) at the server level. For this purpose, a [filter file](https://tamcore.eu/spammer-mit-fail2ban-und-antispam-bee-loswerden/) can be used for the Fail2Ban configuration.
-Simple commissioning of the function: Activate the logging for Antispam Bee in the WordPress configuration file wp-config.php by assigning the constant ANTISPAM_BEE_LOG_FILE to the server path to the logfile. The file must be writable.
-<br />Example:
-`define('ANTISPAM_BEE_LOG_FILE', '/var/log/spam.log');`
-<br />_Implementation: Antispam Bee 2.5.7_
+Moved to https://antispambee.pluginkollektiv.org/documentation/#log-file-for-fail2ban
 
 ## Tips & Tricks
 
